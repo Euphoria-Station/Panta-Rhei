@@ -10,13 +10,10 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.3 #Euphoria change - Uses updated/upstream metabolism changes
-#      effects:
-#      - !type:SatiateThirst
-#        factor: 1
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.3
+        Ethanol: 0.6
+      effects:
+      - !type:SatiateThirst
+        factor: 1
 
 - type: reagent
   id: OldFashioned
@@ -35,13 +32,7 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.2
-#      effects:
-#      - !type:SatiateThirst
-#        factor: 2
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.2
+        Ethanol: 0.4
 
 - type: reagent
   id: MnatsaCollins
@@ -60,13 +51,7 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.07
-#      effects:
-#      - !type:SatiateThirst
-#        factor: 2
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.07
+        Ethanol: 0.14
   fizziness: 0.4
 
 - type: reagent
@@ -86,13 +71,7 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.07
-#      effects:
-#      - !type:SatiateThirst
-#        factor: 2
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.07
+        Ethanol: 0.14
 
 - type: reagent
   id: FiveOClock
@@ -111,13 +90,7 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.07
-#      effects:
-#      - !type:SatiateThirst
-#        factor: 2
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.07
+        Ethanol: 0.14
 
 - type: reagent
   id: Mliko
@@ -136,13 +109,7 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.02
-#      effects:
-#      - !type:SatiateThirst
-#        factor: 1
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.02
+        Ethanol: 0.04
 
 - type: reagent
   id: Firebolt
@@ -161,10 +128,4 @@
   metabolisms:
     Digestion:
       metabolites:
-        Ethanol: 0.2
-#      effects:
-#      - !type:SatiateThirst
-#       factor: 2
-#      - !type:AdjustReagent
-#        reagent: Ethanol
-#        amount: 0.2
+        Ethanol: 0.4
