@@ -1,0 +1,129 @@
+#A base objective in case we want to make more
+- type: entity
+  abstract: true
+  parent: BaseObjective
+  id: BaseSOSHAInspectorObjective
+  components:
+  - type: Objective
+    difficulty: 1.5 #Difficulty doesn't matter with how this is used, but it's set anyway
+    issuer: objective-issuer-sosha
+  - type: RoleRequirement
+    roles:
+    - SOSHAInspectorRole
+
+#This role doesn't really have any attainable objectives rn, so just... don't die.
+- type: entity
+  parent: [BaseSOSHAInspectorObjective, BaseSurviveObjective]
+  id: SOSHAInspectorSurviveObjective
+  name: Inspect the station and live to write your report.
+  description: Beware of handsome engineers.
+  components:
+  - type: Objective
+    icon: #Make this objective's icon a wrench
+      sprite: Objects/Tools/wrench.rsi
+      state: icon
+
+#The specific type of antagonist the SOSHA Inspector is
+- type: antag
+  id: SOSHAInspectorAntagPrototype
+  name: roles-antag-sosha-inspector-name
+  antagonist: true
+  setPreference: false
+  objective: roles-antag-sosha-inspector-objective
+
+# Mind Role
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleSOSHAInspector
+  name: SOSHA Inspector Role
+  components:
+  - type: MindRole
+    antagPrototype: SOSHAInspectorAntagPrototype
+    subtype: role-subtype-sosha-inspector
+    roleType: EmployeeSOSHA
+  - type: SOSHAInspectorRole
+
+#Gear/apparel for the SOSHA Inspector to spawn in with.
+- type: startingGear
+  id: SOSHAInspectorGear
+  equipment:
+    id: VisitorPDA
+    ears: ClothingHeadsetEngineering
+    jumpsuit: ClothingUniformJumpsuitAtmos
+    outerClothing: ClothingOuterVestHazard
+    shoes: ClothingShoesBootsWork
+    back: ClothingBackpackDuffel
+    neck: ClothingNeckSOSHABadge
+    head: ClothingHeadHatHardhatWhite
+
+#Spawn Point entity for the event to place somewhere.
+#Opens up a ghost role so people can take it.
+- type: entity
+  categories: [ HideSpawnMenu, Spawner ]
+  parent: BaseAntagSpawner
+  id: SpawnPointSOSHAInspector
+  components:
+  - type: GhostRole
+    name: ghost-role-information-sosha-inspector-name
+    description: ghost-role-information-sosha-inspector-description
+    rules: ghost-role-information-civil-antagonist-rules
+    mindRoles:
+    - MindRoleSOSHAInspector
+    raffle:
+      settings: default
+  - type: Sprite
+    sprite: Objects/Tools/wrench.rsi
+    state: icon
+
+# Event that can be rolled to set up the ghost role
+- type: entity
+  parent: BaseGameRule
+  id: SOSHAInspectorSpawn
+  components:
+  - type: StationEvent
+    weight: 8
+    duration: null
+    earliestStart: 30
+    reoccurrenceDelay: 60 # I don't think this makes sense to be here but oh well, no harm.
+    minimumPlayers: 10
+    maxOccurrences: 1 #This event can only occur once in a given round
+  - type: PrecognitionResult
+    message: psionic-power-precognition-sosha-inspector-result-message
+  - type: AntagStationSpawnRule #Place the spawner somewhere a player would be placed
+  - type: AntagLoadPlayerCharacterRule #Make the ghost role into the player's selected character.
+  - type: AntagObjectives
+    objectives:
+    - SOSHAInspectorSurviveObjective
+  - type: AntagSelection
+    agentName: sosha-inspector-round-end-agent-name
+    definitions:
+    - spawnerPrototype: SpawnPointSOSHAInspector
+      min: 1
+      max: 1
+      pickPlayer: false
+      startingGear: SOSHAInspectorGear
+      roleLoadout:
+      - RoleSurvivalStandard #ABSOLUTELY NECESSARY OR VOX WILL NOT HAVE NITROGEN GEAR
+      briefing:
+        text: sosha-inspector-role-greeting
+        color: white
+        sound: /Audio/Items/beep.ogg
+      mindRoles:
+      - MindRoleSOSHAInspector
+  - type: DynamicRuleCost
+    cost: 5
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseObviousBadge ]
+  id: ClothingNeckSOSHABadge
+  name: SOSHA Badge
+  description: This badge is worn by SOSHA Inspectors. There's a blank spot where the mascot will be when the vision board from the planning committee gets approved by the directors, and given to an actual designer. This process is predicted to take at least two more years.
+  components:
+  - type: Sprite
+    sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
+  - type: Clothing
+    sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
+  # - type: TypingIndicatorClothing
+  #   proto: lawyer
+  - type: WearerGetsExamineText
+    thingType: obvious-type-sosha-inspector
