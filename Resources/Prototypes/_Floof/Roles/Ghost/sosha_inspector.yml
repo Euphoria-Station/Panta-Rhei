@@ -117,10 +117,10 @@
     cost: 5
 
 - type: entity
-  parent: [ ClothingNeckBase, BaseObviousBadge ]
+  parent: [ ClothingNeckBase, BaseObviousBadge, GeigerCounterClothing ]
   id: ClothingNeckSOSHABadge
   name: SOSHA Badge
-  description: This badge is worn by SOSHA Inspectors. There's a blank spot where the mascot will be when the vision board from the planning committee gets approved by the directors, and given to an actual designer. This process is predicted to take at least two more years.
+  description: This badge is worn by SOSHA Inspectors. There's a blank spot where the mascot will be when the vision board from the planning committee gets approved by the directors, and given to an actual designer. This process is predicted to take at least two more years. It also functions as a geiger counter.
   components:
   - type: Sprite
     sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
