@@ -55,6 +55,9 @@
     back: ClothingBackpackDuffel
     neck: ClothingNeckSOSHABadge
     head: ClothingHeadHatHardhatWhite
+  storage:
+    back:
+    - BoxFolderSOSHAClipboardThreePapers
 
 #Spawn Point entity for the event to place somewhere.
 #Opens up a ghost role so people can take it.
@@ -127,3 +130,34 @@
   #   proto: lawyer
   - type: WearerGetsExamineText
     thingType: obvious-type-sosha-inspector
+
+# Special clipboard
+- type: entity
+  parent: BoxFolderClipboardEmpty
+  id: BoxFolderSOSHAClipboardEmpty
+  name: SOSHA inspector's clipboard
+  description: A hardy instrument of order built to weather and record the sins of the workplace. Legend has it that it has a picture of SOSHA's future mascot on the back. It's too bad you just can't seem to bring yourself to get a good look at the back.
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Misc/sosha-clipboard.rsi
+    layers:
+    - state: clipboard
+    - state: clipboard_paper
+      map: ["clipboard_paper"]
+      visible: false
+    - state: clipboard_pen
+      map: ["clipboard_pen"]
+      visible: false
+    - state: clipboard_over
+  - type: Item
+    sprite: _Floof/Objects/Misc/sosha-clipboard.rsi
+  - type: Clothing
+    sprite: _Floof/Objects/Misc/sosha-clipboard.rsi
+  - type: PhysicalComposition
+    materialComposition: # all metal
+      Steel: 75
+
+# Filled version of the clipboard
+- type: entity
+  parent: [BoxFolderSOSHAClipboardEmpty, BoxFolderFillThreePapers]
+  id: BoxFolderSOSHAClipboardThreePapers
