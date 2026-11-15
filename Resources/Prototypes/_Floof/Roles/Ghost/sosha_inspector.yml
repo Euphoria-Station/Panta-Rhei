@@ -49,8 +49,7 @@
   equipment:
     id: VisitorPDA
     ears: ClothingHeadsetEngineering
-    jumpsuit: ClothingUniformJumpsuitAtmos
-    outerClothing: ClothingOuterVestHazard
+    jumpsuit: ClothingUniformJumpsuitSOSHAInspector
     shoes: ClothingShoesBootsWork
     back: ClothingBackpackDuffel
     neck: ClothingNeckSOSHABadge
@@ -61,6 +60,8 @@
     - BoxFolderSOSHAClipboardThreePapers
     - PowerCellHigh
     - PowerCellHigh
+    - ClothingOuterCoatSOSHAOveralls
+    - ClothingOuterCoatSOSHAWindbreaker
 
 #Spawn Point entity for the event to place somewhere.
 #Opens up a ghost role so people can take it.
@@ -183,3 +184,63 @@
         - id: GasAnalyzer
         - id: HolofanProjector
         - id: FlashlightLantern
+
+- type: entity
+  parent: [ClothingUniformBase, ClothingUniformFoldableBaseImpstation]
+  id: ClothingUniformJumpsuitSOSHAInspector
+  name: SOSHA inspector's jumpsuit
+  description: A jumpsuit given to the utmost sticklers. If your definition of stickler is caring about workplace safety, that is.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/Uniforms/Jumpsuit/SOSHA/sosha-jumpsuit.rsi
+  - type: Clothing
+    sprite: _Euphoria/Clothing/Uniforms/Jumpsuit/SOSHA/sosha-jumpsuit.rsi
+
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatSOSHAWindbreaker
+  name: SOSHA windbreaker
+  description: Finally, a windbreaker that's not for corpos. Wield the glorious hammer of regulation.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-windbreaker.rsi
+    layers:
+    - state: equipped-OUTERCLOTHING
+  - type: Clothing
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-windbreaker.rsi
+    clothingVisuals:
+      outerClothing:
+      - state: equipped-OUTERCLOTHING
+  - type: TemperatureProtection
+    heatingCoefficient: 0.1
+    coolingCoefficient: 0.1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.95 # match other coats protection values
+        Heat: 0.9
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatSOSHAOveralls
+  name: SOSHA overalls
+  description: The first step in looking for workplace safety violations is looking like you star in a platformer.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-overalls.rsi
+    layers:
+    - state: icon
+  - type: Clothing
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-overalls.rsi
+    clothingVisuals:
+      outerClothing:
+      - state: equipped-OUTERCLOTHING
+  - type: TemperatureProtection
+    heatingCoefficient: 0.1
+    coolingCoefficient: 0.1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.95 # match other coats protection values
+        Heat: 0.9
