@@ -166,7 +166,7 @@
   parent: [BoxFolderSOSHAClipboardEmpty, BoxFolderFillThreePapers]
   id: BoxFolderSOSHAClipboardThreePapers
 
-#
+# Utility belt full of goodies for the purpose of reading stuff.
 - type: entity
   id: ClothingBeltUtilitySOSHAFilled
   parent: ClothingBeltUtility
@@ -184,6 +184,8 @@
         - id: GasAnalyzer
         - id: HolofanProjector
         - id: FlashlightLantern
+
+# Clothing
 
 - type: entity
   parent: [ClothingUniformBase, ClothingUniformFoldableBaseImpstation]
@@ -245,6 +247,8 @@
         Slash: 0.95 # match other coats protection values
         Heat: 0.9
 
+# PDA and ID stuff
+
 - type: entity
   parent: BaseMedicalPDA
   id: SOSHAPDA
@@ -283,7 +287,6 @@
     tags:
     - External
     - Maintenance
-
 
 - type: jobIcon
   parent: JobIcon
