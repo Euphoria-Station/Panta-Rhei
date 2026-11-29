@@ -47,7 +47,7 @@
 - type: startingGear
   id: SOSHAInspectorGear
   equipment:
-    id: VisitorPDA
+    id: SOSHAPDA
     ears: ClothingHeadsetEngineering
     jumpsuit: ClothingUniformJumpsuitSOSHAInspector
     shoes: ClothingShoesBootsWork
@@ -244,3 +244,24 @@
       coefficients:
         Slash: 0.95 # match other coats protection values
         Heat: 0.9
+
+- type: entity
+  parent: BaseMedicalPDA
+  id: SOSHAPDA
+  name: SOSHA inspector PDA
+  description: It's safety themed.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Objects/Devices/other-roles-pda.rsi
+  - type: Icon
+    sprite: _Euphoria/Objects/Devices/other-roles-pda.rsi
+    state: pda-sosha
+  - type: Pda
+    id: VisitorIDCard
+  - type: PdaBorderColor
+    borderColor: "#668643"
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-sosha
