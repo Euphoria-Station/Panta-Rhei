@@ -257,7 +257,7 @@
     sprite: _Euphoria/Objects/Devices/other-roles-pda.rsi
     state: pda-sosha
   - type: Pda
-    id: VisitorIDCard
+    id: SOSHAInspectorID
   - type: PdaBorderColor
     borderColor: "#668643"
   - type: Appearance
@@ -265,3 +265,29 @@
       enum.PdaVisuals.PdaType:
         !type:String
         pda-sosha
+
+- type: entity
+  parent: IDCardStandard
+  id: SOSHAInspectorID
+  name: SOSHA inspector ID card
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Misc/id_cards.rsi
+    state: sosha-inspector
+  - type: Item
+    heldPrefix: gray-ish green
+  - type: IdCard
+    jobTitle: role-subtype-sosha-inspector
+    jobIcon: JobIconSOSHAInspector
+  - type: Access
+    tags:
+    - External
+    - Maintenance
+
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSOSHAInspector
+  icon:
+    sprite: /Textures/_Floof/Interface/Misc/job_icons.rsi
+    state: sosha-inspector
