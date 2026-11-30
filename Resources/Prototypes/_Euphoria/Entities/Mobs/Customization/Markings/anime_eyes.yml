@@ -1,6 +1,6 @@
 - type: marking
   id: AnimeEyes
-  bodyPart: Head
+  bodyPart: Eyes
   sprites:
   - sprite: _Euphoria/Mobs/Customization/anime_eyes.rsi
     state: eyes_inner
