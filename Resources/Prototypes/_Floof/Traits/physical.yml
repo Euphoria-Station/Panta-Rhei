@@ -167,6 +167,8 @@
   - !type:TraitDependencyCondition
     conflicts:
     - Vigor
+    - Weakservos # Euphoria
+    - HeavyMachinery # Euphoria
   - !type:HasCompCondition
     component: BorgChassis
     invert: true
@@ -225,6 +227,7 @@
       - Resomi # Floof - they have claws after port of Goob changes
       - Feroxi # Floof - They bite. Nuff said.
       - Allulalo # Euphoria - They also bite. Nuff said.
+      - Arachnid # Euphoria - Spiders bite.
   effects:
     - !type:ModifyUnarmedTraitEffect
       soundHit:
@@ -643,9 +646,9 @@
     conflicts:
     - Tenacity
     - WillToLive
-  - !type:InDepartmentCondition
-    department: Command
+  - !type:HasJobCondition
     invert: true
+    job: Captain
   - !type:InDepartmentCondition
     department: Security
     invert: true
@@ -905,6 +908,16 @@
   effects:
   - !type:SetInventoryEffect
     speciesId: vulpkanin # for the snooties
+
+- type: trait
+  id: SnoutLizardGasMask
+  name: trait-lizard-species-gas-mask
+  description: trait-lizard-species-gas-mask-description
+  category: Visuals
+  cost: 0
+  effects:
+  - !type:SetInventoryEffect
+    speciesId: reptilian # for the snooties
 
 - type: trait
   id: Preening

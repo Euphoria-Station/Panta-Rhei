@@ -7218,3 +7218,240 @@ Entries:
         and open doors.
   id: 893
   time: '2026-11-15T07:31:59.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Tweak
+      message: Port of Try/Catch changes for ahelps
+  id: 894
+  time: '2026-11-19T10:22:48.0000000+00:00'
+- author: JaDiDo
+  changes:
+    - type: Add
+      message: menu for voresystem for customization
+  id: 895
+  time: '2026-11-20T09:38:07.0000000+00:00'
+- author: mrfluxstone
+  changes:
+    - type: Add
+      message: lethal range option for escalation module
+    - type: Add
+      message: crowbar to patrol module
+    - type: Tweak
+      message: >-
+        changed the deescalation module to include two proper handcuffs instead
+        of a ziptie and a cuff
+    - type: Tweak
+      message: changed existing secborg modules to always include whistle and seclight
+  id: 896
+  time: '2026-11-21T01:32:05.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: >-
+        All watcher types should now drop the proper resource to make
+        upgradeable crusher components.
+  id: 897
+  time: '2026-11-21T01:35:46.0000000+00:00'
+- author: JFerrix
+  changes:
+    - type: Tweak
+      message: Buffed space
+  id: 898
+  time: '2026-11-21T22:14:06.0000000+00:00'
+- author: BlitzTheSquishy
+  changes:
+    - type: Add
+      message: >-
+        Added clown noses so clowns can show of their pretty (or not so pretty)
+        faces as they perform! Honk Honk!
+  id: 899
+  time: '2026-11-23T10:33:54.0000000+00:00'
+- author: SapphicBingus
+  changes:
+    - type: Fix
+      message: Fixed arachnids being able to take the claws trait even though they bite
+  id: 900
+  time: '2026-11-25T07:45:46.0000000+00:00'
+- author: P4nnant
+  changes:
+    - type: Tweak
+      message: rotated baguette in-bag sprites to be paralell with their bounding box
+    - type: Fix
+      message: made both baguettes 3x1
+  id: 901
+  time: '2026-11-25T07:46:34.0000000+00:00'
+- author: P4nnant
+  changes:
+    - type: Add
+      message: added cannabis seeds to the contra inventory of the MegaSeed Servitor
+  id: 902
+  time: '2026-11-25T07:47:11.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Tweak
+      message: Construction bags should now be able to pick up tiles again.
+    - type: Tweak
+      message: >-
+        The base PKA in salvage lockers now can be upgraded, it now has a 75%
+        upgrade capacity.
+    - type: Fix
+      message: The range and speed PKA upgrades should now work as intended.
+  id: 903
+  time: '2026-11-25T07:47:55.0000000+00:00'
+- author: BlitzTheSquishy
+  changes:
+    - type: Fix
+      message: Borgs can now see what ID icon you have again!
+  id: 904
+  time: '2026-11-25T07:48:47.0000000+00:00'
+- author: SapphicBingus
+  changes:
+    - type: Tweak
+      message: Made the Berry Delight recipe match the sprite
+  id: 905
+  time: '2026-11-25T08:08:40.0000000+00:00'
+- author: firemoos20
+  changes:
+    - type: Add
+      message: Added the frotdog >:)
+  id: 906
+  time: '2026-11-25T08:09:25.0000000+00:00'
+- author: P4nnant
+  changes:
+    - type: Fix
+      message: fixed two typos in the VB longneck
+  id: 907
+  time: '2026-11-27T18:30:00.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Add
+      message: >-
+        Added hot chocolate pots, coffee pots, cocoa powder, tea cups, and two
+        kinds of creamers and sugar bowls to the barista vendor.
+    - type: Remove
+      message: Removed some of the "How to Make Tea for Dorks".
+    - type: Tweak
+      message: 'Changed the barista vendor to have a constant stock. '
+  id: 908
+  time: '2026-11-27T18:30:45.0000000+00:00'
+- author: kivdon
+  changes:
+    - type: Tweak
+      message: >-
+        Changed the conflict on Foot In The Grave trait from Command to Captain.
+        Now people like HoP can be wet tissue paper. 
+  id: 909
+  time: '2026-11-27T18:54:27.0000000+00:00'
+- author: LynnWaffle
+  changes:
+    - type: Fix
+      message: Emergency EVA suit name works again.
+  id: 910
+  time: '2026-11-27T18:58:27.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Add
+      message: Reptilian accent trait.
+    - type: Add
+      message: Reptilian emote replacement trait.
+    - type: Add
+      message: >-
+        A new trait that lets non-reptile characters get gas mask and hardsuit
+        tail adjustments when taking lizard markings.
+  id: 911
+  time: '2026-11-27T22:29:06.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Tweak
+      message: Plant Analyzers can now fit in botany tool belts.
+  id: 912
+  time: '2026-11-27T22:29:39.0000000+00:00'
+- author: FeatherFelice
+  changes:
+    - type: Add
+      message: >-
+        New trait! Weak Servos : Your servo motors and actuators are either
+        ancient, cheap or damaged, or your hydraulics' pressure is low... or
+        you're just built underpowered. One thing is sure, you're weak.
+    - type: Add
+      message: >-
+        New trait! Heavy Machinery :  Your body is built like a tank... or a
+        forklift. It might have been built for combat, or for a mining
+        operation, all in all you're heavy, strong and durable.
+    - type: Tweak
+      message: >-
+        the weakness trait now has a couple new exclusions, as not to be
+        combined with the weak servors or heavymachinery traits. It is still
+        available to Aesthetic Skus and Porcelain Doll havers.
+    - type: Fix
+      message: Fixed digital frustration
+  id: 913
+  time: '2026-11-27T22:35:15.0000000+00:00'
+- author: PaperShadow
+  changes:
+    - type: Add
+      message: Added a White Eyepatch.
+    - type: Tweak
+      message: >-
+        Made the Blank Latex Catsuit available in the Loadout and Lewd Clothing
+        Vendor.
+  id: 914
+  time: '2026-11-27T22:38:48.0000000+00:00'
+- author: P4nnant
+  changes:
+    - type: Fix
+      message: fixed shadekin tails layering improperly
+  id: 915
+  time: '2026-11-27T22:41:14.0000000+00:00'
+- author: P4nnant
+  changes:
+    - type: Add
+      message: >-
+        added the LO's solid gold shades, truly drip-tacular sunglasses for only
+        the richest of LOs
+    - type: Tweak
+      message: edited the name and description of the QM's golden knuckle dusters
+    - type: Tweak
+      message: made knuckle duster hits sound more meaty
+    - type: Tweak
+      message: >-
+        gave the LO's knuckle dusters structural damage, for when the LO wants
+        to rennovate the fun way
+  id: 916
+  time: '2026-11-27T22:42:56.0000000+00:00'
+- author: ASaltySeabass
+  changes:
+    - type: Add
+      message: Security officers can now choose a mask in their loadout
+    - type: Add
+      message: Added some new gas masks for security
+    - type: Add
+      message: Detectives can choose their belt in the loadout
+    - type: Tweak
+      message: All security jobs can take any available sidearm
+    - type: Tweak
+      message: >-
+        The security and corpsman webbing has two extra slots, for parity with
+        the security belt.
+    - type: Remove
+      message: Prescription Security Glasses are no longer available in loadouts.
+  id: 917
+  time: '2026-11-27T23:09:31.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Add
+      message: Added most slime markings back to the common marking pool.
+  id: 918
+  time: '2026-11-27T23:11:34.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Rainbow iscream will now have a taste.
+  id: 919
+  time: '2026-11-27T23:16:27.0000000+00:00'
+- author: SapphicBingus
+  changes:
+    - type: Tweak
+      message: Changed "Nuclear Scientist" pda and title to "Reactor Operator" instead.
+  id: 920
+  time: '2026-11-30T06:31:53.0000000+00:00'
