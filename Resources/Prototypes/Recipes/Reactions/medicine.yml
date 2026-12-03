@@ -210,6 +210,8 @@
 - type: reaction
   id: Ambuzol
   reactants:
+    ExoticReagent:
+      amount: 1
     Dylovene:
       amount: 1
     Ammonia:
