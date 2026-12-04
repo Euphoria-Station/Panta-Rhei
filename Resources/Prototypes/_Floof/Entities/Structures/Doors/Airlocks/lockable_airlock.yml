@@ -55,6 +55,27 @@
   - type: IdLock
     masterAccesses: [ CentralCommand, Captain, ChiefEngineer ]
 
+# Medical
+- type: entity
+  id: AirlockMedicalLockable
+  name: dorms airlock
+  description: It opens, it closes, and it can be locked to your ID card.
+  suffix: Medical, ID lockable
+  parent: [AirlockMedicalLocked, AirlockLockableDorms]
+  components:
+  - type: IdLock
+    masterAccesses: [ CentralCommand, Captain, ChiefMedicalOfficer ]
+
+- type: entity
+  id: AirlockParamedicLockable
+  name: dorms airlock
+  description: It opens, it closes, and it can be locked to your ID card.
+  suffix: Paramedic, ID lockable
+  parent: [AirlockParamedicLocked, AirlockLockableDorms]
+  components:
+  - type: IdLock
+    masterAccesses: [ CentralCommand, Captain, ChiefMedicalOfficer ]
+
 # Security
 
 - type: entity
