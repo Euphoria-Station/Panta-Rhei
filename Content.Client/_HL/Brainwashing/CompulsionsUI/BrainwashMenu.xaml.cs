@@ -7,10 +7,25 @@ namespace Content.Client._HL.Brainwashing.CompulsionsUI;
 [GenerateTypedNameReferences]
 public sealed partial class BrainwashMenu : FancyWindow
 {
+    [Dependency] private readonly IEntityManager _entityManager = default!;
+    public event Action<EntityUid>? OnSnapOut;
+
     public BrainwashMenu()
     {
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
+    }
+
+    public void SetEntity(EntityUid uid)
+    {
+        var ent = uid;
+        this.SetInfoFromEntity(_entityManager, ent);
+        BreakBrainwashing.OnPressed += _ => RemoveBrainwashing(ent);
+    }
+
+    private void RemoveBrainwashing(EntityUid uid)
+    {
+        OnSnapOut?.Invoke(uid);
     }
 
     public void Populate(List<string> compulsions)

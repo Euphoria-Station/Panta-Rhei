@@ -4,7 +4,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._HL.Brainwashing;
 
-public sealed class BrainwashViewerBui(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed class BrainwashViewerBui  (EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     private BrainwashMenu? _brainwashMenu;
 
@@ -18,6 +18,7 @@ public sealed class BrainwashViewerBui(EntityUid owner, Enum uiKey) : BoundUserI
     protected override void Open()
     {
         base.Open();
-        _brainwashMenu = this.CreateWindow<BrainwashMenu>();;
+        _brainwashMenu = this.CreateWindow<BrainwashMenu>();
+        _brainwashMenu.SetEntity(Owner);
     }
 }

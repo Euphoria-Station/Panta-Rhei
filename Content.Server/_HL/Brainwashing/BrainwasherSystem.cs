@@ -74,7 +74,7 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
         if (userNetEntity == null)
             return;
 
-        if (!component.BypassMindshield && HasComp<MindShieldComponent>(user))
+        if (!_consentSystem.HasConsent(user, "MindControl") && component.Compulsions.Count != 0 || !component.BypassMindshield && HasComp<MindShieldComponent>(user))
         {
             _popupSystem.PopupCoordinates("Installation failed!", user.ToCoordinates());
             return;
@@ -102,7 +102,7 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
 
     private void StartBrainwashing(EntityUid uid, EntityUid target, BrainwasherComponent component)
     {
-        if (!_consentSystem.HasConsent(target, "MindControl") || HasComp<BorgChassisComponent>(target))
+        if (HasComp<BorgChassisComponent>(target))
             return;
 
         TryGetNetEntity(target, out var netEntity);
