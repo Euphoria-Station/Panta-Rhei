@@ -83,7 +83,7 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
         _audioSystem.PlayPvs(component.EngageSound, uid, new AudioParams());
         _statusEffectsSystem.TryAddStatusEffect<FlashedComponent>(user,
             _flashSystem.FlashedKey,
-            TimeSpan.FromSeconds(5),
+            TimeSpan.FromSeconds(3),
             true);
         _stun.TryAddStunDuration(user, TimeSpan.FromSeconds(5));
         EnsureComp<BrainwashedComponent>(user, out var newBrainwashedComponent);
