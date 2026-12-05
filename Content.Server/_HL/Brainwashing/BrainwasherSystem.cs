@@ -90,7 +90,14 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
         _sharedBrainwashedSystem.SetCompulsions(user, newBrainwashedComponent, component.Compulsions);
         var brainwashedEvent = new BrainwashedEvent();
         RaiseLocalEvent(user, brainwashedEvent);
-        RaiseNetworkEvent(brainwashedEvent, user);
+        if (component.Compulsions.Count != 0)
+        {
+            RaiseNetworkEvent(brainwashedEvent, user);
+        }
+        else
+        {
+            _popupSystem.PopupCoordinates("You feel your mind clearing...", user.ToCoordinates());
+        }
     }
 
     private void ReadyBrainwashing(EntityUid uid, EntityUid target, BrainwasherComponent component)

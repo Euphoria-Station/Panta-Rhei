@@ -29,6 +29,7 @@ public sealed partial class BrainwashMenu : FancyWindow
     {
         CompulsionDisplayContainer.Children.Clear();
         OnSnapOut?.Invoke(uid);
+        Close();
     }
 
     public void Populate(List<string> compulsions)
