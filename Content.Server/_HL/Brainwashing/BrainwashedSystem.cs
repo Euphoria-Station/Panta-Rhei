@@ -14,6 +14,7 @@ public sealed class BrainwashedSystem : SharedBrainwashedSystem
         SubscribeLocalEvent<BrainwashedComponent, ToggleCompulsionsMenuAction>(ToggleCompulsionsMenu);
         SubscribeLocalEvent<BrainwashedComponent, ComponentInit>(OnComponentInit);
         SubscribeLocalEvent<BrainwashedComponent, BoundUIOpenedEvent>(OnBoundUIOpened);
+        SubscribeLocalEvent<BrainwashedComponent, SnapOutMessage>(OnSnapOut);
     }
 
     private void ToggleCompulsionsMenu(EntityUid uid, BrainwashedComponent component, ToggleCompulsionsMenuAction args)
@@ -46,5 +47,14 @@ public sealed class BrainwashedSystem : SharedBrainwashedSystem
     {
         if (component.Compulsions.Count != 0)
             component.Action ??= _actionsSystem.AddAction(uid, component.ActionPrototype);
+    }
+
+    private void OnSnapOut(EntityUid uid, BrainwashedComponent component, ComponentInit args)
+    {
+        EnsureComp<BrainwashedComponent>(user, out var newBrainwashedComponent);
+        _sharedBrainwashedSystem.SetCompulsions(user, newBrainwashedComponent, component.Compulsions);
+        var brainwashedEvent = new BrainwashedEvent();
+        RaiseLocalEvent(user, brainwashedEvent);
+        RaiseNetworkEvent(brainwashedEvent, user);
     }
 }

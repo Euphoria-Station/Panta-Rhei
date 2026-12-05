@@ -25,7 +25,7 @@ public sealed partial class BrainwasherComponent : Component
     public SoundSpecifier ChargingSound = new SoundPathSpecifier("/Audio/Effects/PowerSink/charge_fire.ogg");
 
     [DataField]
-    public SoundSpecifier EngageSound = new SoundPathSpecifier("/Audio/Weapons/flash.ogg");
+    public SoundSpecifier EngageSound = new SoundPathSpecifier("/Audio/Effects/Emotes/snap2.ogg");
 
     [DataField]
     public TimeSpan ChardingDuration = TimeSpan.FromSeconds(3);
