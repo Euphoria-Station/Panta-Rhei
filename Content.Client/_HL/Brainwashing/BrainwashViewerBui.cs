@@ -1,11 +1,13 @@
 using Content.Client._HL.Brainwashing.CompulsionsUI;
 using Content.Shared._HL.Brainwashing;
+using Content.Shared._Euphoria.Brainwashing;
 using Robust.Client.UserInterface;
 
 namespace Content.Client._HL.Brainwashing;
 
 public sealed class BrainwashViewerBui(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
+    [Dependency] private readonly IEntityManager _entityManager = default!;
     private BrainwashMenu? _brainwashMenu;
 
     protected override void UpdateState(BoundUserInterfaceState state)
@@ -20,10 +22,11 @@ public sealed class BrainwashViewerBui(EntityUid owner, Enum uiKey) : BoundUserI
         base.Open();
         _brainwashMenu = this.CreateWindow<BrainwashMenu>();
         _brainwashMenu.SetEntity(Owner);
+        var netUid = _entityManager.GetNetEntity(Owner);
 
         _brainwashMenu.OnSnapOut += _ =>
         {
-            SendMessage(new SnapOutMessage(Owner));
+            SendMessage(new SnapOutMessage(netUid));
         };
     }
 }

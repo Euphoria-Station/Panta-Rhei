@@ -10,7 +10,6 @@ namespace Content.Client._HL.Brainwashing.CompulsionsUI;
 public sealed partial class BrainwashMenu : FancyWindow
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
-    [Dependency] private readonly SharedBrainwashedSystem _sharedBrainwashedSystem = default!;
     public event Action<EntityUid>? OnSnapOut;
 
     public BrainwashMenu()
