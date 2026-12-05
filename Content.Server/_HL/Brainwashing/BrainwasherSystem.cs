@@ -64,6 +64,7 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
 
     private void Engaged(EntityUid uid, BrainwasherComponent component, EngagedEvent args)
     {
+        //Euphoria: Additions for consent systems and effect differences when removing brainwashing, QOL
         component.DoAfter = null; // Informs the component the doAfter doesn't exist anymore
 
         if (args.Cancelled) // Now we can let the handlers do our doafter work again yippie :DD
@@ -111,6 +112,7 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
     {
         if (HasComp<BorgChassisComponent>(target))
             return;
+        //Euphoria: we gotta make a version of this for borgs, the kinky hacking agenda MUST be upheld!!!
 
         TryGetNetEntity(target, out var netEntity);
         if (netEntity == null || component.DoAfter != null)

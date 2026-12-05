@@ -27,6 +27,7 @@ public sealed partial class BrainwashMenu : FancyWindow
 
     private void RemoveBrainwashing(EntityUid uid)
     {
+        //Euphoria: New button and removal function for comfort reasons
         CompulsionDisplayContainer.Children.Clear();
         OnSnapOut?.Invoke(uid);
         Close();

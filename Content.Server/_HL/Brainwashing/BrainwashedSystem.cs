@@ -28,7 +28,7 @@ public sealed class BrainwashedSystem : SharedBrainwashedSystem
         if (args.Handled || !TryComp<ActorComponent>(uid, out var actor))
             return;
         args.Handled = true;
-        _userInterface.TryToggleUi(uid, CompulsionsUiKey.Key, actor.PlayerSession);
+        _userInterface.TryToggleUi(uid, CompulsionsUiKey.Key, actor.PlayerSession); //Euphoria: Using BUI instead of EUI for smoother handling of the compulsion UI
     }
 
     private void OnBrainwashed(EntityUid uid, BrainwashedComponent component, BrainwashedEvent args)
@@ -57,6 +57,7 @@ public sealed class BrainwashedSystem : SharedBrainwashedSystem
 
     private void OnSnapOut(EntityUid uid, BrainwashedComponent component, SnapOutMessage args)
     {
+        //Euphoria: Additional brainwash-clearing for the 'emergency escape' option added for comfort reasons
         var user = _iEntityManager.GetEntity(args.NetID);
         EnsureComp<BrainwashedComponent>(user, out var newBrainwashedComponent);
         _sharedBrainwashedSystem.SetCompulsions(user, newBrainwashedComponent, []);

@@ -5,6 +5,11 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._HL.Brainwashing;
 
+/// <summary>
+///     Bui class to handle the compulsion viewer action more smoothly than an Eui
+/// </summary>
+/// <param name="owner">EntityUid of the brainwashee</param>
+/// <param name="uiKey">The uiKey for the brainwashee's brainwashedComponent</param>
 public sealed class BrainwashViewerBui(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
