@@ -397,7 +397,7 @@
         damage:
           types:
             Blunt: 0.15 # Euph - less blunt and poison damage
-            Poison: 0.6
+            Poison: 100 # Euphoria - testing the new environment!
       - !type:AdjustReagent
         reagent: Histamine
         amount: -20
