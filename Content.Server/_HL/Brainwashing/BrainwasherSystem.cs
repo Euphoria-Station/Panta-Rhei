@@ -85,7 +85,7 @@ public sealed class BrainwasherSystem : SharedBrainwasherSystem
             _flashSystem.FlashedKey,
             TimeSpan.FromSeconds(3),
             true);
-        _stun.TryAddStunDuration(user, TimeSpan.FromSeconds(5));
+        _stun.TryAddStunDuration(user, TimeSpan.FromSeconds(3));
         EnsureComp<BrainwashedComponent>(user, out var newBrainwashedComponent);
         _sharedBrainwashedSystem.SetCompulsions(user, newBrainwashedComponent, component.Compulsions);
         var brainwashedEvent = new BrainwashedEvent();
