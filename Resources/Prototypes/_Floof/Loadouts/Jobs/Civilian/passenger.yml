@@ -288,6 +288,12 @@
     jumpsuit: ClothingUniformJumpsuitCatsuitShiny
   groupBy: "lewdsuit"
 
+- type: loadout # Euphoria
+  id: ClothingUniformJumpsuitCatsuitBlank
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCatsuitBlank
+  groupBy: "lewdsuit"
+
 - type: loadout
   id: ClothingUniformLoinClothWhite
   equipment:
@@ -1529,10 +1535,10 @@
   groupBy: "smokeables"
 
 - type: loadout
-  id: CigPackSyndicate
+  id: CigPackSyndicateFake
   storage:
     back:
-    - CigPackSyndicate
+    - CigPackSyndicateFake
   groupBy: "smokeables"
 
 - type: loadout
@@ -1584,10 +1590,10 @@
   groupBy: "air tanks"
 
 - type: loadout
-  id: MedkitFilled
+  id: Gauze
   storage:
     back:
-    - MedkitFilled
+    - Gauze
 
 - type: loadout
   id: LunchboxGenericFilledRandom
@@ -1854,6 +1860,13 @@
   id: ClothingEyesEyepatch
   equipment:
     eyes: ClothingEyesEyepatch
+  groupBy: "eyepatches" # Euphoria
+
+- type: loadout # Euphoria
+  id: ClothingEyesEyepatchWhite
+  equipment:
+    eyes: ClothingEyesEyepatchWhite
+  groupBy: "eyepatches"
 
 - type: loadout
   id: ClothingEyesGlassesGar
@@ -2298,6 +2311,12 @@
   equipment:
     undergarmentBottom: ClothingUnderUnderwearBoxersHeart
   groupBy: "boxers"
+
+- type: loadout
+  id: ClothingUnderUnderwearJockstrap
+  equipment:
+    undergarmentBottom: ClothingUnderUnderwearJockstrap
+  groupBy: "jockstraps"
 
 # socks
 - type: loadout

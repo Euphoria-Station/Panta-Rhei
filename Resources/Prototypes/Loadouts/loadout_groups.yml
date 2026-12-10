@@ -4,7 +4,7 @@
   parent: [TrinketsFloofstation] # Floofstation
   name: loadout-group-trinkets
   minLimit: 0
-  maxLimit: 5 # Floof - increase by 2
+  maxLimit: 7 # Floof - increase by 2 ## Euphoria - increase by another 2
   loadouts:
   - FlowerWreath
   - Hairflower
@@ -90,6 +90,7 @@
   - MatchboxGorlex
   - NoviceMark # from imp
   # End DeltaV Additions
+  - EyepatchWhite # Euphoria
 
 - type: loadoutGroup
   id: Glasses
@@ -174,6 +175,7 @@
   - CaptainFormalSkirt
   - CaptainJumpsuitFormal
   - CaptainJumpskirtFormal
+  - CaptainLongJumpskirt # Euph
 
 - type: loadoutGroup
   id: CaptainNeck
@@ -1079,6 +1081,7 @@
   minLimit: 0
   loadouts:
   - LizardPlushieQuartermaster
+  - ClothingEyesGlassesLOsShades # Euphoria
 
 - type: loadoutGroup
   id: CargoTechnicianHead
@@ -1099,6 +1102,7 @@
   - ClothingUniformJumpskirtCargoTechRomper # DeltaV
   - CargoTechnicianJumpsuit
   - CargoTechnicianJumpskirt
+  - CargoTechLongJumpskirt # Euph
 
 - type: loadoutGroup
   id: CargoTechnicianBackpack
@@ -1272,6 +1276,7 @@
   - StationEngineerJumpsuit
   - StationEngineerJumpskirt
   - StationEngineerHazardsuit
+  - StationEngineerLongJumpskirt # Euph
   - SeniorEngineerJumpsuit
   - SeniorEngineerJumpskirt
 
@@ -1476,6 +1481,7 @@
   loadouts:
   - ScientistJumpsuit
   - ScientistJumpskirt
+  - ScientistLongJumpskirt # Euph
   # Begin DeltaV changes
   #- RoboticistJumpsuit # Moved to RoboticistJumpsuit
   #- RoboticistJumpskirt # Moved to RoboticistJumpsuit
@@ -1601,7 +1607,7 @@
   # Begin DeltaV changes
   - ScarfBlue
   - ScarfBlack
-  - SecurityPoncho # Euph - Readded the SecPoncho after DV killed it. 
+  - SecurityPoncho # Euph - Readded the SecPoncho after DV killed it.
   - HeadOfSecurityRobe
   - HeadOfSecurityCloakBoat
   # End DeltaV changes
@@ -1698,6 +1704,7 @@
   - SecurityJumpskirt
   - SecurityJumpsuitGrey
   - SecurityJumpskirtGrey
+  - SecurityLongJumpskirt # Euph
   # Begin DeltaV changes
   - SecurityJumpsuitWhite
   - SecurityJumpskirtWhite
@@ -1781,7 +1788,7 @@
   - DetectiveTie
   - ScarfBlue # DeltaV - Was ScarfRed
   - SecurityPoncho # DeltaV
-  # Euph - Readded the SecPoncho after DV killed it. 
+  # Euph - Readded the SecPoncho after DV killed it.
 
 - type: loadoutGroup
   id: DetectiveJumpsuit
@@ -1937,6 +1944,7 @@
   loadouts:
   - MedicalDoctorJumpsuit
   - MedicalDoctorJumpskirt
+  - MedicalLongJumpskirt # Euph
   - SeniorPhysicianJumpsuit
   - SeniorPhysicianJumpskirt
   - MedicalBlueScrubs

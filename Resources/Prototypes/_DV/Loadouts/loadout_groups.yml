@@ -80,6 +80,7 @@
   loadouts:
   - ClownMask
   - BlushingClownMask
+  - ClownNose # Euphoria
 
 ## Mime
 - type: loadoutGroup
@@ -447,7 +448,7 @@
 
 - type: loadoutGroup
   id: SecurityAllFirearm
-  parent: [FloofSecurityFirearm, Shoalpistolcommand] # Floofstation
+  parent: [SecurityFirearm, Shoalpistolcommand] # Euphroia - fix the parenting, was FloofSecurityFirearm but that is a part of the parent SecurityFirearm
   name: loadout-group-all-gun
   minLimit: 0
   maxLimit: 1
@@ -511,7 +512,7 @@
   maxLimit: 1
   loadouts:
   - SecurityGlasses
-  - PrescriptionSecurityGlasses
+#  - PrescriptionSecurityGlasses # Euphoria Change - Removed from loadout
   - SecurityHud
   - SecurityEyePatchHud
   - PrescriptionSecurityHud
