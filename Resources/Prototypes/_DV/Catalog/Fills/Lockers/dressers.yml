@@ -24,6 +24,7 @@
         - id: ClothingUniformJumpskirtCapFormalDress
         - id: ClothingUniformJumpsuitCaptainFormal
         - id: ClothingUniformJumpskirtCaptainFormal
+        - id: ClothingUniformCaptainLongJumpskirt
         # Eyes
         - id: ClothingEyesGlassesSunglasses
         # Hats
