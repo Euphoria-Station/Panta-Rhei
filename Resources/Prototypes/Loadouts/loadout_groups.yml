@@ -172,6 +172,8 @@
   - CaptainJumpskirt
   - CaptainFormalSuit
   - CaptainFormalSkirt
+  - CaptainJumpsuitFormal
+  - CaptainJumpskirtFormal
 
 - type: loadoutGroup
   id: CaptainNeck

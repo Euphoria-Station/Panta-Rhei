@@ -1,0 +1,9 @@
+- type: loadout
+  id: CaptainJumpsuitFormal
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCaptainFormal
+
+- type: loadout
+  id: CaptainJumpskirtFormal
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCaptainFormal
