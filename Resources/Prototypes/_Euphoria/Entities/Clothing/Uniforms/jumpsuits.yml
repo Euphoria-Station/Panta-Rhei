@@ -85,7 +85,7 @@
     sprite: _Euphoria/Clothing/Uniforms/Jumpskirt/captain_formal_jumpskirt.rsi
 
 - type: entity
-parent: ClothingUniformSkirtBase
+  parent: ClothingUniformSkirtBase
   id: ClothingUniformCaptainLongJumpskirt
   name: captain's long jumpskirt
   description: This captain's jumpskirt has added length, for hiding all those pesky government secrets.
