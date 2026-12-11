@@ -7543,3 +7543,36 @@ Entries:
         just like crushers.
   id: 932
   time: '2026-12-08T10:35:25.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: >-
+        Station records should now display proper custom species names and not
+        refresh your entire screen when trying to look at a players record with
+        one.
+  id: 933
+  time: '2026-12-10T09:42:28.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Security should now have access to the blue svalinn again
+    - type: Fix
+      message: >-
+        Give security access to the red senor security officer jumpsuit and
+        skirts.
+  id: 934
+  time: '2026-12-10T09:43:14.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Station borgs should now be able to see job icons again.
+  id: 935
+  time: '2026-12-10T09:44:07.0000000+00:00'
+- author: ScarlettJFG
+  changes:
+    - type: Fix
+      message: >-
+        Slime's Delight had the wrong effects according to comments in the file,
+        This has been fixed.
+  id: 936
+  time: '2026-12-10T09:45:13.0000000+00:00'
