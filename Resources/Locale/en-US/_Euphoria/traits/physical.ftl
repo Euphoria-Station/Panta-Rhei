@@ -30,8 +30,11 @@ trait-plasteel-knuckles-name = Plasteel Knuckles
 trait-crushing-jaws-name = Crushing Jaws
 
 trait-weakservos-name = Weak Servos
-trait-weakservos-desc = 
+trait-weakservos-desc =
     Your servo motors and actuators are either ancient, cheap or damaged, or your hydraulics' pressure is low... or you're just built underpowered.
     One thing is sure, you're weak.
-    Your stamina pool reduced by a third, making you quite vulnerable to shoving and stunning attacks. 
+    Your stamina pool reduced by a third, making you quite vulnerable to shoving and stunning attacks.
     You also deal 10% less slash, piercing, 15% less blunt and 20% less asphyxiation melee damage, and your prying time is 20% higher.
+
+trait-unholy-name = Unholy
+trait-unholy-desc = Due to connections with the Noosphere, religion or your upbringing you are susceptible to holy damage from other sources such as holy water and the bible.
