@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 268.0.0
+  engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 05/24/2026 18:22:57
-  entityCount: 30509
+  time: 12/06/2026 00:16:05
+  entityCount: 30511
 maps:
 - 1
 grids:
@@ -11910,6 +11910,9 @@ entities:
     - type: SpreaderGrid
     - type: ImplicitRoof
     - type: NavMap
+    - type: TileHistory
+      chunkHistory: {}
+    - type: ExplosionAirtightGrid
 - proto: ActionStethoscope
   entities:
   - uid: 30956
@@ -15578,7 +15581,7 @@ entities:
       pos: -20.5,-15.5
       parent: 6747
     - type: Door
-      secondsUntilStateChange: -267515.3
+      secondsUntilStateChange: -267706.5
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -22352,13 +22355,6 @@ entities:
     - type: Transform
       pos: 40.5,40.5
       parent: 6747
-- proto: Autoclave
-  entities:
-  - uid: 30957
-    components:
-    - type: Transform
-      pos: 13.5,-33.5
-      parent: 6747
 - proto: Autolathe
   entities:
   - uid: 3473
@@ -24768,7 +24764,7 @@ entities:
     - type: Transform
       pos: 29.67707,15.587716
       parent: 6747
-- proto: BoxPerformer
+- proto: BoxPerformerDV
   entities:
   - uid: 11338
     components:
@@ -67449,7 +67445,7 @@ entities:
       rot: 3.141592653589793 rad
       pos: -23.066906,-69.4155
       parent: 6747
-- proto: ClothingUniformJumpsuitSecBlue
+- proto: ClothingUniformJumpsuitSecWhite
   entities:
   - uid: 17307
     components:
@@ -69307,6 +69303,13 @@ entities:
     - type: Transform
       pos: 36.5,25.5
       parent: 6747
+- proto: CrateFoodCooking
+  entities:
+  - uid: 17361
+    components:
+    - type: Transform
+      pos: -42.5,-0.5
+      parent: 6747
 - proto: CrateFoodMRE
   entities:
   - uid: 11572
@@ -69420,21 +69423,13 @@ entities:
           showEnts: False
           occludes: True
           ent: null
-- proto: CrateHydroponics
+- proto: CrateHydroponicsSeeds
   entities:
-  - uid: 9378
+  - uid: 9335
     components:
     - type: Transform
       pos: -50.5,4.5
       parent: 6747
-    - type: EntityStorage
-      air:
-        volume: 200
-        immutable: False
-        temperature: 293.14673
-        moles:
-          Oxygen: 1.9122751
-          Nitrogen: 6.401964
 - proto: CrateNPCDuck
   entities:
   - uid: 11119
@@ -69443,8 +69438,8 @@ entities:
       pos: 30.5,-77.5
       parent: 6747
     - type: EntityStorage
-      open: True
       removedMasks: 28
+      open: True
 - proto: CrateNPCHamlet
   entities:
   - uid: 9090
@@ -69951,7 +69946,7 @@ entities:
       pos: 26.5,-70.5
       parent: 6747
     - type: Door
-      secondsUntilStateChange: -185816.23
+      secondsUntilStateChange: -186007.4
       state: Closing
 - proto: d4Dice
   entities:
@@ -78370,17 +78365,17 @@ entities:
   - uid: 8998
     components:
     - type: Transform
-      pos: -40.24357,3.1299498
+      pos: -40.800606,3.5363104
       parent: 6747
   - uid: 8999
     components:
     - type: Transform
-      pos: -40.420654,2.8902
+      pos: -40.225178,3.5988104
       parent: 6747
   - uid: 9000
     components:
     - type: Transform
-      pos: -40.61857,3.0778306
+      pos: -40.50038,3.6113107
       parent: 6747
   - uid: 12216
     components:
@@ -79978,68 +79973,6 @@ entities:
     components:
     - type: Transform
       pos: -29.5,-47.5
-      parent: 6747
-- proto: FigureSpawner
-  entities:
-  - uid: 3631
-    components:
-    - type: Transform
-      pos: 24.5,-60.5
-      parent: 6747
-  - uid: 3632
-    components:
-    - type: Transform
-      pos: 25.5,-60.5
-      parent: 6747
-  - uid: 3633
-    components:
-    - type: Transform
-      pos: 26.5,-60.5
-      parent: 6747
-  - uid: 3634
-    components:
-    - type: Transform
-      pos: 29.5,-60.5
-      parent: 6747
-  - uid: 11175
-    components:
-    - type: Transform
-      pos: 32.5,-82.5
-      parent: 6747
-  - uid: 11176
-    components:
-    - type: Transform
-      pos: 32.5,-82.5
-      parent: 6747
-  - uid: 11797
-    components:
-    - type: Transform
-      pos: -44.5,-35.5
-      parent: 6747
-  - uid: 11798
-    components:
-    - type: Transform
-      pos: -44.5,-36.5
-      parent: 6747
-  - uid: 11799
-    components:
-    - type: Transform
-      pos: -44.5,-37.5
-      parent: 6747
-  - uid: 22401
-    components:
-    - type: Transform
-      pos: -43.5,-71.5
-      parent: 6747
-  - uid: 22402
-    components:
-    - type: Transform
-      pos: -35.5,25.5
-      parent: 6747
-  - uid: 22403
-    components:
-    - type: Transform
-      pos: 61.5,-41.5
       parent: 6747
 - proto: filingCabinet
   entities:
@@ -123898,7 +123831,7 @@ entities:
     - type: Transform
       pos: 20.5,-66.5
       parent: 6747
-- proto: GlowstickBase
+- proto: GlowstickGreen
   entities:
   - uid: 5570
     components:
@@ -132989,8 +132922,6 @@ entities:
     - type: Transform
       pos: -11.567833,-84.51028
       parent: 6747
-- proto: HandheldHealthAnalyzerUnpowered
-  entities:
   - uid: 21623
     components:
     - type: Transform
@@ -133049,33 +132980,6 @@ entities:
     components:
     - type: Transform
       pos: 11.5264635,-17.215008
-      parent: 6747
-- proto: HatSpawner
-  entities:
-  - uid: 21403
-    components:
-    - type: Transform
-      pos: 17.5,7.5
-      parent: 6747
-  - uid: 21611
-    components:
-    - type: Transform
-      pos: 39.5,-20.5
-      parent: 6747
-  - uid: 21865
-    components:
-    - type: Transform
-      pos: -23.5,-69.5
-      parent: 6747
-  - uid: 22593
-    components:
-    - type: Transform
-      pos: 17.5,-4.5
-      parent: 6747
-  - uid: 23556
-    components:
-    - type: Transform
-      pos: -58.5,6.5
       parent: 6747
 - proto: HeatExchanger
   entities:
@@ -134219,6 +134123,13 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 60.491886,-21.499998
       parent: 6747
+- proto: KitchenAssembler
+  entities:
+  - uid: 17163
+    components:
+    - type: Transform
+      pos: -40.5,2.5
+      parent: 6747
 - proto: KitchenDeepFryer
   entities:
   - uid: 16071
@@ -134233,6 +134144,13 @@ entities:
     components:
     - type: Transform
       pos: -19.5,-18.5
+      parent: 6747
+- proto: KitchenElectricRange
+  entities:
+  - uid: 9378
+    components:
+    - type: Transform
+      pos: -41.5,3.5
       parent: 6747
 - proto: KitchenKnife
   entities:
@@ -136361,6 +136279,68 @@ entities:
     - type: Transform
       pos: 7.5,-20.5
       parent: 6747
+- proto: MechFigurineSpawner50
+  entities:
+  - uid: 3631
+    components:
+    - type: Transform
+      pos: 24.5,-60.5
+      parent: 6747
+  - uid: 3632
+    components:
+    - type: Transform
+      pos: 25.5,-60.5
+      parent: 6747
+  - uid: 3633
+    components:
+    - type: Transform
+      pos: 26.5,-60.5
+      parent: 6747
+  - uid: 3634
+    components:
+    - type: Transform
+      pos: 29.5,-60.5
+      parent: 6747
+  - uid: 11175
+    components:
+    - type: Transform
+      pos: 32.5,-82.5
+      parent: 6747
+  - uid: 11176
+    components:
+    - type: Transform
+      pos: 32.5,-82.5
+      parent: 6747
+  - uid: 11797
+    components:
+    - type: Transform
+      pos: -44.5,-35.5
+      parent: 6747
+  - uid: 11798
+    components:
+    - type: Transform
+      pos: -44.5,-36.5
+      parent: 6747
+  - uid: 11799
+    components:
+    - type: Transform
+      pos: -44.5,-37.5
+      parent: 6747
+  - uid: 22401
+    components:
+    - type: Transform
+      pos: -43.5,-71.5
+      parent: 6747
+  - uid: 22402
+    components:
+    - type: Transform
+      pos: -35.5,25.5
+      parent: 6747
+  - uid: 22403
+    components:
+    - type: Transform
+      pos: 61.5,-41.5
+      parent: 6747
 - proto: MedicalBed
   entities:
   - uid: 1956
@@ -136592,7 +136572,7 @@ entities:
       pos: 39.5,-36.5
       parent: 6747
     - type: Door
-      secondsUntilStateChange: -183719.89
+      secondsUntilStateChange: -183911.06
       state: Opening
 - proto: MicroManipulatorStockPart
   entities:
@@ -143995,6 +143975,53 @@ entities:
     components:
     - type: Transform
       pos: -97.444626,-21.606133
+      parent: 6747
+- proto: PlushieSpawner50
+  entities:
+  - uid: 3750
+    components:
+    - type: Transform
+      pos: 15.5,-12.5
+      parent: 6747
+  - uid: 11794
+    components:
+    - type: Transform
+      pos: -49.5,-35.5
+      parent: 6747
+  - uid: 11795
+    components:
+    - type: Transform
+      pos: -49.5,-36.5
+      parent: 6747
+  - uid: 11796
+    components:
+    - type: Transform
+      pos: -49.5,-37.5
+      parent: 6747
+  - uid: 12874
+    components:
+    - type: Transform
+      pos: 55.5,28.5
+      parent: 6747
+  - uid: 18593
+    components:
+    - type: Transform
+      pos: 24.5,-86.5
+      parent: 6747
+  - uid: 22399
+    components:
+    - type: Transform
+      pos: -18.5,-75.5
+      parent: 6747
+  - uid: 22400
+    components:
+    - type: Transform
+      pos: -40.5,-63.5
+      parent: 6747
+  - uid: 30121
+    components:
+    - type: Transform
+      pos: 23.5,-82.5
       parent: 6747
 - proto: PonderingOrb
   entities:
@@ -151566,6 +151593,33 @@ entities:
     components:
     - type: Transform
       pos: -12.5,-76.5
+      parent: 6747
+- proto: RandomHatSpawner
+  entities:
+  - uid: 21403
+    components:
+    - type: Transform
+      pos: 17.5,7.5
+      parent: 6747
+  - uid: 21611
+    components:
+    - type: Transform
+      pos: 39.5,-20.5
+      parent: 6747
+  - uid: 21865
+    components:
+    - type: Transform
+      pos: -23.5,-69.5
+      parent: 6747
+  - uid: 22593
+    components:
+    - type: Transform
+      pos: 17.5,-4.5
+      parent: 6747
+  - uid: 23556
+    components:
+    - type: Transform
+      pos: -58.5,6.5
       parent: 6747
 - proto: RandomInstruments
   entities:
@@ -168296,7 +168350,7 @@ entities:
     - type: Transform
       pos: 31.5,-61.5
       parent: 6747
-- proto: SpawnMobSmileCore
+- proto: SpawnMobSmile
   entities:
   - uid: 16859
     components:
@@ -168375,6 +168429,11 @@ entities:
     components:
     - type: Transform
       pos: 20.5,-50.5
+      parent: 6747
+  - uid: 30236
+    components:
+    - type: Transform
+      pos: 23.5,-25.5
       parent: 6747
 - proto: SpawnPointBotanist
   entities:
@@ -168701,13 +168760,6 @@ entities:
     components:
     - type: Transform
       pos: -31.5,17.5
-      parent: 6747
-- proto: SpawnPointMedicalBorg
-  entities:
-  - uid: 30236
-    components:
-    - type: Transform
-      pos: 23.5,-25.5
       parent: 6747
 - proto: SpawnPointMedicalDoctor
   entities:
@@ -175519,53 +175571,6 @@ entities:
     - type: Transform
       pos: 26.515469,-71.383255
       parent: 6747
-- proto: ToySpawner
-  entities:
-  - uid: 3750
-    components:
-    - type: Transform
-      pos: 15.5,-12.5
-      parent: 6747
-  - uid: 11794
-    components:
-    - type: Transform
-      pos: -49.5,-35.5
-      parent: 6747
-  - uid: 11795
-    components:
-    - type: Transform
-      pos: -49.5,-36.5
-      parent: 6747
-  - uid: 11796
-    components:
-    - type: Transform
-      pos: -49.5,-37.5
-      parent: 6747
-  - uid: 12874
-    components:
-    - type: Transform
-      pos: 55.5,28.5
-      parent: 6747
-  - uid: 18593
-    components:
-    - type: Transform
-      pos: 24.5,-86.5
-      parent: 6747
-  - uid: 22399
-    components:
-    - type: Transform
-      pos: -18.5,-75.5
-      parent: 6747
-  - uid: 22400
-    components:
-    - type: Transform
-      pos: -40.5,-63.5
-      parent: 6747
-  - uid: 30121
-    components:
-    - type: Transform
-      pos: 23.5,-82.5
-      parent: 6747
 - proto: TrashBag
   entities:
   - uid: 3811
@@ -176336,10 +176341,10 @@ entities:
     - Anchorable
 - proto: VendingMachineSustenance
   entities:
-  - uid: 9335
+  - uid: 17230
     components:
     - type: Transform
-      pos: -41.5,3.5
+      pos: -41.5,-1.5
       parent: 6747
 - proto: VendingMachineTankDispenserEngineering
   entities:
@@ -194256,7 +194261,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -111986.38
+      secondsUntilStateChange: -112177.56
       state: Opening
   - uid: 3684
     components:
@@ -194268,7 +194273,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -111989.21
+      secondsUntilStateChange: -112180.39
       state: Opening
   - uid: 17483
     components:
@@ -194280,7 +194285,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -112003.58
+      secondsUntilStateChange: -112194.76
       state: Opening
   - uid: 17496
     components:

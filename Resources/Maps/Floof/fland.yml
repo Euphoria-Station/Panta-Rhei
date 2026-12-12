@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 268.0.0
+  engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 05/15/2026 15:41:56
-  entityCount: 37022
+  time: 12/06/2026 00:42:20
+  entityCount: 37024
 maps:
 - 1
 grids:
@@ -15804,6 +15804,9 @@ entities:
     - type: GridPathfinding
     - type: NavMap
     - type: ImplicitRoof
+    - type: TileHistory
+      chunkHistory: {}
+    - type: ExplosionAirtightGrid
 - proto: AcousticGuitarInstrument
   entities:
   - uid: 13351
@@ -18175,7 +18178,7 @@ entities:
       pos: 90.5,-29.5
       parent: 13329
     - type: Door
-      secondsUntilStateChange: -23961.955
+      secondsUntilStateChange: -24053.482
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -19771,7 +19774,7 @@ entities:
       pos: -15.5,-4.5
       parent: 13329
     - type: Door
-      secondsUntilStateChange: -29119.229
+      secondsUntilStateChange: -29210.756
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -29512,13 +29515,6 @@ entities:
     components:
     - type: Transform
       pos: 93.5,-33.5
-      parent: 13329
-- proto: Autoclave
-  entities:
-  - uid: 37021
-    components:
-    - type: Transform
-      pos: 9.5,56.5
       parent: 13329
 - proto: Autolathe
   entities:
@@ -111800,12 +111796,12 @@ entities:
   - uid: 10449
     components:
     - type: Transform
-      pos: 51.62683,22.595112
+      pos: 51.34672,24.833899
       parent: 13329
   - uid: 10451
     components:
     - type: Transform
-      pos: 51.423706,22.688862
+      pos: 51.496834,24.7139
       parent: 13329
 - proto: DrinkMugBlue
   entities:
@@ -113104,13 +113100,6 @@ entities:
       parent: 13329
     - type: FaxMachine
       name: Captain's Quarters
-- proto: FigureSpawner
-  entities:
-  - uid: 32776
-    components:
-    - type: Transform
-      pos: 113.5,23.5
-      parent: 13329
 - proto: filingCabinetDrawerRandom
   entities:
   - uid: 6359
@@ -158495,7 +158484,7 @@ entities:
     - type: Transform
       pos: 34.5,-31.5
       parent: 13329
-- proto: GlowstickBase
+- proto: GlowstickGreen
   entities:
   - uid: 32201
     components:
@@ -167276,19 +167265,29 @@ entities:
     - type: Transform
       pos: -21.5,21.5
       parent: 13329
+- proto: KitchenAssembler
+  entities:
+  - uid: 37021
+    components:
+    - type: Transform
+      pos: -7.5,21.5
+      parent: 13329
+  - uid: 37023
+    components:
+    - type: Transform
+      pos: 51.5,22.5
+      parent: 13329
 - proto: KitchenDeepFryer
   entities:
-  - uid: 23887
+  - uid: 1219
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -5.5,17.5
+      pos: -6.5,20.5
       parent: 13329
-  - uid: 23889
+  - uid: 37022
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -6.5,17.5
+      pos: -6.5,21.5
       parent: 13329
 - proto: KitchenElectricGrill
   entities:
@@ -167297,10 +167296,22 @@ entities:
     - type: Transform
       pos: -7.5,20.5
       parent: 13329
-  - uid: 1219
+- proto: KitchenElectricRange
+  entities:
+  - uid: 23887
     components:
     - type: Transform
-      pos: -7.5,21.5
+      pos: -6.5,17.5
+      parent: 13329
+  - uid: 23889
+    components:
+    - type: Transform
+      pos: -5.5,17.5
+      parent: 13329
+  - uid: 37024
+    components:
+    - type: Transform
+      pos: 50.5,25.5
       parent: 13329
 - proto: KitchenKnife
   entities:
@@ -169532,6 +169543,13 @@ entities:
     - type: Transform
       pos: 1.4764897,-9.408998
       parent: 13329
+- proto: MechFigurineSpawner50
+  entities:
+  - uid: 32776
+    components:
+    - type: Transform
+      pos: 113.5,23.5
+      parent: 13329
 - proto: MedicalBed
   entities:
   - uid: 7541
@@ -169593,13 +169611,6 @@ entities:
     components:
     - type: Transform
       pos: 14.5,51.5
-      parent: 13329
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 37022
-    components:
-    - type: Transform
-      pos: 8.5,53.5
       parent: 13329
 - proto: MedicalScanner
   entities:
@@ -171671,6 +171682,33 @@ entities:
     components:
     - type: Transform
       pos: 110.72576,10.415595
+      parent: 13329
+- proto: PlushieSpawner50
+  entities:
+  - uid: 4857
+    components:
+    - type: Transform
+      pos: 8.5,5.5
+      parent: 13329
+  - uid: 6766
+    components:
+    - type: Transform
+      pos: 67.5,-42.5
+      parent: 13329
+  - uid: 29363
+    components:
+    - type: Transform
+      pos: 66.5,4.5
+      parent: 13329
+  - uid: 32774
+    components:
+    - type: Transform
+      pos: 105.5,26.5
+      parent: 13329
+  - uid: 32775
+    components:
+    - type: Transform
+      pos: 110.5,28.5
       parent: 13329
 - proto: PoppySeeds
   entities:
@@ -194552,17 +194590,15 @@ entities:
       parent: 13329
 - proto: SpawnMobSmile
   entities:
-  - uid: 37010
-    components:
-    - type: Transform
-      pos: 54.5,-14.5
-      parent: 13329
-- proto: SpawnMobSmileCore
-  entities:
   - uid: 16630
     components:
     - type: Transform
       pos: 43.5,-26.5
+      parent: 13329
+  - uid: 37010
+    components:
+    - type: Transform
+      pos: 54.5,-14.5
       parent: 13329
 - proto: SpawnMobWalter
   entities:
@@ -194616,6 +194652,16 @@ entities:
     components:
     - type: Transform
       pos: 36.5,-21.5
+      parent: 13329
+  - uid: 36224
+    components:
+    - type: Transform
+      pos: 6.5,44.5
+      parent: 13329
+  - uid: 36226
+    components:
+    - type: Transform
+      pos: 4.5,43.5
       parent: 13329
 - proto: SpawnPointBotanist
   entities:
@@ -194844,18 +194890,6 @@ entities:
     components:
     - type: Transform
       pos: -22.5,61.5
-      parent: 13329
-- proto: SpawnPointMedicalBorg
-  entities:
-  - uid: 36224
-    components:
-    - type: Transform
-      pos: 6.5,44.5
-      parent: 13329
-  - uid: 36226
-    components:
-    - type: Transform
-      pos: 4.5,43.5
       parent: 13329
 - proto: SpawnPointMedicalDoctor
   entities:
@@ -204958,33 +204992,6 @@ entities:
     components:
     - type: Transform
       pos: 81.526825,53.41681
-      parent: 13329
-- proto: ToySpawner
-  entities:
-  - uid: 4857
-    components:
-    - type: Transform
-      pos: 8.5,5.5
-      parent: 13329
-  - uid: 6766
-    components:
-    - type: Transform
-      pos: 67.5,-42.5
-      parent: 13329
-  - uid: 29363
-    components:
-    - type: Transform
-      pos: 66.5,4.5
-      parent: 13329
-  - uid: 32774
-    components:
-    - type: Transform
-      pos: 105.5,26.5
-      parent: 13329
-  - uid: 32775
-    components:
-    - type: Transform
-      pos: 110.5,28.5
       parent: 13329
 - proto: TrainingBomb
   entities:

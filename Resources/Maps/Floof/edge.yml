@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 270.1.0
+  engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 07/14/2026 17:56:04
-  entityCount: 21647
+  time: 12/06/2026 00:31:44
+  entityCount: 21644
 maps:
 - 1
 grids:
@@ -11029,6 +11029,8 @@ entities:
     - type: Transform
       pos: -31.5,4.5
       parent: 2
+    - type: AccessReader
+      accessListsOriginal: []
   - uid: 21155
     components:
     - type: Transform
@@ -14043,13 +14045,6 @@ entities:
     components:
     - type: Transform
       pos: 7.5,-49.5
-      parent: 2
-- proto: Autoclave
-  entities:
-  - uid: 21615
-    components:
-    - type: Transform
-      pos: 18.5,25.5
       parent: 2
 - proto: Autolathe
   entities:
@@ -46920,6 +46915,13 @@ entities:
     - type: Transform
       pos: -44.5,-5.5
       parent: 2
+- proto: ClosetChefFilled
+  entities:
+  - uid: 17999
+    components:
+    - type: Transform
+      pos: -14.5,18.5
+      parent: 2
 - proto: ClosetEmergencyFilledRandom
   entities:
   - uid: 773
@@ -49464,10 +49466,10 @@ entities:
     - type: Transform
       pos: 15.5,26.5
       parent: 2
-  - uid: 19066
+  - uid: 8495
     components:
     - type: Transform
-      pos: -60.5,1.5
+      pos: -60.5,0.5
       parent: 2
 - proto: CrateFunSprayPaints
   entities:
@@ -56821,17 +56823,17 @@ entities:
   - uid: 7361
     components:
     - type: Transform
-      pos: -59.26182,2.693884
+      pos: -60.346188,-1.0687857
       parent: 2
   - uid: 7362
     components:
     - type: Transform
-      pos: -59.428486,2.4645584
+      pos: -60.498302,-1.5659573
       parent: 2
   - uid: 7363
     components:
     - type: Transform
-      pos: -59.657654,2.6521893
+      pos: -60.72247,-1.4779572
       parent: 2
   - uid: 7364
     components:
@@ -61393,7 +61395,7 @@ entities:
       pos: 40.5,14.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -138523.05
+      secondsUntilStateChange: -138731.34
       state: Closing
     - type: DeviceNetwork
       deviceLists:
@@ -62717,16 +62719,6 @@ entities:
       linearDamping: 0
       canCollide: False
     - type: InsideEntityStorage
-  - uid: 20556
-    components:
-    - type: Transform
-      pos: -14.6677265,18.473711
-      parent: 2
-  - uid: 20557
-    components:
-    - type: Transform
-      pos: -14.366319,18.579205
-      parent: 2
 - proto: FoodMeatPenguin
   entities:
   - uid: 19550
@@ -98128,13 +98120,6 @@ entities:
     - type: Physics
       angularDamping: 0
       linearDamping: 0
-- proto: HatSpawner
-  entities:
-  - uid: 12014
-    components:
-    - type: Transform
-      pos: -38.5,17.5
-      parent: 2
 - proto: HeatExchanger
   entities:
   - uid: 12015
@@ -99312,6 +99297,13 @@ entities:
     - type: Physics
       angularDamping: 0
       linearDamping: 0
+- proto: KitchenAssembler
+  entities:
+  - uid: 17998
+    components:
+    - type: Transform
+      pos: -59.5,2.5
+      parent: 2
 - proto: KitchenDeepFryer
   entities:
   - uid: 1936
@@ -99325,6 +99317,13 @@ entities:
     components:
     - type: Transform
       pos: 34.5,16.5
+      parent: 2
+- proto: KitchenElectricRange
+  entities:
+  - uid: 582
+    components:
+    - type: Transform
+      pos: -60.5,1.5
       parent: 2
 - proto: KitchenMicrowave
   entities:
@@ -99560,22 +99559,6 @@ entities:
     components:
     - type: Transform
       pos: 33.182594,21.760683
-      parent: 2
-- proto: LeftLegSkeleton
-  entities:
-  - uid: 21150
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -27.090305,-28.514025
-      parent: 2
-- proto: LeftLegSpider
-  entities:
-  - uid: 16227
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -7.3884172,19.412594
       parent: 2
 - proto: Lighter
   entities:
@@ -100718,13 +100701,6 @@ entities:
     - type: Transform
       pos: 28.5,5.5
       parent: 2
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 21616
-    components:
-    - type: Transform
-      pos: 21.5,21.5
-      parent: 2
 - proto: MedicalScanner
   entities:
   - uid: 12292
@@ -101857,12 +101833,44 @@ entities:
     - type: Transform
       pos: -14.342051,-26.350395
       parent: 2
+- proto: OrganArachnidLegLeft
+  entities:
+  - uid: 16227
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -7.3884172,19.412594
+      parent: 2
 - proto: OrganHumanKidneys
   entities:
   - uid: 12353
     components:
     - type: Transform
       pos: -38.592125,-22.352108
+      parent: 2
+- proto: OrganSkeletonPersonArmRight
+  entities:
+  - uid: 21149
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -26.184055,-28.514025
+      parent: 2
+- proto: OrganSkeletonPersonLegLeft
+  entities:
+  - uid: 21150
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -27.090305,-28.514025
+      parent: 2
+- proto: OrganSkeletonPersonTorso
+  entities:
+  - uid: 21146
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -26.246555,-28.576525
       parent: 2
 - proto: OxygenCanister
   entities:
@@ -102871,15 +102879,15 @@ entities:
       parent: 2
 - proto: PlushieSlimeBartender
   entities:
-  - uid: 21356
-    components:
-    - type: Transform
-      pos: 1.4199672,-12.547188
-      parent: 2
   - uid: 8510
     components:
     - type: Transform
       pos: -57.487587,4.489479
+      parent: 2
+  - uid: 21356
+    components:
+    - type: Transform
+      pos: 1.4199672,-12.547188
       parent: 2
 - proto: PlushieSpaceLizard
   entities:
@@ -107372,12 +107380,6 @@ entities:
     - type: Transform
       pos: -15.5,16.5
       parent: 2
-  - uid: 582
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -14.5,18.5
-      parent: 2
   - uid: 928
     components:
     - type: Transform
@@ -108946,6 +108948,13 @@ entities:
     components:
     - type: Transform
       pos: 44.5,16.5
+      parent: 2
+- proto: RandomHatSpawner
+  entities:
+  - uid: 12014
+    components:
+    - type: Transform
+      pos: -38.5,17.5
       parent: 2
 - proto: RandomInstruments
   entities:
@@ -113425,14 +113434,6 @@ entities:
     components:
     - type: Transform
       pos: 29.063498,29.252666
-      parent: 2
-- proto: RightArmSkeleton
-  entities:
-  - uid: 21149
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -26.184055,-28.514025
       parent: 2
 - proto: RightLegBorg
   entities:
@@ -117956,7 +117957,7 @@ entities:
     - type: Transform
       pos: -49.5,30.5
       parent: 2
-- proto: SpawnMobSmileCore
+- proto: SpawnMobSmile
   entities:
   - uid: 21624
     components:
@@ -118050,6 +118051,11 @@ entities:
     components:
     - type: Transform
       pos: -38.5,41.5
+      parent: 2
+  - uid: 21517
+    components:
+    - type: Transform
+      pos: 20.5,6.5
       parent: 2
 - proto: SpawnPointBotanist
   entities:
@@ -118403,13 +118409,6 @@ entities:
     components:
     - type: Transform
       pos: 34.5,11.5
-      parent: 2
-- proto: SpawnPointMedicalBorg
-  entities:
-  - uid: 21517
-    components:
-    - type: Transform
-      pos: 20.5,6.5
       parent: 2
 - proto: SpawnPointMedicalDoctor
   entities:
@@ -123760,14 +123759,6 @@ entities:
     - type: Transform
       pos: 16.230019,28.339561
       parent: 2
-- proto: TorsoSkeleton
-  entities:
-  - uid: 21146
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -26.246555,-28.576525
-      parent: 2
 - proto: ToyAmongPequeno
   entities:
   - uid: 15155
@@ -124422,6 +124413,9 @@ entities:
     - type: Transform
       pos: -29.5,3.5
       parent: 2
+    - type: AccessReader
+      accessListsOriginal:
+      - - Chemistry
   - uid: 15206
     components:
     - type: Transform
@@ -138371,6 +138365,8 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -29.5,2.5
       parent: 2
+    - type: AccessReader
+      accessListsOriginal: []
 - proto: WindoorSecureSecurityLocked
   entities:
   - uid: 17465
