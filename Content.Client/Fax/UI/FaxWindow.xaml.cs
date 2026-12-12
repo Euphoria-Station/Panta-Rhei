@@ -74,7 +74,12 @@ public sealed partial class FaxWindow : DefaultWindow
         {
             PeerSelector.Clear();
 
-            foreach (var (address, name) in state.AvailablePeers)
+            #region Euphoria: Sorted fax machine list
+            var peerArray = state.AvailablePeers.ToArray();
+            Array.Sort(peerArray, AlphabeticalSort);
+            //foreach (var (address, name) in state.AvailablePeers) Euphoria: use sorted peer array.
+            foreach (var (address, name) in peerArray)
+            #endregion
             {
                 var id = AddPeerSelect(name, address);
                 if (address == state.DestinationAddress)
@@ -99,4 +104,17 @@ public sealed partial class FaxWindow : DefaultWindow
         else
             PaperButton.Text = Loc.GetString("fax-machine-ui-paper-button-normal");
     }
+
+    #region Euphoria: Sorted fax machine list
+    private int AlphabeticalSort(KeyValuePair<string, string> x, KeyValuePair<string, string> y)
+    {
+        if (string.IsNullOrEmpty(x.Value))
+            return -1;
+
+        if (string.IsNullOrEmpty(y.Value))
+            return 1;
+
+        return x.Value.CompareTo(y.Value);
+    }
+    #endregion
 }

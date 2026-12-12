@@ -41,6 +41,7 @@ public sealed partial class AdminFaxWindow : DefaultWindow
 
     public void PopulateFaxes(List<AdminFaxEntry> faxes)
     {
+        faxes.Sort(AlphabeticalSort); // Euphoria: Sorted fax machine list
         for (var i = 0; i < faxes.Count; i++)
         {
             var fax = faxes[i];
@@ -101,4 +102,17 @@ public sealed partial class AdminFaxWindow : DefaultWindow
         var locked = LockPageCheckbox.Pressed;
         OnMessageSend?.Invoke((faxEntity.Value, title, from, message, stamp, stampColor, locked));
     }
+
+    #region Euphoria: Sorted fax machine list
+    private int AlphabeticalSort(AdminFaxEntry x, AdminFaxEntry y)
+    {
+        if (string.IsNullOrEmpty(x.Name))
+            return -1;
+
+        if (string.IsNullOrEmpty(y.Name))
+            return 1;
+
+        return x.Name.CompareTo(y.Name);
+    }
+    #endregion
 }
