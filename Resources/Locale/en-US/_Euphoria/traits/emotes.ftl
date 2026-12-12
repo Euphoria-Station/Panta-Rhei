@@ -10,3 +10,5 @@ trait-emote-lizard = Unathi Emotes
 trait-emote-lizard-description = This will replace your standard species emotes with that of a Lizard Person. Note: Some emotes will not display in the emote wheel but the chat trigger will work.
 trait-emote-shadekin-alt = Alternate Shadekin Emotes
 trait-emote-shadekin-alt-description = This will replace your standard shadekin emotes with alternate versions. Note: Some emotes will not display in the emote wheel but the chat trigger will work.
+trait-emote-ovinia = Ovinia Emotes
+trait-emote-ovinia-description = This will replace your standard species emotes with that of a Ovinia. Note: Some emotes will not display in the emote wheel but the chat trigger will work.
