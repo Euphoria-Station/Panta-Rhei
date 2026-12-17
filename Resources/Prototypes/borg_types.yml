@@ -20,6 +20,8 @@
   - BorgModuleAnomaly
   radioChannels:
   - Science
+  addComponents:
+    - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to gen borgs as base.
 
   # Visual
   inventoryTemplateId: borgShort
@@ -62,6 +64,7 @@
   - type: Fiber
     fiberMaterial: fibers-plasteel
     fiberColor: fibers-orange
+  - type: Crawler # Euphoria - Quadborgs had it prior to parenting, so it's been added to engi borgs as base.
 
   radioChannels:
   - Engineering
@@ -113,6 +116,7 @@
     fiberColor: fibers-brown
   - type: AccessReader
     access: [["Command"], ["Robotics"], ["Salvage"]]
+  - type: Crawler # Euphoria - Quadborgs had it prior to parenting, so it's been added to salv borgs as base.
 
   radioChannels:
   - Supply
@@ -164,6 +168,7 @@
     fiberColor: fibers-purple
   - type: AccessReader
     access: [["Command"], ["Robotics"], ["Janitor"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to jani borgs as base.
 
   radioChannels:
   - Science
@@ -234,6 +239,7 @@
     fiberColor: fibers-white
   - type: AccessReader # DeltaV - departmental access
     access: [["Command"], ["Robotics"], ["Medical"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to med borgs as base.
 
   # Visual
   inventoryTemplateId: borgDutch
@@ -291,6 +297,7 @@
   addComponents: # DeltaV - departmental access
   - type: AccessReader
     access: [["Command"], ["Robotics"], ["Service"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to service borgs as base.
 
   # Visual
   inventoryTemplateId: borgTall
