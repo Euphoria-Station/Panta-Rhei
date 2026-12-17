@@ -1757,7 +1757,7 @@
         volume: 1
   - type: EmitSoundOnLand
     sound: &land239
-      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_hiss1.ogg
       params:
         volume: 2
         variation: 0.1
