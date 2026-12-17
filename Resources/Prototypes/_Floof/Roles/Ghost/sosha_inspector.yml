@@ -1,0 +1,296 @@
+#A base objective in case we want to make more
+- type: entity
+  abstract: true
+  parent: BaseObjective
+  id: BaseSOSHAInspectorObjective
+  components:
+  - type: Objective
+    difficulty: 1.5 #Difficulty doesn't matter with how this is used, but it's set anyway
+    issuer: objective-issuer-sosha
+  - type: RoleRequirement
+    roles:
+    - SOSHAInspectorRole
+
+#This role doesn't really have any attainable objectives rn, so just... don't die.
+- type: entity
+  parent: [BaseSOSHAInspectorObjective, BaseSurviveObjective]
+  id: SOSHAInspectorSurviveObjective
+  name: Inspect the station and live to write your report.
+  description: Beware of handsome engineers.
+  components:
+  - type: Objective
+    icon: #Make this objective's icon a wrench
+      sprite: Objects/Tools/wrench.rsi
+      state: icon
+
+#The specific type of antagonist the SOSHA Inspector is
+- type: antag
+  id: SOSHAInspectorAntagPrototype
+  name: roles-antag-sosha-inspector-name
+  antagonist: true
+  setPreference: false
+  objective: roles-antag-sosha-inspector-objective
+
+# Mind Role
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleSOSHAInspector
+  name: SOSHA Inspector Role
+  components:
+  - type: MindRole
+    antagPrototype: SOSHAInspectorAntagPrototype
+    subtype: role-subtype-sosha-inspector
+    roleType: EmployeeSOSHA
+  - type: SOSHAInspectorRole
+
+#Gear/apparel for the SOSHA Inspector to spawn in with.
+- type: startingGear
+  id: SOSHAInspectorGear
+  equipment:
+    id: SOSHAPDA
+    ears: ClothingHeadsetEngineering
+    jumpsuit: ClothingUniformJumpsuitSOSHAInspector
+    shoes: ClothingShoesBootsWork
+    back: ClothingBackpackDuffel
+    neck: ClothingNeckSOSHABadge
+    head: ClothingHeadHatHardhatWhite
+    belt: ClothingBeltUtilitySOSHAFilled
+  storage:
+    back:
+    - BoxFolderSOSHAClipboardThreePapers
+    - PowerCellHigh
+    - PowerCellHigh
+    - ClothingOuterCoatSOSHAOveralls
+    - ClothingOuterCoatSOSHAWindbreaker
+
+#Spawn Point entity for the event to place somewhere.
+#Opens up a ghost role so people can take it.
+- type: entity
+  categories: [ HideSpawnMenu, Spawner ]
+  parent: BaseAntagSpawner
+  id: SpawnPointSOSHAInspector
+  components:
+  - type: GhostRole
+    name: ghost-role-information-sosha-inspector-name
+    description: ghost-role-information-sosha-inspector-description
+    rules: ghost-role-information-civil-antagonist-rules
+    mindRoles:
+    - MindRoleSOSHAInspector
+    raffle:
+      settings: default
+  - type: Sprite
+    sprite: Objects/Tools/wrench.rsi
+    state: icon
+
+# Event that can be rolled to set up the ghost role
+- type: entity
+  parent: BaseGameRule
+  id: SOSHAInspectorSpawn
+  components:
+  - type: StationEvent
+    weight: 8
+    duration: null
+    earliestStart: 30
+    reoccurrenceDelay: 60 # I don't think this makes sense to be here but oh well, no harm.
+    minimumPlayers: 10
+    maxOccurrences: 1 #This event can only occur once in a given round
+  - type: PrecognitionResult
+    message: psionic-power-precognition-sosha-inspector-result-message
+  - type: AntagStationSpawnRule #Place the spawner somewhere a player would be placed
+  - type: AntagLoadPlayerCharacterRule #Make the ghost role into the player's selected character.
+  - type: AntagObjectives
+    objectives:
+    - SOSHAInspectorSurviveObjective
+  - type: AntagSelection
+    agentName: sosha-inspector-round-end-agent-name
+    definitions:
+    - spawnerPrototype: SpawnPointSOSHAInspector
+      min: 1
+      max: 1
+      pickPlayer: false
+      startingGear: SOSHAInspectorGear
+      roleLoadout:
+      - RoleSurvivalStandard #ABSOLUTELY NECESSARY OR VOX WILL NOT HAVE NITROGEN GEAR
+      briefing:
+        text: sosha-inspector-role-greeting
+        color: white
+        sound: /Audio/Items/beep.ogg
+      mindRoles:
+      - MindRoleSOSHAInspector
+  - type: DynamicRuleCost
+    cost: 5
+
+- type: entity
+  parent: [ ClothingNeckBase, BaseObviousBadge, GeigerCounterClothing ]
+  id: ClothingNeckSOSHABadge
+  name: SOSHA Badge
+  description: This badge is worn by SOSHA Inspectors. There's a blank spot where the mascot will be when the vision board from the planning committee gets approved by the directors, and given to an actual designer. This process is predicted to take at least two more years. It also functions as a geiger counter.
+  components:
+  - type: Sprite
+    sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
+  - type: Clothing
+    sprite: _Floof/Clothing/Neck/Misc/soshabadge.rsi
+  # - type: TypingIndicatorClothing
+  #   proto: lawyer
+  - type: WearerGetsExamineText
+    thingType: obvious-type-sosha-inspector
+
+# Special clipboard
+- type: entity
+  parent: BoxFolderClipboardEmpty
+  id: BoxFolderSOSHAClipboardEmpty
+  name: SOSHA inspector's clipboard
+  description: A hardy instrument of order built to weather and record the sins of the workplace. Legend has it that it has a picture of SOSHA's future mascot on the back. It's too bad you just can't seem to bring yourself to get a good look at the back.
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Misc/sosha-clipboard.rsi
+    layers:
+    - state: clipboard
+    - state: clipboard_paper
+      map: ["clipboard_paper"]
+      visible: false
+    - state: clipboard_pen
+      map: ["clipboard_pen"]
+      visible: false
+    - state: clipboard_over
+  - type: Item
+    sprite: _Floof/Objects/Misc/sosha-clipboard.rsi
+  - type: Clothing
+    sprite: _Floof/Objects/Misc/sosha-clipboard.rsi
+  - type: PhysicalComposition
+    materialComposition: # all metal
+      Steel: 75
+
+# Filled version of the clipboard
+- type: entity
+  parent: [BoxFolderSOSHAClipboardEmpty, BoxFolderFillThreePapers]
+  id: BoxFolderSOSHAClipboardThreePapers
+
+# Utility belt full of goodies for the purpose of reading stuff.
+- type: entity
+  id: ClothingBeltUtilitySOSHAFilled
+  parent: ClothingBeltUtility
+  suffix: Filled
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: Crowbar
+        - id: Multitool
+        - id: trayScanner
+        - id: GeigerCounter
+        - id: HandheldGPSBasic
+        - id: GasAnalyzer
+        - id: HolofanProjector
+        - id: FlashlightLantern
+
+# Clothing
+
+- type: entity
+  parent: [ClothingUniformBase, ClothingUniformFoldableBaseImpstation]
+  id: ClothingUniformJumpsuitSOSHAInspector
+  name: SOSHA inspector's jumpsuit
+  description: A jumpsuit given to the utmost sticklers. If your definition of stickler is caring about workplace safety, that is.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/Uniforms/Jumpsuit/SOSHA/sosha-jumpsuit.rsi
+  - type: Clothing
+    sprite: _Euphoria/Clothing/Uniforms/Jumpsuit/SOSHA/sosha-jumpsuit.rsi
+
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatSOSHAWindbreaker
+  name: SOSHA windbreaker
+  description: Finally, a windbreaker that's not for corpos. Wield the glorious hammer of regulation.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-windbreaker.rsi
+    layers:
+    - state: equipped-OUTERCLOTHING
+  - type: Clothing
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-windbreaker.rsi
+    clothingVisuals:
+      outerClothing:
+      - state: equipped-OUTERCLOTHING
+  - type: TemperatureProtection
+    heatingCoefficient: 0.1
+    coolingCoefficient: 0.1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.95 # match other coats protection values
+        Heat: 0.9
+
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterCoatSOSHAOveralls
+  name: SOSHA overalls
+  description: The first step in looking for workplace safety violations is looking like you star in a platformer.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-overalls.rsi
+    layers:
+    - state: icon
+  - type: Clothing
+    sprite: _Euphoria/Clothing/OuterClothing/SOSHA/sosha-overalls.rsi
+    clothingVisuals:
+      outerClothing:
+      - state: equipped-OUTERCLOTHING
+  - type: TemperatureProtection
+    heatingCoefficient: 0.1
+    coolingCoefficient: 0.1
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.95 # match other coats protection values
+        Heat: 0.9
+
+# PDA and ID stuff
+
+- type: entity
+  parent: BaseMedicalPDA
+  id: SOSHAPDA
+  name: SOSHA inspector PDA
+  description: It's safety themed.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Objects/Devices/other-roles-pda.rsi
+  - type: Icon
+    sprite: _Euphoria/Objects/Devices/other-roles-pda.rsi
+    state: pda-sosha
+  - type: Pda
+    id: SOSHAInspectorID
+  - type: PdaBorderColor
+    borderColor: "#668643"
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-sosha
+
+- type: entity
+  parent: IDCardStandard
+  id: SOSHAInspectorID
+  name: SOSHA inspector ID card
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Misc/id_cards.rsi
+    state: sosha-inspector
+  - type: Item
+    heldPrefix: gray-ish green
+  - type: IdCard
+    jobTitle: role-subtype-sosha-inspector
+    jobIcon: JobIconSOSHAInspector
+  - type: Access
+    tags:
+    - External
+    - Maintenance
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconSOSHAInspector
+  icon:
+    sprite: /Textures/_Floof/Interface/Misc/job_icons.rsi
+    state: sosha-inspector
