@@ -1756,13 +1756,13 @@
       params:
         volume: 1
   - type: EmitSoundOnLand
-    sound: &landRL
+    sound: &land239
       path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
       params:
         volume: 2
         variation: 0.1
   - type: EmitSoundOnCollide
-    sound: *landRL
+    sound: *land239
   - type: EmitSoundOnActivate
     sound:
       path: /Audio/_Floof/Voice/Reptilian/yip.ogg
