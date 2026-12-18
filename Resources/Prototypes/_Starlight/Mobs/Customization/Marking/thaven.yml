@@ -70,6 +70,7 @@
     state: eel3_behind
   - sprite: _Starlight/Mobs/Customization/thaven/taillayers.rsi
     state: eel3_front
+  shader: unshaded # Euphoria - We can have unshaded markings now
 
 - type: marking
   id: ThavenTailNurse
