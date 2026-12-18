@@ -1,10 +1,10 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 270.1.0
+  engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 06/26/2026 18:03:59
+  time: 12/06/2026 01:51:52
   entityCount: 36280
 maps:
 - 35
@@ -23078,13 +23078,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 39.412643,18.249908
       parent: 33
-- proto: Autoclave
-  entities:
-  - uid: 20775
-    components:
-    - type: Transform
-      pos: -85.5,0.5
-      parent: 33
 - proto: BalloonCorgi
   entities:
   - uid: 24415
@@ -25693,7 +25686,7 @@ entities:
     - type: Transform
       pos: 25.447983,77.3397
       parent: 33
-- proto: BoxPerformer
+- proto: BoxPerformerDV
   entities:
   - uid: 24327
     components:
@@ -72631,6 +72624,13 @@ entities:
     - type: Transform
       pos: -1.5,73.5
       parent: 33
+- proto: ClosetChefFilled
+  entities:
+  - uid: 10903
+    components:
+    - type: Transform
+      pos: -3.5,36.5
+      parent: 33
 - proto: ClosetEmergency
   entities:
   - uid: 24166
@@ -77637,13 +77637,6 @@ entities:
     components:
     - type: Transform
       pos: 30.5,13.5
-      parent: 33
-- proto: CrateVendingMachineRestockBoozeFilled
-  entities:
-  - uid: 18448
-    components:
-    - type: Transform
-      pos: 1.5,-32.5
       parent: 33
 - proto: CrayonBox
   entities:
@@ -155657,60 +155650,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 30.615702,32.10936
       parent: 33
-- proto: HatSpawner
-  entities:
-  - uid: 1270
-    components:
-    - type: Transform
-      pos: -22.5,26.5
-      parent: 33
-  - uid: 11463
-    components:
-    - type: Transform
-      pos: -15.5,91.5
-      parent: 33
-  - uid: 14896
-    components:
-    - type: Transform
-      pos: -18.5,49.5
-      parent: 33
-  - uid: 16405
-    components:
-    - type: Transform
-      pos: -24.5,-17.5
-      parent: 33
-  - uid: 17473
-    components:
-    - type: Transform
-      pos: -101.5,2.5
-      parent: 33
-  - uid: 19489
-    components:
-    - type: Transform
-      pos: 32.5,52.5
-      parent: 33
-  - uid: 27403
-    components:
-    - type: Transform
-      pos: 44.5,15.5
-      parent: 33
-  - uid: 27764
-    components:
-    - type: Transform
-      pos: 5.5,76.5
-      parent: 33
-  - uid: 34106
-    components:
-    - type: Transform
-      pos: 0.5,-10.5
-      parent: 33
-- proto: HeadHuman
-  entities:
-  - uid: 12943
-    components:
-    - type: Transform
-      pos: -5.405867,54.30053
-      parent: 33
 - proto: HeatExchanger
   entities:
   - uid: 28761
@@ -157446,6 +157385,13 @@ entities:
             Quantity: 150
     - type: Label
       currentLabel: Ammonia
+- proto: KitchenAssembler
+  entities:
+  - uid: 34708
+    components:
+    - type: Transform
+      pos: -50.5,83.5
+      parent: 33
 - proto: KitchenDeepFryer
   entities:
   - uid: 2679
@@ -157471,6 +157417,13 @@ entities:
     components:
     - type: Transform
       pos: -2.5,26.5
+      parent: 33
+- proto: KitchenElectricRange
+  entities:
+  - uid: 20775
+    components:
+    - type: Transform
+      pos: -51.5,82.5
       parent: 33
 - proto: KitchenKnife
   entities:
@@ -158391,14 +158344,6 @@ entities:
     - type: Transform
       pos: -2.1145835,34.154297
       parent: 33
-- proto: LeftLegSpider
-  entities:
-  - uid: 31400
-    components:
-    - type: Transform
-      parent: 31399
-    - type: Physics
-      canCollide: False
 - proto: LemonSeeds
   entities:
   - uid: 8339
@@ -159013,17 +158958,6 @@ entities:
         moles:
           Oxygen: 1.7459903
           Nitrogen: 6.568249
-    - type: ContainerContainer
-      containers:
-        entity_storage: !type:Container
-          showEnts: False
-          occludes: True
-          ents:
-          - 34708
-        paper_label: !type:ContainerSlot
-          showEnts: False
-          occludes: True
-          ent: null
   - uid: 34668
     components:
     - type: Transform
@@ -160658,13 +160592,6 @@ entities:
     components:
     - type: Transform
       pos: -46.5,19.5
-      parent: 33
-- proto: MedicalBiofabricator
-  entities:
-  - uid: 10903
-    components:
-    - type: Transform
-      pos: -84.5,1.5
       parent: 33
 - proto: MedicalScanner
   entities:
@@ -162428,6 +162355,14 @@ entities:
     - type: Transform
       pos: -57.57949,-51.437386
       parent: 33
+- proto: OrganArachnidLegLeft
+  entities:
+  - uid: 31400
+    components:
+    - type: Transform
+      parent: 31399
+    - type: Physics
+      canCollide: False
 - proto: OrganHumanAppendix
   entities:
   - uid: 28327
@@ -162435,6 +162370,13 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -47.433205,-29.994377
+      parent: 33
+- proto: OrganHumanHead
+  entities:
+  - uid: 12943
+    components:
+    - type: Transform
+      pos: -5.405867,54.30053
       parent: 33
 - proto: OrganHumanLungs
   entities:
@@ -162444,15 +162386,6 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -5.3954506,55.593094
       parent: 33
-- proto: OrganRatStomach
-  entities:
-  - uid: 34708
-    components:
-    - type: Transform
-      parent: 34587
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
 - proto: OxygenCanister
   entities:
   - uid: 158
@@ -181423,6 +181356,53 @@ entities:
     - type: Transform
       pos: -103.5,4.5
       parent: 33
+- proto: RandomHatSpawner
+  entities:
+  - uid: 1270
+    components:
+    - type: Transform
+      pos: -22.5,26.5
+      parent: 33
+  - uid: 11463
+    components:
+    - type: Transform
+      pos: -15.5,91.5
+      parent: 33
+  - uid: 14896
+    components:
+    - type: Transform
+      pos: -18.5,49.5
+      parent: 33
+  - uid: 16405
+    components:
+    - type: Transform
+      pos: -24.5,-17.5
+      parent: 33
+  - uid: 17473
+    components:
+    - type: Transform
+      pos: -101.5,2.5
+      parent: 33
+  - uid: 19489
+    components:
+    - type: Transform
+      pos: 32.5,52.5
+      parent: 33
+  - uid: 27403
+    components:
+    - type: Transform
+      pos: 44.5,15.5
+      parent: 33
+  - uid: 27764
+    components:
+    - type: Transform
+      pos: 5.5,76.5
+      parent: 33
+  - uid: 34106
+    components:
+    - type: Transform
+      pos: 0.5,-10.5
+      parent: 33
 - proto: RandomIngredient
   entities:
   - uid: 23868
@@ -199533,7 +199513,7 @@ entities:
     - type: Transform
       pos: -62.5,-33.5
       parent: 33
-- proto: SpawnMobSmileCore
+- proto: SpawnMobSmile
   entities:
   - uid: 34025
     components:
@@ -209483,6 +209463,13 @@ entities:
     components:
     - type: Transform
       pos: 14.5,17.5
+      parent: 33
+- proto: VendingMachineRestockBooze
+  entities:
+  - uid: 18448
+    components:
+    - type: Transform
+      pos: 1.5,-32.5
       parent: 33
 - proto: VendingMachineRoboDrobe
   entities:
