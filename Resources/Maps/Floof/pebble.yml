@@ -8205,8 +8205,6 @@ entities:
       pos: -0.5,20.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 160
 - proto: AltarConvert
@@ -48662,8 +48660,6 @@ entities:
       pos: -1.5,20.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 160
     - type: AtmosPipeColor
@@ -50037,8 +50033,6 @@ entities:
       pos: -0.5,21.5
       parent: 2
     - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 160
     - type: AtmosPipeColor
