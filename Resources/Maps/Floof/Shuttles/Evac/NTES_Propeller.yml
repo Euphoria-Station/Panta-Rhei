@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 270.1.1
+  engineVersion: 275.2.1
   forkId: ""
   forkVersion: ""
-  time: 09/01/2026 21:41:20
-  entityCount: 2133
+  time: 10/02/2026 02:17:29
+  entityCount: 2132
 maps: []
 grids:
 - 1
@@ -112,40 +112,40 @@ entities:
         version: 2
         nodes:
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelCornerNe
+            color: '#386596FF'
+            id: BrickTileWhiteCornerNe
           decals:
             0: 7,11
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelCornerNw
+            color: '#386596FF'
+            id: BrickTileWhiteCornerNw
           decals:
             1: -1,11
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelCornerSe
+            color: '#386596FF'
+            id: BrickTileWhiteCornerSe
           decals:
             2: 7,7
             3: 1,7
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelCornerSw
+            color: '#386596FF'
+            id: BrickTileWhiteCornerSw
           decals:
             4: -1,7
             5: 5,7
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelInnerSe
+            color: '#386596FF'
+            id: BrickTileWhiteInnerSe
           decals:
             28: 1,10
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelInnerSw
+            color: '#386596FF'
+            id: BrickTileWhiteInnerSw
           decals:
             29: 5,10
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelLineE
+            color: '#386596FF'
+            id: BrickTileWhiteLineE
           decals:
             13: 7,10
             14: 7,9
@@ -153,8 +153,8 @@ entities:
             16: 1,8
             17: 1,9
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelLineN
+            color: '#386596FF'
+            id: BrickTileWhiteLineN
           decals:
             6: 0,11
             7: 1,11
@@ -175,8 +175,8 @@ entities:
             39: 8,5
             40: -2,5
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelLineS
+            color: '#386596FF'
+            id: BrickTileWhiteLineS
           decals:
             23: 0,7
             24: 6,7
@@ -184,8 +184,8 @@ entities:
             26: 3,10
             27: 4,10
         - node:
-            color: '#B02E26FF'
-            id: BrickTileSteelLineW
+            color: '#386596FF'
+            id: BrickTileWhiteLineW
           decals:
             18: -1,10
             19: -1,9
@@ -489,8 +489,8 @@ entities:
             340: -7.1689873,-0.48520803
             341: -8.509342,0.071397305
         - node:
-            color: '#B02E26FF'
-            id: Delivery
+            color: '#386596FF'
+            id: DeliveryGreyscale
           decals:
             79: 2,11
             80: 3,11
@@ -905,8 +905,8 @@ entities:
             229: 2,-38
             233: 3,-40
         - node:
-            color: '#B02E26FF'
-            id: WarnEndE
+            color: '#386596FF'
+            id: WarnEndGreyscaleE
           decals:
             83: 4,9
         - node:
@@ -920,8 +920,8 @@ entities:
           decals:
             232: 3,-41
         - node:
-            color: '#B02E26FF'
-            id: WarnEndW
+            color: '#386596FF'
+            id: WarnEndGreyscaleW
           decals:
             82: 2,9
         - node:
@@ -941,8 +941,8 @@ entities:
             255: 4,-37
             256: 4,-39
         - node:
-            color: '#B02E26FF'
-            id: WarnLineN
+            color: '#386596FF'
+            id: WarnLineGreyscaleS
           decals:
             84: 3,9
         - node:
@@ -968,8 +968,8 @@ entities:
             249: 1,-33
             250: -1,-30
         - node:
-            color: '#B02E26FF'
-            id: WarnLineW
+            color: '#386596FF'
+            id: WarnLineGreyscaleN
           decals:
             85: 3,9
         - node:
@@ -2289,131 +2289,131 @@ entities:
       parent: 1
 - proto: BenchSofaCorpLeftDV
   entities:
-  - uid: 45
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -4.5,-19.5
-      parent: 1
-  - uid: 595
+  - uid: 260
     components:
     - type: Transform
       rot: -1.5707963267948966 rad
-      pos: -1.5,-20.5
+      pos: -1.5,-19.5
       parent: 1
-  - uid: 599
-    components:
-    - type: Transform
-      pos: 7.5,-13.5
-      parent: 1
-  - uid: 718
-    components:
-    - type: Transform
-      pos: 4.5,-10.5
-      parent: 1
-  - uid: 733
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 8.5,-19.5
-      parent: 1
-  - uid: 760
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 2.5,3.5
-      parent: 1
-  - uid: 831
+  - uid: 761
     components:
     - type: Transform
       rot: -1.5707963267948966 rad
-      pos: -2.5,11.5
+      pos: -2.5,-2.5
       parent: 1
-  - uid: 939
+  - uid: 821
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: 9.5,-4.5
+      parent: 1
+  - uid: 970
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: 2.5,-12.5
+      pos: 4.5,-12.5
+      parent: 1
+  - uid: 972
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 7.5,-12.5
       parent: 1
   - uid: 1511
     components:
     - type: Transform
-      pos: 0.5,-13.5
+      pos: -0.5,-13.5
       parent: 1
   - uid: 1512
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -0.5,-12.5
+      pos: 6.5,-13.5
+      parent: 1
+  - uid: 1513
+    components:
+    - type: Transform
+      pos: -0.5,-10.5
+      parent: 1
+  - uid: 1514
+    components:
+    - type: Transform
+      pos: 6.5,-10.5
       parent: 1
   - uid: 1515
     components:
     - type: Transform
-      pos: 4.5,-13.5
+      rot: -1.5707963267948966 rad
+      pos: 11.5,-19.5
+      parent: 1
+  - uid: 1517
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 7.5,3.5
       parent: 1
   - uid: 1520
     components:
     - type: Transform
-      pos: 7.5,-10.5
-      parent: 1
-  - uid: 1522
-    components:
-    - type: Transform
       rot: 3.141592653589793 rad
-      pos: -0.5,-16.5
+      pos: 0.5,3.5
       parent: 1
   - uid: 1523
     components:
     - type: Transform
-      pos: 0.5,-10.5
+      rot: 1.5707963267948966 rad
+      pos: -4.5,11.5
+      parent: 1
+  - uid: 1525
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 0.5,-12.5
+      parent: 1
+  - uid: 1543
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 7.5,-16.5
       parent: 1
   - uid: 1544
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: -0.5,3.5
-      parent: 1
-  - uid: 1545
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,3.5
-      parent: 1
-  - uid: 1546
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -2.5,-4.5
+      pos: 0.5,-16.5
       parent: 1
   - uid: 1572
     components:
     - type: Transform
       rot: 1.5707963267948966 rad
-      pos: 9.5,-2.5
+      pos: 8.5,-20.5
       parent: 1
   - uid: 1574
     components:
     - type: Transform
+      pos: 2.5,-10.5
+      parent: 1
+  - uid: 1575
+    components:
+    - type: Transform
       rot: 1.5707963267948966 rad
-      pos: -4.5,12.5
+      pos: -4.5,-20.5
+      parent: 1
+  - uid: 1785
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 4.5,3.5
       parent: 1
   - uid: 1787
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-12.5
+      rot: -1.5707963267948966 rad
+      pos: -2.5,12.5
       parent: 1
   - uid: 1788
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-16.5
-      parent: 1
-  - uid: 2029
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 11.5,-20.5
+      pos: 2.5,-13.5
       parent: 1
 - proto: BenchSofaCorpMiddle
   entities:
@@ -2421,18 +2421,6 @@ entities:
     components:
     - type: Transform
       pos: 3.5,-13.5
-      parent: 1
-  - uid: 269
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 3.5,-12.5
-      parent: 1
-  - uid: 752
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -1.5,-19.5
       parent: 1
   - uid: 804
     components:
@@ -2457,133 +2445,139 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 9.5,-3.5
       parent: 1
-- proto: BenchSofaCorpRightDV
-  entities:
-  - uid: 260
+  - uid: 1545
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: 0.5,-12.5
+      pos: 3.5,-12.5
+      parent: 1
+- proto: BenchSofaCorpRightDV
+  entities:
+  - uid: 45
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: -4.5,-19.5
       parent: 1
   - uid: 261
     components:
     - type: Transform
-      pos: 6.5,-13.5
+      rot: 3.141592653589793 rad
+      pos: 6.5,-12.5
       parent: 1
   - uid: 268
     components:
     - type: Transform
-      pos: -0.5,-13.5
+      rot: 3.141592653589793 rad
+      pos: 2.5,-12.5
+      parent: 1
+  - uid: 269
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: 8.5,-19.5
+      parent: 1
+  - uid: 595
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 2.5,3.5
+      parent: 1
+  - uid: 599
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: -4.5,12.5
       parent: 1
   - uid: 603
     components:
     - type: Transform
-      pos: 6.5,-10.5
+      pos: 4.5,-10.5
       parent: 1
   - uid: 676
     components:
     - type: Transform
-      pos: -0.5,-10.5
+      pos: 0.5,-13.5
       parent: 1
   - uid: 690
     components:
     - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 8.5,-20.5
+      pos: 0.5,-10.5
+      parent: 1
+  - uid: 718
+    components:
+    - type: Transform
+      pos: 4.5,-13.5
+      parent: 1
+  - uid: 733
+    components:
+    - type: Transform
+      pos: 7.5,-13.5
       parent: 1
   - uid: 751
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: 0.5,3.5
+      pos: -0.5,-16.5
+      parent: 1
+  - uid: 752
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -0.5,-12.5
       parent: 1
   - uid: 759
     components:
     - type: Transform
       rot: 3.141592653589793 rad
-      pos: 7.5,3.5
+      pos: 6.5,3.5
       parent: 1
-  - uid: 761
+  - uid: 760
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -0.5,3.5
+      parent: 1
+  - uid: 831
     components:
     - type: Transform
       rot: -1.5707963267948966 rad
-      pos: -2.5,-2.5
-      parent: 1
-  - uid: 821
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 9.5,-4.5
+      pos: -2.5,11.5
       parent: 1
   - uid: 842
     components:
     - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -2.5,12.5
+      pos: 7.5,-10.5
+      parent: 1
+  - uid: 939
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 6.5,-16.5
       parent: 1
   - uid: 940
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 7.5,-12.5
-      parent: 1
-  - uid: 970
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 0.5,-16.5
-      parent: 1
-  - uid: 972
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 7.5,-16.5
-      parent: 1
-  - uid: 1513
-    components:
-    - type: Transform
-      pos: 2.5,-13.5
-      parent: 1
-  - uid: 1514
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -4.5,-20.5
-      parent: 1
-  - uid: 1517
-    components:
-    - type: Transform
       rot: -1.5707963267948966 rad
-      pos: 11.5,-19.5
+      pos: 11.5,-20.5
       parent: 1
   - uid: 1521
     components:
     - type: Transform
-      pos: 2.5,-10.5
-      parent: 1
-  - uid: 1525
-    components:
-    - type: Transform
       rot: -1.5707963267948966 rad
-      pos: -1.5,-18.5
+      pos: -2.5,-4.5
       parent: 1
-  - uid: 1543
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 4.5,3.5
-      parent: 1
-  - uid: 1575
+  - uid: 1522
     components:
     - type: Transform
       rot: 1.5707963267948966 rad
-      pos: -4.5,11.5
+      pos: 9.5,-2.5
       parent: 1
-  - uid: 1785
+  - uid: 1546
     components:
     - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 4.5,-12.5
+      rot: -1.5707963267948966 rad
+      pos: -1.5,-20.5
       parent: 1
 - proto: BenchSteelLeft
   entities:
