@@ -6,6 +6,8 @@
   group: Breads
   solids:
     FoodUncookedHotdogBun: 1
+  recipeType:
+  - Oven
 
 # pies
 - type: microwaveMealRecipe
@@ -18,6 +20,8 @@
     FoodDoughPie: 1
     FoodBlackberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBlueberryPie
@@ -29,6 +33,8 @@
     FoodDoughPie: 1
     FoodBlueberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeRaspberryPie
@@ -40,6 +46,8 @@
     FoodDoughPie: 1
     FoodRaspberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBlueRaspberryPie
@@ -51,6 +59,8 @@
     FoodDoughPie: 1
     FoodBlueRaspberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 # cakes - blueberry is already made from upstream, skipping in this file
 - type: microwaveMealRecipe
@@ -62,6 +72,8 @@
   solids:
     FoodCakePlain: 1
     FoodBlackberry: 3
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeRaspberryCake
@@ -72,6 +84,8 @@
   solids:
     FoodCakePlain: 1
     FoodRaspberry: 3
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBlueRaspberryCake
@@ -82,6 +96,8 @@
   solids:
     FoodCakePlain: 1
     FoodBlueRaspberry: 3
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeFruitCake
@@ -96,6 +112,8 @@
     FoodRaspberry: 1
     FoodStrawberry: 1
     FoodApple: 1
+  recipeType:
+  - Oven
 
 # danish
 - type: microwaveMealRecipe
@@ -111,6 +129,8 @@
   solids:
     FoodBlueberry: 3
     FoodPlateMuffinTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeRaspberryDanish
@@ -125,6 +145,8 @@
   solids:
     FoodRaspberry: 3
     FoodPlateMuffinTin: 1
+  recipeType:
+  - Oven
 
 # taiyaki
 - type: microwaveMealRecipe
@@ -137,6 +159,8 @@
     IceCream: 10
   solids:
     FoodCakePlainSlice: 1 # to make it a bit easier to make
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiBlueberry
@@ -144,9 +168,12 @@
   result: FoodTaiyakiBlueberry
   time: 15
   group: Cake
+  reagents:
+    BlueberrySyrup: 5 # we have syrup now so syrup TIME
   solids:
     FoodTaiyakiPlain: 1
-    FoodBlueberry: 3
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiStrawberry
@@ -154,9 +181,12 @@
   result: FoodTaiyakiStrawberry
   time: 15
   group: Cake
+  reagents:
+    StrawberrySyrup: 5
   solids:
     FoodTaiyakiPlain: 1
-    FoodStrawberry: 3
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiRaspberry
@@ -164,9 +194,12 @@
   result: FoodTaiyakiRaspberry
   time: 15
   group: Cake
+  reagents:
+    RaspberrySyrup: 5
   solids:
     FoodTaiyakiPlain: 1
-    FoodRaspberry: 3
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiChocolate
@@ -174,9 +207,12 @@
   result: FoodTaiyakiChocolate
   time: 15
   group: Cake
+  reagents:
+    ChocolateSyrup: 5
   solids:
     FoodTaiyakiPlain: 1
-    FoodSnackChocolateBar: 1 # one bar
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiBlueRaspberry
@@ -184,9 +220,12 @@
   result: FoodTaiyakiBlueRaspberry
   time: 15
   group: Cake
+  reagents:
+    BlueRaspberrySyrup: 5
   solids:
     FoodTaiyakiPlain: 1
-    FoodBlueRaspberry: 3
+  recipeType:
+  - Assembler
 
 # tumor bread
 - type: microwaveMealRecipe
@@ -201,3 +240,156 @@
     FoodBreadPlain: 1
     OrganAnimalHeart: 1
     FoodMeatRotten: 1
+  recipeType:
+  - Oven
+
+# pizza
+- type: microwaveMealRecipe
+  id: RecipeSassysagePizza
+  name: sassysage pizza recipe
+  result: FoodPizzaSassysage
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodSausageRaw: 3
+    FoodCheeseSlice: 1
+    FoodTomato: 1
+  recipeType:
+  - Oven
+
+# sausage / animal protein / fat meals
+- type: microwaveMealRecipe
+  id: RecipePigblanket
+  name: pig in a blanket recipe
+  result: FoodMealPigblanket
+  time: 10
+  group: Savory
+  reagents:
+    Flour: 5
+  solids:
+    FoodSausageRaw: 1
+    FoodButterSlice: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBangersMash
+  name: bangers and mash recipe
+  result: FoodBangersMash
+  time: 15
+  group: Savory
+  reagents:
+    Gravy: 5
+  solids:
+    FoodSausageRaw: 1
+    FoodPotato: 1
+    FoodPeaPod: 1
+
+- type: microwaveMealRecipe
+  id: RecipeBiscuitsGravy
+  name: biscuits and gravy recipe
+  result: FoodBiscuitsGravy
+  time: 10
+  group: Savory
+  reagents:
+    Gravy: 5
+  solids:
+    FoodDoughSlice: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe # Could be turned into a Deep Fry recipe once that is in a usable state?
+  id: RecipeCorndog
+  name: corndog recipe
+  result: FoodCorndog
+  time: 10
+  group: Savory
+  reagents:
+    Cornmeal: 10
+  solids:
+    FoodSausageRaw: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipePoutine
+  name: poutine recipe
+  result: FoodPoutine
+  time: 10
+  group: Savory
+  reagents:
+    Gravy: 5
+  solids:
+    FoodPotato: 1
+    FoodCheeseCurds: 1
+
+
+- type: microwaveMealRecipe
+  id: RecipeScotchEgg
+  name: scotch egg recipe
+  result: FoodScotchEgg
+  time: 10
+  group: Savory
+  reagents:
+    UncookedAnimalProteins: 3
+    Flour: 5
+  solids:
+    FoodEgg: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeTakosan
+  name: tako-san wiener recipe
+  result: FoodTakosan
+  time: 10
+  group: Savory
+  reagents:
+    Rice: 5
+  solids:
+    FoodSausageRaw: 1
+
+- type: microwaveMealRecipe
+  id: RecipeYorkshirePudding
+  name: yorkshire pudding recipe
+  result:
+  - FoodYorkshirePudding
+  - FoodYorkshirePudding
+  - FoodYorkshirePudding
+  time: 10
+  group: Savory
+  reagents:
+    Flour: 10
+    Egg: 6
+    Fat: 9
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeToadInTheHole
+  name: toad in the hole recipe
+  result: FoodToadInTheHole
+  time: 20
+  group: Savory
+  reagents:
+    Flour: 15
+    Egg: 6
+    Fat: 9
+    Gravy: 5
+  solids:
+    FoodSausageRaw: 2
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipePattyMelt
+  name: patty melt recipe
+  result: FoodPattyMelt
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadPlainSlice: 2
+    FoodMeatPattyCooked: 1
+    FoodCheeseSlice: 1
+    FoodButterSlice: 1

@@ -110,6 +110,12 @@ trait-illfated-desc =
     Bad things tend to happen to you, and you'll likely die sooner than others.
     Your damage threshold for becoming Dead is decreased by 25%.
 
+trait-footinthegrave-name = Foot In The Grave
+trait-footinthegrave-desc =
+    For some reason or another, your body is perpetually at the brink of death.
+    Your damage threshold for becoming Critical is decreased by 90%.
+    Your damage threshold for becoming Dead is decreased by 90%.
+
 trait-nosebleed-name = Nosebleed
 trait-nosebleed-description =
     Due to a prior accident, genetic misfortune, or some other reason, your body suffers from periodic nosebleeds.
@@ -153,8 +159,11 @@ trait-slightly-clumsy-description = You have a nack for accidentally stubbing yo
 trait-very-clumsy-name = Very Clumsy
 trait-very-clumsy-description = You have poor hand eye coordination and often mess up climbing over things, shooting weaponry and using electronics....
 
-trait-species-gas-mask = Snout Sprite Adjustments
+trait-species-gas-mask = Vulpkanin Snout Sprite Adjustments
 trait-species-gas-mask-description = Take this trait if your character is using a snout and you would like to have the snout display like it would on a Vulpkanin with gas masks and other wearables.
+
+trait-lizard-species-gas-mask = Lizard Snout Sprite Adjustments
+trait-lizard-species-gas-mask-description = Take this trait if your character is using a snout and you would like to have the snout display like it would on a Unathi with gas masks and other wearables.
 
 trait-very-preening-name = Preening
 trait-very-preening-description = Sometimes you have feathers that you need to just remove.

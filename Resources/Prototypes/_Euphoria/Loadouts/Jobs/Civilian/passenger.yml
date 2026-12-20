@@ -48,6 +48,12 @@
     shoes: ClothingShoesHeelsBallet
   groupBy: "heels"
 
+- type: loadout
+  id: ClothingShoesHighheelShoes
+  equipment:
+    shoes: ClothingShoesHighheelShoes
+  groupBy: "heels"
+
 # face/gasmasks
 - type: loadout
   id: ClothingMaskFox
@@ -105,6 +111,11 @@
   id: ClothingMaskGasDrone
   equipment:
     mask: ClothingMaskGasDrone
+
+- type: loadout
+  id: ClothingMaskGasDroneHoodless
+  equipment:
+    mask: ClothingMaskGasDroneHoodless
 
 - type: loadout
   id: ClothingMaskOniBlue

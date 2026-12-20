@@ -167,6 +167,8 @@
   - !type:TraitDependencyCondition
     conflicts:
     - Vigor
+    - Weakservos # Euphoria
+    - HeavyMachinery # Euphoria
   - !type:HasCompCondition
     component: BorgChassis
     invert: true
@@ -225,6 +227,7 @@
       - Resomi # Floof - they have claws after port of Goob changes
       - Feroxi # Floof - They bite. Nuff said.
       - Allulalo # Euphoria - They also bite. Nuff said.
+      - Arachnid # Euphoria - Spiders bite.
   effects:
     - !type:ModifyUnarmedTraitEffect
       soundHit:
@@ -547,6 +550,7 @@
     conflicts:
     - GlassJaw
     - BrittleBones
+    - FootInTheGrave
   - !type:HasCompCondition
     component: BorgChassis
     invert: true
@@ -570,6 +574,7 @@
     - WillToDie
     - Redshirt
     - IllFated
+    - FootInTheGrave
   effects:
   - !type:ModifyCritDeadThresholdEffect
     deadModifier: 1.05 #+5%
@@ -629,6 +634,35 @@
   effects:
   - !type:ModifyCritDeadThresholdEffect
     deadModifier: 0.75 #-25%
+
+- type: trait
+  id: FootInTheGrave
+  name: trait-footinthegrave-name
+  description: trait-footinthegrave-desc
+  category: Skills
+  cost: -15
+  conditions:
+  - !type:TraitDependencyCondition
+    conflicts:
+    - Tenacity
+    - WillToLive
+  - !type:HasJobCondition
+    invert: true
+    job: Captain
+  - !type:InDepartmentCondition
+    department: Security
+    invert: true
+  - !type:HasCompCondition
+    component: BorgChassis
+    invert: true
+  - !type:OneOfSpeciesCondition
+    invert: true
+    species:
+    - IPC
+  effects:
+  - !type:ModifyCritDeadThresholdEffect
+    critModifier: 0.1 #-90%
+    deadModifier: 0.1 #-90%
 # =================================================== #
 
 - type: trait
@@ -874,6 +908,16 @@
   effects:
   - !type:SetInventoryEffect
     speciesId: vulpkanin # for the snooties
+
+- type: trait
+  id: SnoutLizardGasMask
+  name: trait-lizard-species-gas-mask
+  description: trait-lizard-species-gas-mask-description
+  category: Visuals
+  cost: 0
+  effects:
+  - !type:SetInventoryEffect
+    speciesId: reptilian # for the snooties
 
 - type: trait
   id: Preening

@@ -11,6 +11,24 @@
   - SeniorSecOfficerTurtleskirt
 
 # ======================================================== #
+
+# ======================================================== #
+# masks
+- type: loadoutGroup
+  id: FloofSecurityMasks
+  name: loadout-group-security-mask
+  minLimit: 0
+  loadouts:
+  - MaskSecBreathMask
+  - MaskSecGasMask
+  - MaskSecGasCombat
+  - MaskSecDrone
+  - MaskSecDroneHoodless
+  - MaskSecSwat
+  - MaskSecSwatOpen
+
+# ======================================================== #
+
 # HOS additions
 - type: loadoutGroup
   id: FloofHosGloves
@@ -125,6 +143,13 @@
   loadouts:
   - ClothingUnderSocksDetective
 
+- type: loadoutGroup
+  id: FloofDetectiveBelt
+  parent: SecurityBelt
+  name: loadout-group-detective-belt
+  loadouts:
+  - ShoulderHolster
+
 # ======================================================== #
 # corpsman additions
 - type: loadoutGroup
@@ -173,6 +198,13 @@
   loadouts:
   - ClothingBeltCombatUtilityFilled
   - ClothingBeltCombatUtilityAdvanced
+
+- type: loadoutGroup
+  id: FloofSecurityTechnicianHelmets
+  name: loadout-group-security-technician-helmets
+  parent: SecurityHead
+  loadouts:
+  - ClothingHeadHelmetSecTech
 
 
 # ======================================================== #

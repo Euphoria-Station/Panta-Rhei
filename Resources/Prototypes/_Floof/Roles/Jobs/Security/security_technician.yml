@@ -33,9 +33,9 @@
   id: SecTechGear
   equipment:
     ears: ClothingHeadsetSecurity
-    eyes: ClothingEyesHudDiagnostic
-    belt: ClothingBeltCombatUtilityFilled
-    head: ClothingHeadHelmetSecTech
+    #eyes: ClothingEyesHudDiagnostic # Loadout
+    #belt: ClothingBeltCombatUtilityFilled # Loadout
+    #head: ClothingHeadHelmetSecTech # Loadout
 
 - type: chameleonOutfit
   id: SecurityTechnicianChameleonOutfit
