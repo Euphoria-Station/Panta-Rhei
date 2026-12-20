@@ -212,7 +212,7 @@
   - type: ActivatableUI
     verbOnly: true
     key: enum.SurgeryUiKey.Key
-  #Euphoria changes end+
+  #Euphoria changes end
   - type: Hunger
   - type: Thirst
   - type: Barotrauma
