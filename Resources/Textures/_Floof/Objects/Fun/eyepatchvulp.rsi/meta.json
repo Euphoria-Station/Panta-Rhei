@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-NC-SA-3.0",
-    "copyright": "Created by Kivdon (sprites given by Exusa)",
+    "copyright": "Created by Kivdon (sprites given by Exusa, based on example of vulp.rsi https://github.com/Euphoria-Station/Panta-Rhei/tree/master/Resources/Textures/Objects/Fun/Plushies/vulp.rsi)",
     "size": {
         "x": 32,
         "y": 32
