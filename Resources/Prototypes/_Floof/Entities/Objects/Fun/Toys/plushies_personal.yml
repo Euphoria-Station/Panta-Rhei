@@ -1737,6 +1737,118 @@
         volume: 4
 
 - type: entity
+  parent: BasePlushie
+  id: SmilingHumanPlushie
+  name: smiling human plushie
+  description: This little human is shorter than most, but that smile tells the world that it doesn't bother him!
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Fun/smilinghuman.rsi
+    state: icon
+  - type: Clothing
+    quickEquip: false
+    sprite: _Floof/Objects/Fun/smilinghuman.rsi
+    slots:
+    - HEAD
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound: &landsmilehuman
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      params:
+        volume: 2
+        variation: 0.1
+  - type: EmitSoundOnCollide
+    sound: *landsmilehuman
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      params:
+        variation: 0.1
+        volume: 4
+
+- type: entity
+  parent: BasePlushie
+  id: EyepatchVulpPlushie
+  name: eyepatch vulpkanin plushie
+  description: This big vulpkanin may be missing an arm and wearing an eyepatch, but her headband and the shine in her eye says she's still looking for a fight anyway!
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Fun/eyepatchvulp.rsi
+    state: icon
+  - type: Clothing
+    quickEquip: false
+    sprite: _Floof/Objects/Fun/eyepatchvulp.rsi
+    slots:
+    - HEAD
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound: &landeyepatchvulp
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      params:
+        volume: 2
+        variation: 0.1
+  - type: EmitSoundOnCollide
+    sound: *landeyepatchvulp
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      params:
+        variation: 0.1
+        volume: 4
+
+- type: entity
+  parent: BasePlushie
+  id: WildlingArachnePlushie
+  name: wildling arachne plushie
+  description: This plushie depicts a reclusive monster from Arachne folklore. Luckily, its long blades are just made of soft felt.
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Fun/arachnewildling.rsi
+    state: icon
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound: &landarachnewildling
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      params:
+        volume: 2
+        variation: 0.1
+  - type: EmitSoundOnCollide
+    sound: *landarachnewildling
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      params:
+        variation: 0.1
+        volume: 4
+
+- type: entity
   parent: PlushieHuman
   id: PlushieNonjudgmentalDemon
   name: nonjudgmental demon plushie
