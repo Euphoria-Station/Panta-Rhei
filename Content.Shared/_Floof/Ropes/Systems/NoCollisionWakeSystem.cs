@@ -1,4 +1,7 @@
+using Content.Shared._Floof.Ropes.Components;
 using Robust.Shared.Physics;
+using Robust.Shared.Physics.Components;
+using Robust.Shared.Physics.Systems;
 
 namespace Content.Shared._Floof.Ropes.Systems;
 
@@ -8,6 +11,8 @@ namespace Content.Shared._Floof.Ropes.Systems;
 /// </summary>
 public sealed class NoCollisionWakeSystem : EntitySystem
 {
+    [Dependency] private readonly SharedPhysicsSystem _physics = default!;
+
     private readonly Queue<EntityUid> _queue = new();
 
     public override void Initialize()
@@ -52,8 +57,14 @@ public sealed class NoCollisionWakeSystem : EntitySystem
 
         while (_queue.TryDequeue(out var uid))
         {
+            if (!TryComp<NoCollisionWakeComponent>(uid, out var comp))
+                continue;
+
             if (HasComp<CollisionWakeComponent>(uid))
                 RemComp<CollisionWakeComponent>(uid);
+
+            if (TryComp<PhysicsComponent>(uid, out var physics))
+                _physics.SetCanCollide(uid, comp.CanCollide, body: physics);
         }
     }
 }
