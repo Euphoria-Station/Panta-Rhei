@@ -1266,7 +1266,7 @@
   description: uplink-surplus-bundle-desc
   productEntity: CrateSyndicateSurplusBundle
   cost:
-    Telecrystal: 30 # DeltaV - was 20
+    Telecrystal: 20 # DeltaV - was 20, Euphoria revert to 20
   categories:
   - UplinkDisruption
   conditions:
@@ -1285,7 +1285,7 @@
   description: uplink-super-surplus-bundle-desc
   productEntity: CrateSyndicateSuperSurplusBundle
   cost:
-    Telecrystal: 60 # DeltaV - was 40
+    Telecrystal: 40 # DeltaV - was 40, Euphoria revert to 40
   categories:
   - UplinkDisruption
   conditions:
