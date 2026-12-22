@@ -1752,12 +1752,12 @@
     - HEAD
   - type: EmitSoundOnUse
     sound:
-      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      path: /Audio/Voice/Human/manlaugh2.ogg
       params:
         volume: 1
   - type: EmitSoundOnLand
     sound: &landsmilehuman
-      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      path: /Audio/Voice/Human/malescream_4.ogg
       params:
         volume: 2
         variation: 0.1
@@ -1765,12 +1765,12 @@
     sound: *landsmilehuman
   - type: EmitSoundOnActivate
     sound:
-      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      path: /Audio/Voice/Human/manlaugh1.ogg
       params:
         volume: 1
   - type: MeleeWeapon
     soundHit:
-      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      path: /Audio/Voice/Human/wilhelm_scream.ogg
       params:
         variation: 0.1
         volume: 4
@@ -1791,12 +1791,12 @@
     - HEAD
   - type: EmitSoundOnUse
     sound:
-      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      path: /Audio/Voice/Vulpkanin/dog_growl6.ogg
       params:
         volume: 1
   - type: EmitSoundOnLand
     sound: &landeyepatchvulp
-      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      path: /Audio/Voice/Vulpkanin/vulp_scream4.ogg
       params:
         volume: 2
         variation: 0.1
@@ -1804,12 +1804,12 @@
     sound: *landeyepatchvulp
   - type: EmitSoundOnActivate
     sound:
-      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      path: /Audio/Voice/Vulpkanin/dog_growl6.ogg
       params:
         volume: 1
   - type: MeleeWeapon
     soundHit:
-      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      path: /Audio/Weapons/boxingpunch2.ogg
       params:
         variation: 0.1
         volume: 4
@@ -1825,12 +1825,12 @@
     state: icon
   - type: EmitSoundOnUse
     sound:
-      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      path: /Audio/Voice/Arachnid/arachnid_chitter.ogg
       params:
         volume: 1
   - type: EmitSoundOnLand
     sound: &landarachnewildling
-      path: /Audio/Nyanotrasen/Voice/Felinid/cat_purr1.ogg
+      path: /Audio/Voice/Arachnid/arachnid_scream.ogg
       params:
         volume: 2
         variation: 0.1
@@ -1838,12 +1838,12 @@
     sound: *landarachnewildling
   - type: EmitSoundOnActivate
     sound:
-      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      path: /Audio/Voice/Arachnid/arachnid_click.ogg
       params:
         volume: 1
   - type: MeleeWeapon
     soundHit:
-      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      path: /Audio/Voice/Arachnid/arachnid_laugh.ogg
       params:
         variation: 0.1
         volume: 4
