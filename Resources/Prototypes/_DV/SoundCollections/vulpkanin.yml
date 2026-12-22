@@ -33,12 +33,13 @@
   files:
   - /Audio/_DV/Voice/Vulpkanin/howl.ogg
 
-- type: soundCollection
-  id: VulpkaninScreams
-  files:
-  - /Audio/Voice/Vulpkanin/vulp_scream1.ogg
-  - /Audio/Voice/Vulpkanin/vulp_scream2.ogg
-  - /Audio/Voice/Vulpkanin/vulp_scream4.ogg
+# Euphoria - use our soundset for vulps screams
+#- type: soundCollection
+#  id: VulpkaninScreams
+#  files:
+#  - /Audio/Voice/Vulpkanin/vulp_scream1.ogg
+#  - /Audio/Voice/Vulpkanin/vulp_scream2.ogg
+#  - /Audio/Voice/Vulpkanin/vulp_scream4.ogg
 
 - type: soundCollection
   id: VulpkaninYips
