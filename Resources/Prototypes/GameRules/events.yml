@@ -27,6 +27,7 @@
     - id: SpiderSpawnHorde
     - id: VentClog
     - id: FoodCriticSpawn # Euphoria - Dunno where exactly to put this so it's here for now, this wasn't a thought-out decision to put it here specifically so if you feel like it should be somewhere else, be my guest.
+    - id: SOSHAInspectorSpawn # Euphoria - SOSHA Inspector ghost role. If the Food Critic ghost role goes here, then this should also probably go here.
 
 - type: entityTable
   id: BasicAntagEventsTable
@@ -915,4 +916,3 @@
       min: 1
       max: 1
       pickPlayer: false
-

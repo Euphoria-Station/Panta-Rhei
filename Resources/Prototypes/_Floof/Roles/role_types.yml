@@ -3,3 +3,9 @@
   name: role-type-donkco-employee-name
   color: '#ffff00'
   symbol: "D"
+
+- type: roleType
+  id: EmployeeSOSHA
+  name: role-type-SOSHA-employee-name
+  color: '#3281da'
+  symbol: "S"
