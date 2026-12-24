@@ -27,7 +27,7 @@
       whitelist:
         tags:
         - SubdermalImplant
-    allowDeimplantAll: true # DeltaV - use old implanter logic as we "require" paperwork first
+    allowDeimplantAll: false # DeltaV - use old implanter logic as we "require" paperwork first # Euphoria - reenabled
     deimplantWhitelist:
     - SadTromboneImplant
     - LightImplant
@@ -86,7 +86,7 @@
   id: Implanter
   parent: BaseImplanter
   name: implant extractor
-  description: "A dual-purpose syringe designed for the removal of specific subdermal implants. Once an implant is extracted, it is stored within and can be re-administered." # DeltaV - We dont take genetic
+  description: "A dual-purpose syringe designed for the removal of specific subdermal implants. Once an implant is extracted, it is stored within and can be re-administered. CAUTION: Misuse of the implanter may result in damage to the user's DNA!" # DeltaV - We dont take genetic # Euphoria - we DO take genetic.
   components:
   - type: Tag
     tags:
