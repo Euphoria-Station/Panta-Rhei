@@ -13,6 +13,22 @@
   - insertLiver
   - removeBrain
   - insertBrain
+  - removeLungs
+  - insertLungs
+  - removeStomach
+  - insertStomach
+  - removeAppendix
+  - insertAppendix
+  - removePenis
+  - insertPenis
+  - removeBreasts
+  - insertBreasts
+  - removeRectum
+  - insertRectum
+  - removeVagina
+  - insertVagina
+  - removeKidneys
+  - insertKidneys
   - moveBonesTorso
   - replaceBonesTorso
   - moveBonesHead
@@ -28,3 +44,4 @@
   - insertCore
   - removeSacs
   - insertSacs
+#add special slime surgery that allows for sex organs to be added/taken away with their current states

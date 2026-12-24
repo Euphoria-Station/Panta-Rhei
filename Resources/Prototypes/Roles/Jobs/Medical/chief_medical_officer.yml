@@ -43,6 +43,8 @@
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
+      - type: Surgeon #Euphoria - CMO are 2 times more effective than standard
+        strength: 2
   - !type:ModifyPsionicChanceSpecial # DeltaV - Command Roles are more likely to be psionic.
     jobBonusChance: 0.05 # Additional 5% chance.
 
