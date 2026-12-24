@@ -15,7 +15,9 @@
   - MagazineBoxSpecialLernaea
   - BoxShellSoulbreaker
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 3,2
+  technologyPrerequisites:
+  - ExoticAmmunition
   # Goobstation R&D Console rework end
 
 # Tier 3

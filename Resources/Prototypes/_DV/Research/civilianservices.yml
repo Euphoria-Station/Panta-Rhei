@@ -12,7 +12,7 @@
   recipeUnlocks:
   - ClothingOuterHardsuitVoidParamed
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 7,-4
   # Goobstation R&D Console rework end
 
 - type: technology # Adds separate research for Frontier Plant Analyzer
@@ -27,5 +27,7 @@
   recipeUnlocks:
   - PlantAnalyzer
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: -4,4
+  technologyPrerequisites:
+  - Hydroponics
   # Goobstation R&D Console rework end

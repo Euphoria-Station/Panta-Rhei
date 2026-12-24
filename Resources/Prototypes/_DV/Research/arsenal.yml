@@ -84,7 +84,9 @@
   - WeaponEnergyGunMini
   - BorgModuleSecurityChase
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 5,-1
+  technologyPrerequisites:
+  - ConcentratedLaserWeaponry
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -100,7 +102,7 @@
   - ClothingOuterHardsuitSpatio
   - ClothingOuterHardsuitSalvage
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 5,-4
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -117,7 +119,11 @@
   - ClothingOuterHardsuitCombatK9
   - ClothingOuterHardsuitCombatRiotK9
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 6,-4
+  technologyPrerequisites:
+  - SalvageHardsuits
+  - ParamedicHardsuit
+  - EngineerHardsuit
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -136,7 +142,9 @@
   - BorgModuleFauna
   - ShuttleGunKineticCircuitboard
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 2,-1
+  technologyPrerequisites:
+  - SalvageWeapons
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -153,7 +161,9 @@
   - WeaponRifleLaser
   - MagazineLaser
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 5,-2
+  technologyPrerequisites:
+  - EnergyGuns
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -168,7 +178,9 @@
   recipeUnlocks:
   - WeaponImmolator
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 5,2
+  technologyPrerequisites:
+  - ThermalWeaponry
   # Goobstation R&D Console rework end
 
 - type: technology

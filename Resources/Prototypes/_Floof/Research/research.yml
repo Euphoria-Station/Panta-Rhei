@@ -13,7 +13,9 @@
   recipeUnlocks:
   - WeaponLaserSvalinn
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 7,0
+  technologyPrerequisites:
+  - PortableMicrofusionWeaponry
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -30,5 +32,7 @@
   - MagazinePistolHighCapacityRubber
   - MagazinePistolHighCapacityPractice
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 2,3
+  technologyPrerequisites:
+  - ExoticAmmunition
   # Goobstation R&D Console rework end

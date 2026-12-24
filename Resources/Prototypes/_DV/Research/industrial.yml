@@ -13,7 +13,7 @@
   - Fulton
   - FultonBeacon
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 3,-1
   # Goobstation R&D Console rework end
 
 # Tier 2
@@ -31,7 +31,7 @@
   - ClothingOuterHardsuitEngineering
   - ClothingOuterVoidsuitEngineering
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 6,-3
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -46,7 +46,9 @@
   recipeUnlocks:
   - ConstructionBagOfHolding
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: 5,-3
+  technologyPrerequisites:
+  - EngineerHardsuit
   # Goobstation R&D Console rework end
 
 # Tier 3
@@ -64,7 +66,9 @@
   - RCDRecharging
   - RPDRecharging # Floofstation re-charging RPD
   # Goobstation R&D Console rework start
-  position: 4,0
+  technologyPrerequisites:
+  - AtmosHardsuit
+  position: 8,-3
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -81,5 +85,7 @@
   - ClothingOuterSuitAtmosFire
   - ClothingHeadHelmetAtmosFire
   # Goobstation R&D Console rework start
-  position: 4,0
+  technologyPrerequisites:
+  - EngineerHardsuit
+  position: 7,-3
   # Goobstation R&D Console rework end

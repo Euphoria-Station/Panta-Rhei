@@ -10,7 +10,9 @@
   recipeUnlocks:
   - ArtifactDisplayCaseMachineCircuitBoard
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: -4,1
+  technologyPrerequisites:
+  - AbnormalArtifactManipulation
   # Goobstation R&D Console rework end
 
 - type: technology
@@ -25,5 +27,5 @@
   recipeUnlocks:
   - WeaponMicrowaveEmitter
   # Goobstation R&D Console rework start
-  position: 4,0
+  position: -3,-3
   # Goobstation R&D Console rework end

@@ -166,6 +166,7 @@
   position: -3,-2
   technologyPrerequisites:
   - AlternativeResearch
+  - DirectedRadiation
   # Goobstation R&D Console rework end
 
 # Floofstation changes start - we bring this back
@@ -183,7 +184,7 @@
     - WeaponTetherGun
 # Floofstation changes end - we bring this back
   # Goobstation R&D Console rework start
-  position: -4,2
+  position: -5,2
   technologyPrerequisites:
   - AbnormalArtifactManipulation
   - AnomalyCoreHarnessing
@@ -204,7 +205,7 @@
   - DeviceQuantumSpinInverter
   - BorgModuleQuantum # Euphoria Addition
   # Goobstation R&D Console rework start
-  position: -5,2
+  position: -6,2
   technologyPrerequisites:
   - GravityManipulation
   # Goobstation R&D Console rework end
@@ -221,7 +222,7 @@
   recipeUnlocks:
   - DeviceDesynchronizer
   # Goobstation R&D Console rework start
-  position: -4,1 # Floof - Tech Tree
+  position: -5,1 # Floof - Tech Tree
   technologyPrerequisites: # Floof - Tech Tree
   - GravityManipulation # Floof - Tech Tree
   # Goobstation R&D Console rework end
