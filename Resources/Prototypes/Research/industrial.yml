@@ -17,6 +17,11 @@
   - ClothingMaskWeldingGas
   - ClothingShoesBootsJump
   - NFWeaponHoloflareGun # DeltaV
+  # Goobstation R&D Console rework start
+  position: 0,-4
+  technologyPrerequisites:
+  - SpaceScanning
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: SpaceScanning
@@ -30,6 +35,11 @@
   recipeUnlocks:
   - RadarConsoleCircuitboard
   - HandHeldMassScanner
+  # Goobstation R&D Console rework start
+  position: 0,-3
+  technologyPrerequisites:
+  - PowerGeneration
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedPowercells
@@ -44,6 +54,11 @@
   - PowerCellHigh
   - TurboItemRechargerCircuitboard
   - SMESAdvancedMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 1,-6
+  technologyPrerequisites:
+  - IndustrialEngineering
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: MechanicalCompression
@@ -56,6 +71,11 @@
   cost: 10000
   recipeUnlocks:
   - FlatpackerMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 1,-4
+  technologyPrerequisites:
+  - SpaceScanning
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: IndustrialEngineering
@@ -84,6 +104,11 @@
   - ConstructorCircuitboard
   # End Goobstation Additions
   - SheetifierMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 1,-5
+  technologyPrerequisites:
+  - MechanicalCompression
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: PowerGeneration
@@ -101,6 +126,9 @@
   - SolarControlComputerCircuitboard
   - SolarTrackerElectronics
   - EmitterCircuitboard
+  # Goobstation R&D Console rework start
+  position: 0,-1
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AtmosphericTech
@@ -115,6 +143,11 @@
   - ThermomachineFreezerMachineCircuitBoard
   - GasRecyclerMachineCircuitboard
   - AlertsComputerCircuitboard # DeltaV - Allows atmos computers to be researched
+  # Goobstation R&D Console rework start
+  position: -2,-4
+  technologyPrerequisites:
+  - SpaceScanning
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: RipleyAPLU
@@ -134,6 +167,11 @@
   - RipleyCentralElectronics
   - RipleyPeripheralsElectronics
   - MechEquipmentGrabber
+  # Goobstation R&D Console rework start
+  position: 0,-5
+  technologyPrerequisites:
+  - SalvageEquipment
+  # Goobstation R&D Console rework end
 
 # Tier 2
 
@@ -151,6 +189,11 @@
   - ThrusterMachineCircuitboard
   - GyroscopeMachineCircuitboard
   - MiniGravityGeneratorCircuitboard
+  # Goobstation R&D Console rework start
+  position: 2,-4
+  technologyPrerequisites:
+  - MechanicalCompression
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedAtmospherics
@@ -169,6 +212,9 @@
   - HandheldAtmosMonitor # Floofstation - handheld atmos monitor
   technologyPrerequisites:
   - AtmosphericTech
+  # Goobstation R&D Console rework start
+  position: -2,-5
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedToolsTechnology
@@ -188,6 +234,11 @@
     - ExperimentalNaniteApplicator # Monolith
     #- Fulton # DeltaV - seperate tech Aerial Extraction
     #- FultonBeacon # DeltaV - seperate tech Aerial Extraction
+  # Goobstation R&D Console rework start
+  position: 2,-5
+  technologyPrerequisites:
+  - Shuttlecraft
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: MassExcavation
@@ -207,6 +258,11 @@
     - PKAUpgradeDamage
     - PKAUpgradeRange
     - PKAUpgradeFireRate
+  # Goobstation R&D Console rework start
+  position: 0,-6
+  technologyPrerequisites:
+  - RipleyAPLU
+  # Goobstation R&D Console rework end
 
 # Tier 3
 
@@ -223,6 +279,12 @@
   - ClothingBackpackHolding
   - ClothingBackpackSatchelHolding
   - ClothingBackpackDuffelHolding
+  # Goobstation R&D Console rework start
+  position: 2,-7
+  technologyPrerequisites:
+  - AdvancedToolsTechnology # Floof - Tech Tree
+  - AdvancedPowercells # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: OptimizedMicrogalvanism
@@ -232,9 +294,13 @@
     state: microreactor
   discipline: Industrial
   tier: 3
-  cost: 10000
+  cost: 15000 # Goobstation 10000 -> 15000
   recipeUnlocks:
   - PowerCellMicroreactor
   - PowerCellHyper
   technologyPrerequisites:
   - AdvancedPowercells
+  # Goobstation R&D Console rework start
+  - AdvancedToolsTechnology
+  position: 2,-6
+  # Goobstation R&D Console rework end

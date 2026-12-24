@@ -12,6 +12,9 @@
   cost: 15000
   recipeUnlocks:
   - WeaponLaserSvalinn
+  # Goobstation R&D Console rework start
+  position: 4,0
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: ExtendedPistolMagazines
@@ -26,3 +29,6 @@
   - MagazinePistolHighCapacity
   - MagazinePistolHighCapacityRubber
   - MagazinePistolHighCapacityPractice
+  # Goobstation R&D Console rework start
+  position: 4,0
+  # Goobstation R&D Console rework end

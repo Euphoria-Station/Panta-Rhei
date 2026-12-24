@@ -16,6 +16,11 @@
   - ReagentGrinderIndustrialMachineCircuitboard
   - BorgModuleAdvancedBotany # DeltaV
   - MilkingMachineCircuitboard # Euphoria
+  # Goobstation R&D Console rework start
+  position: -3,4
+  technologyPrerequisites:
+  - AdvancedEntertainment
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: CritterMechs
@@ -47,6 +52,12 @@
   - HonkerTargetingElectronics
   - MechEquipmentHorn
   # End DeltaV Additions
+  # Goobstation R&D Console rework start
+  position: 0,4
+  technologyPrerequisites:
+  - AdvancedEntertainment
+  - RipleyAPLU
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AudioVisualCommunication
@@ -66,6 +77,11 @@
   - SurveillanceWirelessCameraMonitorCircuitboard
   - TelecomServerCircuitboard
   - HolopadMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 1,4
+  technologyPrerequisites:
+  - AdvancedEntertainment
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedEntertainment
@@ -84,6 +100,9 @@
     - JukeboxCircuitBoard
     - BorgModuleFoamForce # Euphoria Addition
     - BorgModuleDJ # DeltaV
+  # Goobstation R&D Console rework start
+  position: 0,1
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: MeatManipulation
@@ -101,6 +120,11 @@
   - AdvancedMicrowaveMachineCircuitBoard # DeltaV
   - BorgModuleAdvancedChef # DeltaV
   - BorgModuleAdvancedBartender # DeltaV
+  # Goobstation R&D Console rework start
+  position: -3,5
+  technologyPrerequisites:
+  - Hydroponics
+  # Goobstation R&D Console rework end
 
 # Tier 2
 
@@ -126,6 +150,11 @@
   - FauxTileDesertAstroSand
   - FauxTileAstroIronsand
   - FauxTileAstroIronsandBorderless
+  # Goobstation R&D Console rework start
+  position: 3,5
+  technologyPrerequisites:
+  - AdvancedEntertainment # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: BiochemicalStasis
@@ -141,6 +170,11 @@
   - CryoPodMachineCircuitboard
   - CryostasisBeaker
   - SyringeCryostasis
+  # Goobstation R&D Console rework start
+  position: 3,5
+  technologyPrerequisites:
+  - AdvancedEntertainment # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 - type: technology # Merge with other T2 medical research if possible!
   id: MechanizedTreatment
@@ -155,6 +189,11 @@
   - BorgModuleAdvancedTopical
   - BorgModuleAdvancedChemicalDV # DeltaV - Readd Chemical Module
   - AdvancedJetInjector
+  # Goobstation R&D Console rework start
+  position: 4,5 # Floof - Tech Tree
+  technologyPrerequisites: # Floof - Tech Tree
+  - BiochemicalStasis # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedCleaning
@@ -171,6 +210,12 @@
   - BorgModuleAdvancedCleaning
   - TrashBagOfHolding # DeltaV
   - PortablePumpMachineCircuitBoard # Froniter - Portal scrubber
+  # Goobstation R&D Console rework start
+  position: -1,5
+  technologyPrerequisites:
+  - AdvancedEntertainment # Floof - Tech Tree
+  - BasicRobotics # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 # Begin DeltaV Removals - waste of points nobody makes, moved into civilian mechs
 #- type: technology
@@ -192,6 +237,12 @@
 #  - HonkerPeripheralsElectronics
 #  - HonkerTargetingElectronics
 #  - MechEquipmentHorn
+  # Goobstation R&D Console rework start
+#  position: 0,5
+#  technologyPrerequisites:
+#  - CritterMechs
+#  - RipleyAPLU
+  # Goobstation R&D Console rework end
 # End DeltaV Removals
 
 - type: technology
@@ -206,9 +257,14 @@
   recipeUnlocks:
   - WeaponSprayNozzle
   - ClothingBackpackWaterTank
+  # Goobstation R&D Console rework start
+  position: -1,6
+  technologyPrerequisites:
+  - AdvancedCleaning
+  # Goobstation R&D Console rework end
 
 # DeltaV - Telepad removed for benefit of cargo pilots + logi gameplay flow.
-# Euph - Hahaha no. Re-enabling this. 
+# Euph - Hahaha no. Re-enabling this.
 - type: technology
   id: BluespaceCargoTransport
   name: research-technology-bluespace-cargo-transport
@@ -220,6 +276,12 @@
   cost: 15000
   recipeUnlocks:
   - CargoTelepadMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 1,8
+  technologyPrerequisites:
+  - MeatManipulation
+  - FauxAstroTiles
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: PushHorn
@@ -233,6 +295,11 @@
   recipeUnlocks:
   - PushHorn
   - BorgModuleAdvancedClowning
+  # Goobstation R&D Console rework start
+  position: 0,6
+  #technologyPrerequisites: # Floof - Tech Tree
+  #- HONKMech # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 # Tier 3
 
@@ -248,7 +315,12 @@
   #cost: 10000
  # recipeUnlocks:
  # - ClothingShoesBootsSpeed
- 
+  # Goobstation R&D Console rework start
+ # position: 1,9
+ # technologyPrerequisites:
+ # - BluespaceCargoTransport
+  # Goobstation R&D Console rework end
+
 - type: technology
   id: BluespaceChemistry
   name: research-technology-bluespace-chemistry
@@ -261,6 +333,11 @@
   recipeUnlocks:
   - BluespaceBeaker
   - SyringeBluespace
+  # Goobstation R&D Console rework start
+  position: 2,6
+  technologyPrerequisites:
+  - BiochemicalStasis
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: LauncherSyringe
@@ -274,3 +351,8 @@
   recipeUnlocks:
   - LauncherSyringe
   - MiniSyringe
+  # Goobstation R&D Console rework start
+  position: 2,7 # Floof - Tech Tree
+  technologyPrerequisites: # Floof - Tech Tree
+  - BluespaceChemistry # Floof - Tech Tree
+  # Goobstation R&D Console rework end

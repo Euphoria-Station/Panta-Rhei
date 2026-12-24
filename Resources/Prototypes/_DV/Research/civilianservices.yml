@@ -11,6 +11,9 @@
   cost: 7000
   recipeUnlocks:
   - ClothingOuterHardsuitVoidParamed
+  # Goobstation R&D Console rework start
+  position: 4,0
+  # Goobstation R&D Console rework end
 
 - type: technology # Adds separate research for Frontier Plant Analyzer
   id: PlantAnalyzerTechnology
@@ -23,3 +26,6 @@
   cost: 7000
   recipeUnlocks:
   - PlantAnalyzer
+  # Goobstation R&D Console rework start
+  position: 4,0
+  # Goobstation R&D Console rework end

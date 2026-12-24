@@ -12,6 +12,9 @@
   recipeUnlocks:
   - ProximitySensor
   - ClothingEyesHudDiagnostic # DeltaV
+  # Goobstation R&D Console rework start
+  position: -1,1
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: BasicAnomalousResearch
@@ -28,6 +31,9 @@
   - AnomalyLocatorWide
   - APECircuitboard
   - AnomalyVesselCircuitboard
+  # Goobstation R&D Console rework start
+  position: -1,0
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: BasicXenoArcheology
@@ -42,6 +48,11 @@
   - NodeScanner
   - AnalysisComputerCircuitboard
   - ArtifactAnalyzerMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: -2,1
+  technologyPrerequisites:
+  - BasicRobotics
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AlternativeResearch
@@ -55,6 +66,11 @@
   recipeUnlocks:
   - TechDiskComputerCircuitboard
   - ReverseEngineeringMachineCircuitboard # DeltaV
+  # Goobstation R&D Console rework start
+  position: -2,2
+  technologyPrerequisites:
+  - BasicRobotics
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: MagnetsTech
@@ -72,6 +88,11 @@
   - HoverBedHoloSpawnFolded
   - ClothingShoesBootsSecurityMagboots
   # End DeltaV Additions
+  # Goobstation R&D Console rework start
+  technologyPrerequisites:
+  - BasicRobotics
+  position: -2,-1
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AnomalyCoreHarnessing
@@ -84,6 +105,11 @@
   cost: 10000
   recipeUnlocks:
   - WeaponGauntletGorilla
+  # Goobstation R&D Console rework start
+  position: -3,-1
+  technologyPrerequisites:
+  - AlternativeResearch
+  # Goobstation R&D Console rework end
 
 # Tier 2
 
@@ -98,6 +124,11 @@
   cost: 5000
   recipeUnlocks:
   - ArtifactCrusherMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: -3,1
+  technologyPrerequisites:
+  - BasicAnomalousResearch
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedAnomalyResearch
@@ -115,6 +146,9 @@
   - BorgModuleAdvAnomaly # Euphoria Addition
   technologyPrerequisites:
   - BasicAnomalousResearch
+  # Goobstation R&D Console rework start
+  position: -3,0
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: DeterrenceTechnologies
@@ -128,6 +162,11 @@
   recipeUnlocks:
   - WeaponParticleDecelerator
   - HoloprojectorField
+  # Goobstation R&D Console rework start
+  position: -3,-2
+  technologyPrerequisites:
+  - AlternativeResearch
+  # Goobstation R&D Console rework end
 
 # Floofstation changes start - we bring this back
 - type: technology # DeltaV - LRP
@@ -143,6 +182,12 @@
     - WeaponForceGun
     - WeaponTetherGun
 # Floofstation changes end - we bring this back
+  # Goobstation R&D Console rework start
+  position: -4,2
+  technologyPrerequisites:
+  - AbnormalArtifactManipulation
+  - AnomalyCoreHarnessing
+  # Goobstation R&D Console rework end
 
 # Tier 3
 
@@ -154,10 +199,15 @@
     state: icon
   discipline: Experimental
   tier: 3
-  cost: 10000
+  cost: 15000 # Goobstation 10000 -> 15000
   recipeUnlocks:
   - DeviceQuantumSpinInverter
   - BorgModuleQuantum # Euphoria Addition
+  # Goobstation R&D Console rework start
+  position: -5,2
+  technologyPrerequisites:
+  - GravityManipulation
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: BluespaceTimeManipulation
@@ -170,3 +220,8 @@
   cost: 10000
   recipeUnlocks:
   - DeviceDesynchronizer
+  # Goobstation R&D Console rework start
+  position: -4,1 # Floof - Tech Tree
+  technologyPrerequisites: # Floof - Tech Tree
+  - GravityManipulation # Floof - Tech Tree
+  # Goobstation R&D Console rework end

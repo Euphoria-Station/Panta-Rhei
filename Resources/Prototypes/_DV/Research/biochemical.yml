@@ -14,6 +14,9 @@
   - CloningConsoleComputerCircuitboard
   - MedicalScannerMachineCircuitboard
   - CloningPodMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 4,0
+  # Goobstation R&D Console rework end
 
 #MARK: Tier 3
 
@@ -30,3 +33,6 @@
   - HandheldCrewMonitor
   - CrewMonitoringServerMachineCircuitboard
   - CrewMonitoringComputerCircuitboard
+  # Goobstation R&D Console rework start
+  position: 4,0
+  # Goobstation R&D Console rework end

@@ -33,6 +33,12 @@
   cost: 7500
   recipeUnlocks:
   - WeaponLaserCarbine
+  # Goobstation R&D Console rework start
+  position: 4,0
+  technologyPrerequisites:
+  - ExoticAmmunition #Euphoria - Exotic is Draconic
+  #- DraconicMunitions # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 # DeltaV: made nonlethals roundstart, see #2758
 #- type: technology
@@ -107,6 +113,11 @@
   - CableDetStack1
   - EmptyDetonator
   - SignallerDeadMans # DeltaV - Dead Man's Signaller
+  # Goobstation R&D Console rework start
+  technologyPrerequisites:
+  - SalvageWeapons # Goobstation R&D Console rework
+  position: 2,-1  # Goobstation R&D Console rework
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: SpecialMeans
@@ -119,6 +130,11 @@
   cost: 5000
   recipeUnlocks:
   - ClothingBackpackElectropack
+  # Goobstation R&D Console rework start
+  position: 4,3
+  technologyPrerequisites:
+  - AdvancedRiotControl
+  # Goobstation R&D Console rework end
 
 # Tier 2
 
@@ -135,6 +151,11 @@
   - WeaponLaserCannon
   - WeaponXrayCannon # DeltaV
   - WeaponBeamCannon # DeltaV - Adds Beam cannon
+  # Goobstation R&D Console rework start
+  position: 5,0
+  technologyPrerequisites:
+  - WeaponizedLaserManipulation
+  # Goobstation R&D Console rework end
 
 # DeltaV: merged with concentrated laser weaponry
 #- type: technology
@@ -164,6 +185,11 @@
   - PKAUpgradeDamage
   - PKAUpgradeRange
   - PKAUpgradeFireRate
+  # Goobstation R&D Console rework start
+  position: 1,-2 # Floof - Tech Tree
+  technologyPrerequisites: # Floof - Tech Tree
+  - SalvageWeapons # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: BasicShuttleArmament
@@ -186,6 +212,10 @@
   - ShuttleGunFriendshipCircuitboard
   technologyPrerequisites: # DeltaV: added prerequesite
   - ExplosiveTechnology
+  # Goobstation R&D Console rework start
+  - Shuttlecraft
+  position: 3,-4
+  # Goobstation R&D Console rework end
 
 # DeltaV - HARMPACKS deemed harmful
 # - type: technology
@@ -215,6 +245,11 @@
   - WeaponAdvancedLaser
   - PortableRecharger
   - WeaponEnergyGunAdvanced # DeltaV - Advanced Energy Gun
+  # Goobstation R&D Console rework start
+  position: 6,0
+  technologyPrerequisites:
+  - ConcentratedLaserWeaponry
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: ThermalWeaponry
@@ -228,6 +263,11 @@
   recipeUnlocks:
   - WeaponTemperatureGun
   - WeaponColdCannon # DeltaV
+  # Goobstation R&D Console rework start
+  position: 5,1 # Floof - Tech Tree
+  technologyPrerequisites: # Floof - Tech Tree
+  - ConcentratedLaserWeaponry # Floof - Tech Tree
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedShuttleWeapon
@@ -244,3 +284,7 @@
   - ShuttleGunDusterCircuitboard
   technologyPrerequisites:
   - BasicShuttleArmament
+  # Goobstation R&D Console rework start
+  - Shuttlecraft
+  position: 4,-4
+  # Goobstation R&D Console rework end
