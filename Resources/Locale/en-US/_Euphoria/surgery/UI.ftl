@@ -22,5 +22,8 @@ surgery-slime-sac-insert = Honestly, let the sacs float into place.
 surgery-slime-bypass = Liquify the slime around the {$bodyPart}.
 surgery-slime-solidify = Solidify the slime around the {$bodyPart}.
 
+surgery-cartilage-cut = You cut away at the cartilage inside the {$bodyPart}.
+surgery-cartilage-replace = You reseal the cartilage back together inside the {$bodyPart}.
+
 surgery-remove-organ = Remove the {$bodyPart}.
 surgery-insert-organ = Insert the {$bodyPart}.

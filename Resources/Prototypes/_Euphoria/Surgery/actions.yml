@@ -420,3 +420,56 @@
     Torso:
       slimeBypassed: false
   insert: Lungs
+
+# Feroxi Stuff
+# Feroxi's cartilage ribs don't get in the way of organ surgery, so moving muscles flips bone rectracted for ease of reusing other prototypes
+- type: surgeryAction
+  parent: [retractionSurgery, averageSurgery]
+  id: feroxiRetractMusclesTorso
+  description: surgery-muscle-retract
+  states:
+    Torso:
+      skinRetracted: true
+      muscleRetracted: false
+  effects:
+    Torso:
+      muscleRetracted: true
+      boneRetracted: true
+
+- type: surgeryAction
+  parent: [retractionSurgery, averageSurgery]
+  id: feroxiReplaceMusclesTorso
+  description: surgery-muscle-replace
+  states:
+    Torso:
+      skinRetracted: true
+      muscleRetracted: true
+  effects:
+    Torso:
+      muscleRetracted: false
+      boneRetracted: false
+
+# you dont use saws and drills on cartilage (usually)
+- type: surgeryAction
+  parent: [cuttingSurgery, longSurgery]
+  id: feroxiMoveBonesHead
+  description: surgery-cartilage-cut
+  states:
+    Head:
+      skinRetracted: true
+      boneRetracted: false
+  effects:
+    Head:
+      boneRetracted: true
+
+- type: surgeryAction
+  parent: [sealingSurgery, averageSurgery]
+  id: feroxiReplaceBonesHead
+  description: surgery-cartilage-seal
+  states:
+    Head:
+      skinRetracted: true
+      boneRetracted: true
+  effects:
+    Head:
+      boneRetracted: false
