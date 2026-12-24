@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "license": "CC-BY-NC-SA-3.0",
+    "copyright": "Created by Kivdon (sprites given by Exusa, based on example of plushie_arachne.png https://github.com/euphoria-station/Panta-Rhei/blob/master/Resources/Textures/_Floof/Objects/Fun/toys.rsi/plushie_arachne.png)",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon"
+        }
+    ]
+}
