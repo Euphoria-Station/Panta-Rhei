@@ -1737,6 +1737,45 @@
         volume: 4
 
 - type: entity
+  parent: BasePlushie
+  id: Kobold239Plushie
+  name: kobold 239 plushie
+  description: It's small, with cute floppy ears and a missing arm!
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Fun/kobold239plushie.rsi
+    state: icon
+  - type: Clothing
+    quickEquip: false
+    sprite: _Floof/Objects/Fun/kobold239plushie.rsi
+    slots:
+    - HEAD
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound: &land239
+      path: /Audio/Nyanotrasen/Voice/Felinid/cat_hiss1.ogg
+      params:
+        volume: 2
+        variation: 0.1
+  - type: EmitSoundOnCollide
+    sound: *land239
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Floof/Voice/Reptilian/yip.ogg
+      params:
+        volume: 1
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Reptilian/reptilian_scream.ogg
+      params:
+        variation: 0.1
+        volume: 4
+
+- type: entity
   parent: PlushieHuman
   id: PlushieNonjudgmentalDemon
   name: nonjudgmental demon plushie
