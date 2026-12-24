@@ -4,8 +4,8 @@ meta:
   engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 12/01/2026 12:03:29
-  entityCount: 19072
+  time: 12/06/2026 01:58:55
+  entityCount: 19075
 maps:
 - 1
 grids:
@@ -8208,7 +8208,7 @@ entities:
       pos: 27.5,-47.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -329567.6
+      secondsUntilStateChange: -329773.97
       state: Opening
     - type: DeviceLinkSink
       invokeCounter: 1
@@ -9739,7 +9739,7 @@ entities:
       pos: -30.5,-22.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -37589.203
+      secondsUntilStateChange: -37795.57
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -9766,7 +9766,7 @@ entities:
       pos: -46.5,-21.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -330184.7
+      secondsUntilStateChange: -330391.06
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -9809,7 +9809,7 @@ entities:
       pos: -22.5,-18.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -244947.9
+      secondsUntilStateChange: -245154.28
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -9931,7 +9931,7 @@ entities:
       pos: -15.5,-42.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -281795.2
+      secondsUntilStateChange: -282001.56
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -89418,8 +89418,13 @@ entities:
   - uid: 908
     components:
     - type: Transform
-      pos: -21.5,-57.5
+      pos: -20.5,-57.5
       parent: 2
+    - type: AccessReader
+      accessListsOriginal:
+      - - Command
+    - type: Pullable
+      prevFixedRotation: True
 - proto: HolopadSecurityWarden
   entities:
   - uid: 13438
@@ -89759,6 +89764,11 @@ entities:
     - type: Transform
       pos: 11.5,9.5
       parent: 2
+  - uid: 19073
+    components:
+    - type: Transform
+      pos: -20.5,-56.5
+      parent: 2
 - proto: KitchenDeepFryer
   entities:
   - uid: 2879
@@ -89769,6 +89779,11 @@ entities:
       parent: 2
 - proto: KitchenElectricRange
   entities:
+  - uid: 6930
+    components:
+    - type: Transform
+      pos: -21.5,-56.5
+      parent: 2
   - uid: 14247
     components:
     - type: Transform
@@ -106964,6 +106979,11 @@ entities:
     - type: Transform
       pos: -19.5,-56.5
       parent: 2
+  - uid: 6931
+    components:
+    - type: Transform
+      pos: -20.5,-56.5
+      parent: 2
   - uid: 7248
     components:
     - type: Transform
@@ -109090,10 +109110,10 @@ entities:
       parent: 2
 - proto: VendingMachineChefvendUnlocked
   entities:
-  - uid: 6930
+  - uid: 19074
     components:
     - type: Transform
-      pos: -21.5,-56.5
+      pos: -21.5,-57.5
       parent: 2
 - proto: VendingMachineChemDrobe
   entities:
@@ -109378,10 +109398,10 @@ entities:
     - type: Transform
       pos: 16.5,5.5
       parent: 2
-  - uid: 6931
+  - uid: 19075
     components:
     - type: Transform
-      pos: -20.5,-56.5
+      pos: -15.5,-56.5
       parent: 2
 - proto: VendingMachineSoda
   entities:

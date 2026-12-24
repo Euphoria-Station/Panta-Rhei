@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 270.1.0
+  engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 08/03/2026 15:43:30
-  entityCount: 23062
+  time: 12/06/2026 00:47:28
+  entityCount: 23057
 maps:
 - 1
 grids:
@@ -17331,13 +17331,6 @@ entities:
     - type: Transform
       pos: -12.5,40.5
       parent: 2
-- proto: Autoclave
-  entities:
-  - uid: 2634
-    components:
-    - type: Transform
-      pos: -8.5,-7.5
-      parent: 2
 - proto: Autolathe
   entities:
   - uid: 4708
@@ -18665,7 +18658,7 @@ entities:
   - uid: 683
     components:
     - type: Transform
-      pos: -30.455807,12.426652
+      pos: -30.465643,11.785376
       parent: 2
   - uid: 684
     components:
@@ -68214,7 +68207,7 @@ entities:
   - uid: 7543
     components:
     - type: Transform
-      pos: -30.995617,12.709323
+      pos: -30.345552,11.855375
       parent: 2
 - proto: DrinkMREFlask
   entities:
@@ -71710,7 +71703,7 @@ entities:
   - uid: 18705
     components:
     - type: Transform
-      pos: -31.254015,12.757637
+      pos: -30.315235,11.785376
       parent: 2
   - uid: 19444
     components:
@@ -72113,7 +72106,7 @@ entities:
   - uid: 7985
     components:
     - type: Transform
-      pos: -31.454979,12.756814
+      pos: -30.235176,11.3653755
       parent: 2
   - uid: 7986
     components:
@@ -72125,7 +72118,7 @@ entities:
   - uid: 7987
     components:
     - type: Transform
-      pos: -31.692158,12.619576
+      pos: -30.775578,11.935375
       parent: 2
   - uid: 7988
     components:
@@ -100006,32 +99999,6 @@ entities:
     - type: Transform
       pos: -30.588676,18.706852
       parent: 2
-- proto: HatSpawner
-  entities:
-  - uid: 10500
-    components:
-    - type: Transform
-      pos: 22.5,45.5
-      parent: 2
-  - uid: 13328
-    components:
-    - type: Transform
-      pos: -15.5,-23.5
-      parent: 2
-- proto: HeadHuman
-  entities:
-  - uid: 7532
-    components:
-    - type: Transform
-      parent: 7530
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-  - uid: 10501
-    components:
-    - type: Transform
-      pos: -25.222466,53.40223
-      parent: 2
 - proto: HeatExchanger
   entities:
   - uid: 439
@@ -101045,6 +101012,13 @@ entities:
     - type: Transform
       pos: 65.647224,-36.755955
       parent: 2
+- proto: KitchenAssembler
+  entities:
+  - uid: 284
+    components:
+    - type: Transform
+      pos: -30.5,12.5
+      parent: 2
 - proto: KitchenDeepFryer
   entities:
   - uid: 10604
@@ -101058,6 +101032,13 @@ entities:
     components:
     - type: Transform
       pos: 9.5,16.5
+      parent: 2
+- proto: KitchenElectricRange
+  entities:
+  - uid: 2634
+    components:
+    - type: Transform
+      pos: -31.5,12.5
       parent: 2
 - proto: KitchenMicrowave
   entities:
@@ -101306,36 +101287,6 @@ entities:
     - type: Transform
       pos: 63.10903,0.5371244
       parent: 2
-- proto: LeftArmHuman
-  entities:
-  - uid: 10641
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -29.773567,38.976112
-      parent: 2
-- proto: LeftFootHuman
-  entities:
-  - uid: 10642
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -27.969921,52.315044
-      parent: 2
-- proto: LeftHandHuman
-  entities:
-  - uid: 10643
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -28.918282,39.226112
-      parent: 2
-  - uid: 10644
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -23.673046,53.658794
-      parent: 2
 - proto: LeftLegBorg
   entities:
   - uid: 19100
@@ -101346,14 +101297,6 @@ entities:
     - type: Physics
       angularDamping: 0
       linearDamping: 0
-- proto: LeftLegHuman
-  entities:
-  - uid: 10645
-    components:
-    - type: Transform
-      rot: 0.2750388383257647 rad
-      pos: -25.206867,53.521904
-      parent: 2
 - proto: LightBulb
   entities:
   - uid: 10646
@@ -110942,6 +110885,22 @@ entities:
     - type: Transform
       pos: 11.681214,54.53529
       parent: 2
+- proto: OrganHumanArmLeft
+  entities:
+  - uid: 10641
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -29.773567,38.976112
+      parent: 2
+- proto: OrganHumanArmRight
+  entities:
+  - uid: 14274
+    components:
+    - type: Transform
+      rot: -3.139631986618042 rad
+      pos: -26.161995,53.28645
+      parent: 2
 - proto: OrganHumanBrain
   entities:
   - uid: 12587
@@ -110967,6 +110926,34 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
+- proto: OrganHumanHandLeft
+  entities:
+  - uid: 10643
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -28.918282,39.226112
+      parent: 2
+  - uid: 10644
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -23.673046,53.658794
+      parent: 2
+- proto: OrganHumanHead
+  entities:
+  - uid: 7532
+    components:
+    - type: Transform
+      parent: 7530
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+  - uid: 10501
+    components:
+    - type: Transform
+      pos: -25.222466,53.40223
+      parent: 2
 - proto: OrganHumanHeart
   entities:
   - uid: 7535
@@ -110985,6 +110972,14 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
+- proto: OrganHumanLegLeft
+  entities:
+  - uid: 10645
+    components:
+    - type: Transform
+      rot: 0.2750388383257647 rad
+      pos: -25.206867,53.521904
+      parent: 2
 - proto: OrganHumanLiver
   entities:
   - uid: 7537
@@ -111003,7 +110998,37 @@ entities:
     - type: Transform
       pos: 26.754776,-34.847332
       parent: 2
-- proto: OrganSlimeLungs
+- proto: OrganSkeletonPersonArmRight
+  entities:
+  - uid: 14275
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: -5.675356,-29.228287
+      parent: 2
+- proto: OrganSkeletonPersonHandRight
+  entities:
+  - uid: 14278
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: -5.091732,-29.165787
+      parent: 2
+- proto: OrganSkeletonPersonTorso
+  entities:
+  - uid: 15402
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: -5.466918,-29.228287
+      parent: 2
+  - uid: 15403
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 59.421833,-15.183031
+      parent: 2
+- proto: OrganSlimePersonLungs
   entities:
   - uid: 7538
     components:
@@ -119296,6 +119321,18 @@ entities:
     - type: Transform
       pos: 10.5,27.5
       parent: 2
+- proto: RandomHatSpawner
+  entities:
+  - uid: 10500
+    components:
+    - type: Transform
+      pos: 22.5,45.5
+      parent: 2
+  - uid: 13328
+    components:
+    - type: Transform
+      pos: -15.5,-23.5
+      parent: 2
 - proto: RandomInstruments
   entities:
   - uid: 13501
@@ -124242,44 +124279,6 @@ entities:
     - type: Transform
       pos: 63.742195,0.49526215
       parent: 2
-- proto: RightArmHuman
-  entities:
-  - uid: 14274
-    components:
-    - type: Transform
-      rot: -3.139631986618042 rad
-      pos: -26.161995,53.28645
-      parent: 2
-- proto: RightArmSkeleton
-  entities:
-  - uid: 14275
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -5.675356,-29.228287
-      parent: 2
-- proto: RightHandHuman
-  entities:
-  - uid: 14276
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: -29.105782,38.991737
-      parent: 2
-  - uid: 14277
-    components:
-    - type: Transform
-      rot: -0.4760171771631576 rad
-      pos: -26.027988,53.52976
-      parent: 2
-- proto: RightHandSkeleton
-  entities:
-  - uid: 14278
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -5.091732,-29.165787
-      parent: 2
 - proto: RightLegBorg
   entities:
   - uid: 19101
@@ -124290,14 +124289,6 @@ entities:
     - type: Physics
       angularDamping: 0
       linearDamping: 0
-- proto: RightLegSkeleton
-  entities:
-  - uid: 14279
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -5.675356,-29.3637
-      parent: 2
 - proto: Roboisseur
   entities:
   - uid: 9704
@@ -128584,6 +128575,41 @@ entities:
     - type: Transform
       pos: 44.5,-23.5
       parent: 2
+  - uid: 14698
+    components:
+    - type: Transform
+      pos: 13.5,1.5
+      parent: 2
+  - uid: 22098
+    components:
+    - type: Transform
+      pos: -22.5,21.5
+      parent: 2
+  - uid: 22099
+    components:
+    - type: Transform
+      pos: -23.5,20.5
+      parent: 2
+  - uid: 22100
+    components:
+    - type: Transform
+      pos: -20.5,21.5
+      parent: 2
+  - uid: 22634
+    components:
+    - type: Transform
+      pos: 12.5,-1.5
+      parent: 2
+  - uid: 22635
+    components:
+    - type: Transform
+      pos: 15.5,3.5
+      parent: 2
+  - uid: 22636
+    components:
+    - type: Transform
+      pos: 3.5,2.5
+      parent: 2
 - proto: SpawnPointBotanist
   entities:
   - uid: 14620
@@ -129021,28 +129047,6 @@ entities:
     components:
     - type: Transform
       pos: 66.5,36.5
-      parent: 2
-- proto: SpawnPointMedicalBorg
-  entities:
-  - uid: 14698
-    components:
-    - type: Transform
-      pos: 13.5,1.5
-      parent: 2
-  - uid: 22634
-    components:
-    - type: Transform
-      pos: 12.5,-1.5
-      parent: 2
-  - uid: 22635
-    components:
-    - type: Transform
-      pos: 15.5,3.5
-      parent: 2
-  - uid: 22636
-    components:
-    - type: Transform
-      pos: 3.5,2.5
       parent: 2
 - proto: SpawnPointMedicalDoctor
   entities:
@@ -129624,23 +129628,6 @@ entities:
     components:
     - type: Transform
       pos: 36.5,-28.5
-      parent: 2
-- proto: SpawnPointSecurityBorg
-  entities:
-  - uid: 22098
-    components:
-    - type: Transform
-      pos: -22.5,21.5
-      parent: 2
-  - uid: 22099
-    components:
-    - type: Transform
-      pos: -23.5,20.5
-      parent: 2
-  - uid: 22100
-    components:
-    - type: Transform
-      pos: -20.5,21.5
       parent: 2
 - proto: SpawnPointSecurityCadet
   entities:
@@ -132361,12 +132348,6 @@ entities:
     - type: Transform
       pos: -30.5,11.5
       parent: 2
-  - uid: 15088
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -31.5,12.5
-      parent: 2
   - uid: 15092
     components:
     - type: Transform
@@ -134674,20 +134655,6 @@ entities:
     components:
     - type: Transform
       pos: 63.49102,0.50572777
-      parent: 2
-- proto: TorsoSkeleton
-  entities:
-  - uid: 15402
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: -5.466918,-29.228287
-      parent: 2
-  - uid: 15403
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 59.421833,-15.183031
       parent: 2
 - proto: ToyFigurineCargoTech
   entities:
