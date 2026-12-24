@@ -788,6 +788,11 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("INTEGER")
                         .HasColumnName("intensity");
 
+                    b.Property<string>("ReactionReagent")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("reaction_reagent");
+
                     b.HasKey("CDProfileId", "Allergen")
                         .HasName("PK_cd_character_allergies");
 
