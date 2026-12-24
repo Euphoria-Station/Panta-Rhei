@@ -226,6 +226,8 @@
       amount: 5
     Omnizine:
       amount: 5
+    ExoticReagent:
+      amount: 1
   products:
     AmbuzolPlus: 10
 
