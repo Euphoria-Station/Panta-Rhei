@@ -23,3 +23,6 @@
   - ClothingEyesNightVisionGoggles
   technologyPrerequisites:
   - MagnetsTech
+  # Goobstation R&D Console rework start
+  position: -2,-3
+  # Goobstation R&D Console rework end

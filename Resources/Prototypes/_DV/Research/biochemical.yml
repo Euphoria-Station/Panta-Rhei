@@ -14,6 +14,11 @@
   - CloningConsoleComputerCircuitboard
   - MedicalScannerMachineCircuitboard
   - CloningPodMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: 4,7
+  technologyPrerequisites:
+  - IndustrialMedicine
+  # Goobstation R&D Console rework end
 
 #MARK: Tier 3
 
@@ -30,3 +35,8 @@
   - HandheldCrewMonitor
   - CrewMonitoringServerMachineCircuitboard
   - CrewMonitoringComputerCircuitboard
+  # Goobstation R&D Console rework start
+  position: 5,5
+  technologyPrerequisites:
+  - MechanizedTreatment
+  # Goobstation R&D Console rework end

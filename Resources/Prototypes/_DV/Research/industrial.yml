@@ -12,6 +12,9 @@
   recipeUnlocks:
   - Fulton
   - FultonBeacon
+  # Goobstation R&D Console rework start
+  position: 3,-1
+  # Goobstation R&D Console rework end
 
 # Tier 2
 
@@ -27,6 +30,9 @@
   recipeUnlocks:
   - ClothingOuterHardsuitEngineering
   - ClothingOuterVoidsuitEngineering
+  # Goobstation R&D Console rework start
+  position: 6,-3
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedConstruction
@@ -39,6 +45,11 @@
   cost: 7500
   recipeUnlocks:
   - ConstructionBagOfHolding
+  # Goobstation R&D Console rework start
+  position: 5,-3
+  technologyPrerequisites:
+  - EngineerHardsuit
+  # Goobstation R&D Console rework end
 
 # Tier 3
 
@@ -54,6 +65,11 @@
   recipeUnlocks:
   - RCDRecharging
   - RPDRecharging # Floofstation re-charging RPD
+  # Goobstation R&D Console rework start
+  technologyPrerequisites:
+  - AtmosHardsuit
+  position: 8,-3
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AtmosHardsuit
@@ -68,3 +84,8 @@
   - ClothingOuterHardsuitAtmos
   - ClothingOuterSuitAtmosFire
   - ClothingHeadHelmetAtmosFire
+  # Goobstation R&D Console rework start
+  technologyPrerequisites:
+  - EngineerHardsuit
+  position: 7,-3
+  # Goobstation R&D Console rework end
