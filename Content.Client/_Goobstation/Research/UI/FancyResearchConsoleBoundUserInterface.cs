@@ -1,4 +1,6 @@
-﻿using System.Linq;
+﻿// SPDX-License-Identifier: GAG-1.0
+
+using System.Linq;
 using Content.Goobstation.Shared.Research;
 using Content.Shared.Research.Components;
 using Content.Shared.Research.Prototypes;

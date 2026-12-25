@@ -1,4 +1,6 @@
-﻿<Control xmlns="https://spacestation14.io">
+﻿<!--SPDX-License-Identifier: GAG-1.0-->
+
+<Control xmlns="https://spacestation14.io">
     <BoxContainer Orientation="Horizontal">
         <PanelContainer Name="Background"
                         Access="Public"

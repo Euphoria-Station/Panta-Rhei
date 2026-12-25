@@ -1,3 +1,5 @@
+# Goob additions SPDX-License-Identifier: GAG-1.0
+
 ## UI
 
 research-console-menu-title = R&D Console

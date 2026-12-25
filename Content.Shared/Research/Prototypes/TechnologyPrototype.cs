@@ -1,4 +1,6 @@
-﻿using Robust.Shared.Prototypes;
+﻿// Goob additions SPDX-License-Identifier: GAG-1.0
+
+using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 
 namespace Content.Shared.Research.Prototypes;

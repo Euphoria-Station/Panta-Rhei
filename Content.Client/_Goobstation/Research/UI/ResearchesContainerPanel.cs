@@ -1,4 +1,6 @@
-﻿using Robust.Client.Graphics;
+﻿// SPDX-License-Identifier: GAG-1.0
+
+using Robust.Client.Graphics;
 using Robust.Client.UserInterface.Controls;
 using System.Linq;
 using System.Numerics;

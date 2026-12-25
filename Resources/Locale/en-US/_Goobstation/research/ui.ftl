@@ -1,4 +1,6 @@
-﻿research-console-unlocks-text = Unlocked recipes:
+﻿# SPDX-License-Identifier: GAG-1.0
+
+research-console-unlocks-text = Unlocked recipes:
 research-console-required-text = Prerequisites:
 research-console-no-tech-requirements = [color=green]This technology has no prerequisites![/color]
 research-console-menu-recenter-button = Recenter

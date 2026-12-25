@@ -1,4 +1,6 @@
-﻿using Content.Client.Lathe;
+﻿// SPDX-License-Identifier: GAG-1.0
+
+using Content.Client.Lathe;
 using Content.Client.Research;
 using Content.Client.Research.UI;
 using Content.Goobstation.Shared.Research;

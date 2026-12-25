@@ -1,4 +1,6 @@
-﻿using Content.Shared.Lathe;
+﻿// SPDX-License-Identifier: GAG-1.0
+
+using Content.Shared.Lathe;
 using Content.Shared.Research.Components;
 using Content.Shared.Research.Prototypes;
 using Content.Shared.Research.Systems;

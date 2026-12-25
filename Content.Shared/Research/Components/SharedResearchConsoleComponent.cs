@@ -1,3 +1,5 @@
+// Goob additions SPDX-License-Identifier: GAG-1.0
+
 using Content.Goobstation.Shared.Research;
 using Robust.Shared.Serialization;
 

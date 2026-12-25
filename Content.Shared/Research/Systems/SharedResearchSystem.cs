@@ -1,3 +1,5 @@
+// Goob additions SPDX-License-Identifier: GAG-1.0
+
 using System.Linq;
 using Content.Shared.Lathe;
 using Content.Shared.Research.Components;

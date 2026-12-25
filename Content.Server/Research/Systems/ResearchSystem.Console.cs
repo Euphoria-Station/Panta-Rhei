@@ -1,3 +1,5 @@
+// Goob additions SPDX-License-Identifier: GAG-1.0
+
 using Content.Server.Power.EntitySystems;
 using Content.Server.Research.Components;
 using Content.Shared.UserInterface;
