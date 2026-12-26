@@ -72,6 +72,10 @@
       enum.FaxUiKey.Key:
         type: StationAiFaxBoundUserInterface
       # End DeltaV - AI fax
+      # Euphoria start: Add StationAI warp to station beacons.
+      enum.JumpToBeaconKey.Key:
+        type: StationAiBeaconJumpBoundUserInterface
+      # Euphoria end
   - type: IntrinsicUI
     uis:
       enum.RadarConsoleUiKey.Key:
@@ -86,6 +90,10 @@
       enum.FaxUiKey.Key:
         toggleAction: ActionStationAiOpenFax
       # End DeltaV - AI fax
+      # Euphoria start: Add StationAI warp to station beacons.
+      enum.JumpToBeaconKey.Key:
+        toggleAction: ActionStationAiJumpToBeacon
+      # Euphoria end
   - type: CrewMonitoringConsole
   - type: GeneralStationRecordConsole
   - type: DeviceNetwork
