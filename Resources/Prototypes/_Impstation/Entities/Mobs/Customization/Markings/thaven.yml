@@ -96,7 +96,6 @@
 - type: marking
   id: ThavenArmFinsSmallRight
   bodyPart: RArm
-  markingCategory: RArm
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -107,7 +106,6 @@
 - type: marking
   id: ThavenArmFinsSmallLeft
   bodyPart: LArm
-  markingCategory: LArm
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -118,7 +116,6 @@
 - type: marking
   id: ThavenArmFinsBigRight
   bodyPart: RArm
-  markingCategory: RArm
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -129,7 +126,6 @@
 - type: marking
   id: ThavenArmFinsBigLeft
   bodyPart: LArm
-  markingCategory: LArm
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -139,7 +135,6 @@
 - type: marking
   id: ThavenLegFinsSmallRight
   bodyPart: LLeg
-  markingCategory: Legs
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -150,7 +145,6 @@
 - type: marking
   id: ThavenLegFinsSmallLeft
   bodyPart: RLeg
-  markingCategory: Legs
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -161,7 +155,6 @@
 - type: marking
   id: ThavenBackFin
   bodyPart: Chest
-  markingCategory: Chest
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -171,7 +164,6 @@
 - type: marking
   id: ThavenTailCarpish
   bodyPart: Tail
-  markingCategory: Tail
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -182,7 +174,6 @@
 - type: marking
   id: ThavenTailDraconicLong
   bodyPart: Tail
-  markingCategory: Tail
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
@@ -193,7 +184,6 @@
 - type: marking
   id: ThavenTailFish
   bodyPart: Tail
-  markingCategory: Tail
   groupWhitelist: [ Thaven ]
   forcedColoring: false
   sprites:
