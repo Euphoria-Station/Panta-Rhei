@@ -52,6 +52,7 @@
   - ClothingNeckCrucifixSilverSaintPeter
   - ClothingNeckScapular
   - ClothingNeckTallit
+  - ClothingNeckCloakGoliathCloak
 
 - type: loadoutGroup
   id: MedicalCollars
