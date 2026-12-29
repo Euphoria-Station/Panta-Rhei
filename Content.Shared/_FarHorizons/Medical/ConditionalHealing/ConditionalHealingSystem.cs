@@ -1,6 +1,8 @@
 using System.Linq;
+using Content.Shared.DoAfter;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
+using Content.Shared.Medical;
 using Content.Shared.Medical.Healing;
 using Content.Shared.Tag;
 
@@ -18,6 +20,14 @@ public sealed partial class ConditionalHealingSystem : EntitySystem
 
         SubscribeLocalEvent<ConditionalHealingComponent, UseInHandEvent>(OnUse, before: [typeof(HealingSystem)]);
         SubscribeLocalEvent<ConditionalHealingComponent, AfterInteractEvent>(OnAfterInteract, before: [typeof(HealingSystem)]);
+        SubscribeLocalEvent<ConditionalHealingComponent, DoAfterEvent>(HealingDoAfter);
+    }
+
+    //DOESNT DO ANYTHING FIX THIS LATER. IT ISNT CATCHING THE END OF THE DO NOW
+    private void HealingDoAfter(Entity<ConditionalHealingComponent> component, ref DoAfterEvent args)
+    {
+        if(args.Cancelled)
+            RemComp<HealingComponent>(component.Owner);
     }
 
     private void OnUse(Entity<ConditionalHealingComponent> ent, ref UseInHandEvent args)
@@ -27,8 +37,6 @@ public sealed partial class ConditionalHealingSystem : EntitySystem
             return;
 
         AddComp(ent.Owner, healing.MakeComponent(),overwrite: true);
-
-        EnsureComp<HealingComponent>(ent.Owner, out var healingComponent);
 
         //args.Handled = _healing.TryHeal((ent.Owner,healingComponent), args.User, args.User);
     }
@@ -45,7 +53,10 @@ public sealed partial class ConditionalHealingSystem : EntitySystem
             return;
         }
 
-        EnsureComp<HealingComponent>(ent.Owner, out var healingComponent);
+        AddComp(ent.Owner, healing.MakeComponent(),overwrite: true);
+
+        if (!TryComp<HealingComponent>(ent.Owner, out var healingComponent))
+            return;
 
         args.Handled = _healing.TryHeal((ent.Owner,healingComponent), args.Target.Value,args.User);
     }
