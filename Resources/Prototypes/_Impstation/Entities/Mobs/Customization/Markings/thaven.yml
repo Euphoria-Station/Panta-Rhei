@@ -102,7 +102,6 @@
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: rarmfins1
 
-
 - type: marking
   id: ThavenArmFinsSmallLeft
   bodyPart: LArm
@@ -112,7 +111,6 @@
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: larmfins1
 
-
 - type: marking
   id: ThavenArmFinsBigRight
   bodyPart: RArm
@@ -121,7 +119,6 @@
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: rarmfins2
-
 
 - type: marking
   id: ThavenArmFinsBigLeft
@@ -141,7 +138,6 @@
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: llegfins1
 
-
 - type: marking
   id: ThavenLegFinsSmallLeft
   bodyPart: RLeg
@@ -150,7 +146,6 @@
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: rlegfins1
-
 
 - type: marking
   id: ThavenBackFin
@@ -170,7 +165,6 @@
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: carpish
 
-
 - type: marking
   id: ThavenTailDraconicLong
   bodyPart: Tail
@@ -180,7 +174,6 @@
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: draconiclong
 
-
 - type: marking
   id: ThavenTailFish
   bodyPart: Tail
@@ -189,4 +182,3 @@
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
     state: fishtail
-
