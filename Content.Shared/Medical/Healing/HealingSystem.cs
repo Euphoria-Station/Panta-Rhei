@@ -1,3 +1,4 @@
+using Content.Shared._Euphoria.Medical.ConditionalHealing;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Systems;
@@ -47,8 +48,14 @@ public sealed class HealingSystem : EntitySystem
     private void OnDoAfter(Entity<DamageableComponent> target, ref HealingDoAfterEvent args)
     {
 
+        //Start Euphoria Changes for IPCs
         if (args.Handled || args.Cancelled)
+        {
+            if (args.Used != null)
+                RaiseLocalEvent(args.Used.Value,new ConditionalHealingEndEvent());
             return;
+        }
+        //End Euphoria changes for IPCs
 
         if (!TryComp(args.Used, out HealingComponent? healing))
             return;

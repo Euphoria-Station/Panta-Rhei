@@ -1,10 +1,9 @@
 using System.Linq;
-using Content.Shared.DoAfter;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
-using Content.Shared.Medical;
 using Content.Shared.Medical.Healing;
 using Content.Shared.Tag;
+using Content.Shared._Euphoria.Medical.ConditionalHealing;
 
 namespace Content.Shared._FarHorizons.Medical.ConditionalHealing;
 
@@ -20,16 +19,16 @@ public sealed partial class ConditionalHealingSystem : EntitySystem
 
         SubscribeLocalEvent<ConditionalHealingComponent, UseInHandEvent>(OnUse, before: [typeof(HealingSystem)]);
         SubscribeLocalEvent<ConditionalHealingComponent, AfterInteractEvent>(OnAfterInteract, before: [typeof(HealingSystem)]);
-        SubscribeLocalEvent<ConditionalHealingComponent, DoAfterEvent>(HealingDoAfter);
+        SubscribeLocalEvent<ConditionalHealingComponent, ConditionalHealingEndEvent>(EndOfUse, before: [typeof(HealingSystem)]);
     }
 
-    //DOESNT DO ANYTHING FIX THIS LATER. IT ISNT CATCHING THE END OF THE DO NOW
-    private void HealingDoAfter(Entity<ConditionalHealingComponent> component, ref DoAfterEvent args)
+    //Euphoria to capture and remove the healing component from the entity
+    private void EndOfUse(Entity<ConditionalHealingComponent> entity, ref ConditionalHealingEndEvent args)
     {
-        if(args.Cancelled)
-            RemComp<HealingComponent>(component.Owner);
+        RemComp<HealingComponent>(entity.Owner);
     }
 
+    //Euphoria add the healing component to then allow the healing to happen
     private void OnUse(Entity<ConditionalHealingComponent> ent, ref UseInHandEvent args)
     {
         if (args.Handled ||
@@ -41,6 +40,7 @@ public sealed partial class ConditionalHealingSystem : EntitySystem
         //args.Handled = _healing.TryHeal((ent.Owner,healingComponent), args.User, args.User);
     }
 
+    //Check to ensure that the component is there, then try to heal using that damage
     private void OnAfterInteract(Entity<ConditionalHealingComponent> ent, ref AfterInteractEvent args)
     {
         if (args.Handled ||
