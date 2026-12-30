@@ -8,6 +8,6 @@
           steps:
             - material: GoliathHide
               amount: 3
-              doafter: 5
+              doAfter: 5
     - node: cloak
       entity: ClothingNeckCloakGoliathCloak
