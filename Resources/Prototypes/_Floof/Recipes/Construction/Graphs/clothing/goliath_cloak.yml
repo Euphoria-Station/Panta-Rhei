@@ -1,0 +1,16 @@
+- type: constructionGraph
+  id: ClothingNeckGoliathCloak
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: cloak
+          steps:
+            - tag: GoliathHide
+              name: stack-goliath-hide
+              icon:
+                sprite: /Textures/Objects/Materials/hide.rsi
+                state: icon
+              doAfter: 1
+    - node: cloak
+      entity: ClothingNeckGoliathCloak
