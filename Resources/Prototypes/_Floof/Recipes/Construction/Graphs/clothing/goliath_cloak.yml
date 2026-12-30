@@ -6,11 +6,8 @@
       edges:
         - to: cloak
           steps:
-            - tag: GoliathHide
-              name: stack-goliath-hide
-              icon:
-                sprite: /Textures/Objects/Materials/hide.rsi
-                state: icon
-              doAfter: 1
+            - material: GoliathHide
+              amount: 3
+              doafter: 5
     - node: cloak
-      entity: ClothingNeckGoliathCloak
+      entity: ClothingNeckCloakGoliathCloak
