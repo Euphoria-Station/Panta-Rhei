@@ -10,7 +10,7 @@
 # Off station
 - type: entity
   id: WarpPointEvacShuttle
-  parent: GhostWarpPoint
+  parent: [GhostWarpPoint, WarpPointNoBomb] #Euphoria - do not bomb evac
   suffix: Evac Shuttle
   components:
   - type: WarpPoint
