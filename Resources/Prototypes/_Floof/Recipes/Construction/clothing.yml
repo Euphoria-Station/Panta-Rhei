@@ -103,7 +103,7 @@
   objectType: Item
 
 - type: construction
-  id: ClothingNeckGoliathCloak
+  id: ClothingNeckCloakGoliathCloak
   graph: ClothingNeckGoliathCloak
   startNode: start
   targetNode: cloak
