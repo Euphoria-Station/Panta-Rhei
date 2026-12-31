@@ -1,7 +1,7 @@
 - type: marking
   id: ThavenEars1
   bodyPart: HeadSide
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   forcedColoring: true
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
@@ -10,7 +10,7 @@
 - type: marking
   id: ThavenEars2
   bodyPart: HeadSide
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   forcedColoring: true
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
@@ -19,7 +19,7 @@
 - type: marking
   id: ThavenEars3
   bodyPart: HeadSide
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   forcedColoring: true
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
@@ -28,7 +28,7 @@
 - type: marking
   id: ThavenEars4
   bodyPart: HeadSide
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   forcedColoring: true
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
@@ -37,7 +37,7 @@
 - type: marking
   id: ThavenPiercings
   bodyPart: HeadTop
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   forcedColoring: false
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
@@ -46,7 +46,7 @@
 - type: marking
   id: ThavenPiercings2
   bodyPart: HeadTop
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   forcedColoring: false
   sprites:
   - sprite: _Impstation/Mobs/Customization/thaven/thaven.rsi
@@ -55,7 +55,7 @@
 - type: marking
   id: ThavenChestTattoo1
   bodyPart: Chest
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   coloring:
     default:
       type:
@@ -68,7 +68,7 @@
 - type: marking
   id: ThavenLArmTattoo1
   bodyPart: LArm
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   coloring:
     default:
       type:
@@ -81,7 +81,7 @@
 - type: marking
   id: ThavenRArmTattoo1
   bodyPart: RArm
-  groupWhitelist: [ Thaven ]
+  groupWhitelist: [Thaven]
   coloring:
     default:
       type:
