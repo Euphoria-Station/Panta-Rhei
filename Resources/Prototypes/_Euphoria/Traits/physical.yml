@@ -588,3 +588,15 @@
           Asphyxiation: 0.8
     - type: BonusStaminaDamage
       multiplier: 0.9
+
+- type: trait
+  id: Unholy
+  name: trait-unholy-name
+  description: trait-unholy-desc
+  category: DisabilitiesPhysical
+  cost: -2
+  effects:
+  - !type:OverrideCompsEffect
+    components:
+    - type: Damageable
+      damageContainer: BiologicalMetaphysical # override their damage container so they can take dmg from bibles and holy wata
