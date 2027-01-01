@@ -320,7 +320,14 @@ public sealed partial class SurgerySystem : SharedSurgerySystem
         };
 
         var anesthesiaScale = 1;
+        var skill = 0.5f;
 
+        if (!TryComp<SurgeonComponent>(actor, out var surgeonComponent))
+            skill = 1f;
+        else
+        {
+            skill = surgeonComponent.Strength;
+        }
 
         //Are they under for surgery?
         if(!TryComp<AnesthesiaComponent>(uid, out var anesthesia))
@@ -330,7 +337,7 @@ public sealed partial class SurgerySystem : SharedSurgerySystem
         if (_mobState.IsDead(uid))
             anesthesiaScale = 1;
 
-        var surgerySpeed = (anesthesiaScale*proto._duration) / toolComp.Strength;
+        var surgerySpeed = (anesthesiaScale*proto._duration) / (toolComp.Strength * skill);
 
         var doAfter =
             new DoAfterArgs(EntityManager,actor,surgerySpeed,doFinished,uid, uid, tool)

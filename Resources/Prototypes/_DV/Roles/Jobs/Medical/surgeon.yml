@@ -15,6 +15,11 @@
   - Medical
   - Surgery
   - Maintenance
+  special: #Euphoria - Surgeons are 3 times more effective than standard
+  - !type:AddComponentSpecial
+    components:
+    - type: Surgeon
+      strength: 3
 
 - type: startingGear
   id: SurgeonGear

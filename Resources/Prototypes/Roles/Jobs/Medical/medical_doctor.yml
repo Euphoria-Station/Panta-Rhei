@@ -20,6 +20,10 @@
   - !type:GiveItemOnHolidaySpecial
     holiday: DoctorDay
     prototype: WehMedipen
+  - !type:AddComponentSpecial
+    components:
+    - type: Surgeon #Euphoria - Doctors are 1.5 times more effective than standard
+      strength: 1.5
 
 - type: startingGear
   id: DoctorGear
