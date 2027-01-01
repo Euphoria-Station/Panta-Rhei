@@ -28,3 +28,37 @@
   - insertCore
   - removeSacs
   - insertSacs
+
+# Feroxi intentionally have no lung surgeries due to their gills and lungs being one in the same (and technical reasons)
+- type: surgeryList
+  id: feroxi
+  actions:
+  - feroxiRetractMusclesTorso
+  - feroxiReplaceMusclesTorso
+  - openSkinTorso
+  - closeSkinTorso
+  - openSkinHead
+  - closeSkinHead
+  - removeHeart
+  - insertHeart
+  - removeLiver
+  - insertLiver
+  - removeBrain
+  - insertBrain
+  - removeStomach
+  - insertStomach
+  - removeAppendix
+  - insertAppendix
+  - removePenis
+  - insertPenis
+  - removeBreasts
+  - insertBreasts
+  - removeRectum
+  - insertRectum
+  - removeVagina
+  - insertVagina
+  - removeKidneys
+  - insertKidneys
+  - feroxiMoveBonesHead
+  - feroxiReplaceBonesHead
+  - treatBurns

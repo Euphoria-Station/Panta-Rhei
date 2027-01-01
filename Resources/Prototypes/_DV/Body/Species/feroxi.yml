@@ -76,6 +76,8 @@
   id: MobFeroxi
   name: Urist McFin
   components:
+  - type: Surgery #Euphoria - override the surgery list
+    surgeryList: feroxi
   - type: Wagging
   - type: Inventory
     speciesId: feroxi
