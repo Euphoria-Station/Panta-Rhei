@@ -77,3 +77,11 @@
 #  storage:
 #    back:
 #    - MobCorticalBorerPet
+
+- type: loadout
+  id: MobCarpPet
+  storage:
+    back:
+    - MobCarpPet
+  spawnEffects:
+  - *followUserEffect
