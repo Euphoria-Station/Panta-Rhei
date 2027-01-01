@@ -37,8 +37,8 @@ public abstract class SharedImplanterSystem : EntitySystem
         SubscribeLocalEvent<ImplanterComponent, EntInsertedIntoContainerMessage>(OnEntInserted);
         SubscribeLocalEvent<ImplanterComponent, ExaminedEvent>(OnExamine);
 
-        //SubscribeLocalEvent<ImplanterComponent, UseInHandEvent>(OnUseInHand); // DeltaV - dont open UI ever
-        //SubscribeLocalEvent<ImplanterComponent, GetVerbsEvent<InteractionVerb>>(OnVerb); // DeltaV - hide verb as it doesn't do anything
+        SubscribeLocalEvent<ImplanterComponent, UseInHandEvent>(OnUseInHand); // DeltaV - dont open UI ever // Euphoria - reenabling UI to make implant removal more interesting
+        SubscribeLocalEvent<ImplanterComponent, GetVerbsEvent<InteractionVerb>>(OnVerb); // DeltaV - hide verb as it doesn't do anything // Euphoria - show verb as it does something
         SubscribeLocalEvent<ImplanterComponent, DeimplantChangeVerbMessage>(OnSelected);
     }
 
@@ -49,10 +49,10 @@ public abstract class SharedImplanterSystem : EntitySystem
 
         _itemSlots.AddItemSlot(uid, ImplanterComponent.ImplanterSlotId, component.ImplanterSlot);
 
-        // DeltaV - don't use deimplant chosing
-        // component.DeimplantChosen ??= component.DeimplantWhitelist.FirstOrNull();
-        //
-        // Dirty(uid, component);
+        // DeltaV - don't use deimplant chosing // Euphoria - DO use deimplant choosing
+        component.DeimplantChosen ??= component.DeimplantWhitelist.FirstOrNull();
+        
+        Dirty(uid, component);
     }
 
     private void OnEntInserted(EntityUid uid, ImplanterComponent component, EntInsertedIntoContainerMessage args)
@@ -265,7 +265,7 @@ public abstract class SharedImplanterSystem : EntitySystem
         }
         else
         {
-            //DrawCatastrophicFailure(implanter, component, user); // DeltaV - no
+            DrawCatastrophicFailure(implanter, component, user); // DeltaV - no // Euphoria - yes
         }
     }
 
