@@ -1,0 +1,5 @@
+﻿- type: loadoutGroup
+  id: EuphoriaSalvageInnerClothing
+  abstract: true
+  loadouts:
+  - OldSalvageJumpsuit

@@ -149,3 +149,14 @@
     sprite: _Euphoria/Clothing/Uniforms/Jumpskirt/securitylong.rsi
   - type: Clothing
     sprite: _Euphoria/Clothing/Uniforms/Jumpskirt/securitylong.rsi
+
+- type: entity
+  parent: [ClothingUniformBase, ClothingUniformFoldableBaseImpstation]
+  id: ClothingUniformJumpsuitOldSalvageSpecialist
+  name: salvage specialist's jumpsuit
+  description: It's a snappy jumpsuit with a sturdy set of overalls. It's very dirty.
+  components:
+  - type: Sprite
+    sprite: Clothing/Uniforms/Jumpsuit/salvage.rsi
+  - type: Clothing
+    sprite: Clothing/Uniforms/Jumpsuit/salvage.rsi
