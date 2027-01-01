@@ -1,0 +1,16 @@
+
+- type: entity
+  parent: BaseAction
+  id: ActionStationAiJumpToBeacon
+  name: Jump to beacon
+  description: Send your eye to an active station beacon
+  components:
+  - type: Action
+    priority: -9
+    itemIconStyle: BigAction
+    icon:
+      sprite: _Euphoria/Interface/Actions/actions_ai.rsi
+      state: station_beacon_jump
+  - type: InstantAction
+    event: !type:ToggleIntrinsicUIEvent
+      key: enum.JumpToBeaconKey.Key

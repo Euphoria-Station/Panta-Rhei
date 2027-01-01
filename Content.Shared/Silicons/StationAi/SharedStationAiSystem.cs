@@ -671,3 +671,17 @@ public enum StationAiState : byte
     Rebooting,
     Hologram,
 }
+
+#region Euphoria: Add StationAI warp to station beacons.
+[Serializable, NetSerializable]
+public sealed class AiJumpToEntityMessage(NetEntity target) : BoundUserInterfaceMessage
+{
+    public NetEntity Target = target;
+};
+
+[Serializable, NetSerializable]
+public enum JumpToBeaconKey : byte
+{
+    Key
+}
+#endregion

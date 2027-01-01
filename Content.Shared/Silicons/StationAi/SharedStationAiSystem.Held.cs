@@ -29,6 +29,8 @@ public abstract partial class SharedStationAiSystem
         SubscribeLocalEvent<StationAiHeldComponent, JumpToCoreEvent>(OnCoreJump);
 
         SubscribeLocalEvent<TryGetIdentityShortInfoEvent>(OnTryGetIdentityShortInfo);
+
+        SubscribeLocalEvent<StationAiHeldComponent, AiJumpToEntityMessage>(OnEntityJump); //Euphoria: Add StationAI warp to station beacons.
     }
 
     private void OnTryGetIdentityShortInfo(TryGetIdentityShortInfoEvent args)
@@ -53,6 +55,24 @@ public abstract partial class SharedStationAiSystem
 
         _xforms.DropNextTo(core.Comp.RemoteEntity.Value, core.Owner);
     }
+
+    #region Euphoria: Add StationAI warp to station beacons.
+    private void OnEntityJump(Entity<StationAiHeldComponent> ent, ref AiJumpToEntityMessage args)
+    {
+        if (!TryGetCore(ent.Owner, out var core) || core.Comp?.RemoteEntity == null)
+            return;
+
+        var target = GetEntity(args.Target);
+
+        if (!target.Valid)
+        {
+            Log.Warning($"Station AI entity {ent.Owner} tried to jump to an invalid entity id: {target}");
+            return;
+        }
+
+        _xforms.DropNextTo(core.Comp.RemoteEntity.Value, GetEntity(args.Target));
+    }
+    #endregion
 
     /// <summary>
     /// Tries to find an AI being held in by an entity using <see cref="StationAiHolderComponent"/>.
