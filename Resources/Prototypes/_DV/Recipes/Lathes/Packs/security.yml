@@ -103,6 +103,7 @@
   - WeaponBeamCannon
   - WeaponEnergyGunAdvanced
   - WeaponImmolator
+  - UnstableReactorHousing
 
 - type: latheRecipePack
   id: SecurityHardsuits
