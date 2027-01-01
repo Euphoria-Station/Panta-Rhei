@@ -1,0 +1,487 @@
+# Generic Borgs
+# NiKa
+- type: borgType
+  id: nikaborggeneric
+  parent: generic
+  # Description
+  dummyPrototype: NikaChassisGeneric
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikagen
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikagen_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikagen_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikagen
+  spriteHasMindState: nikagen_e
+  spriteNoMindState: nikagen_e_r
+  spriteToggleLightState: nikagen_l
+
+# NiKo
+- type: borgType
+  id: nikoborggeneric
+  parent: generic
+  # Description
+  dummyPrototype: NikoChassisGeneric
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikogen
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikogen_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikogen_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikogen
+  spriteHasMindState: nikogen_e
+  spriteNoMindState: nikogen_e_r
+  spriteToggleLightState: nikogen_l
+
+# Engineer
+# NiKa
+- type: borgType
+  id: nikaborgengineering
+  parent: engineering
+  # Description
+  dummyPrototype: NikaChassisEngineer
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikaeng
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikaeng_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikaeng_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikaeng
+  spriteHasMindState: nikaeng_e
+  spriteNoMindState: nikaeng_e_r
+  spriteToggleLightState: nikaeng_l
+
+#NiKo
+- type: borgType
+  id: nikoborgengineering
+  parent: engineering
+  # Description
+  dummyPrototype: NikoChassisEngineer
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikoeng
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikoeng_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikoeng_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikoeng
+  spriteHasMindState: nikoeng_e
+  spriteNoMindState: nikoeng_e_r
+  spriteToggleLightState: nikoeng_l
+
+# Security
+# NiKa
+- type: borgType
+  id: nikaborgsecurity
+  parent: security
+  # Description
+  dummyPrototype: NikaChassisSecurity
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikasec
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikasec_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikasec_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikasec
+  spriteHasMindState: nikasec_e
+  spriteNoMindState: nikasec_e_r
+  spriteToggleLightState: nikasec_l
+
+# NiKo
+- type: borgType
+  id: nikoborgsecurity
+  parent: security
+  # Description
+  dummyPrototype: NikoChassisSecurity
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikosec
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikosec_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikosec_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikosec
+  spriteHasMindState: nikosec_e
+  spriteNoMindState: nikosec_e_r
+  spriteToggleLightState: nikosec_l
+
+# Salvage
+# NiKa
+- type: borgType
+  id: nikaborgsalvage
+  parent: mining
+  # Description
+  dummyPrototype: NikaChassisSalvage
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikacargo
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikacargo_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikacargo_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikacargo
+  spriteHasMindState: nikacargo_e
+  spriteNoMindState: nikacargo_e_r
+  spriteToggleLightState: nikacargo_l
+
+# NiKo
+- type: borgType
+  id: nikoborgsalvage
+  parent: mining
+  # Description
+  dummyPrototype: NikoChassisSalvage
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikocargo
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikocargo_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikocargo_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikocargo
+  spriteHasMindState: nikocargo_e
+  spriteNoMindState: nikocargo_e_r
+  spriteToggleLightState: nikocargo_l
+
+# Medical
+# NiKa
+- type: borgType
+  id: nikaborgmedical
+  parent: medical
+  # Description
+  dummyPrototype: NikaChassisMedical
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikamed
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikamed_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikamed_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikamed
+  spriteHasMindState: nikamed_e
+  spriteNoMindState: nikamed_e_r
+  spriteToggleLightState: nikamed_l
+
+# NiKo
+- type: borgType
+  id: nikoborgmedical
+  parent: medical
+  # Description
+  dummyPrototype: NikoChassisMedical
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikomed
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikomed_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikomed_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikomed
+  spriteHasMindState: nikomed_e
+  spriteNoMindState: nikomed_e_r
+  spriteToggleLightState: nikomed_l
+
+# Service
+# NiKa
+- type: borgType
+  id: nikaborgservice
+  parent: service
+  # Description
+  dummyPrototype: NikaChassisService
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikaserv
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikaserv_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikaserv_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikaserv
+  spriteHasMindState: nikaserv_e
+  spriteNoMindState: nikaserv_e_r
+  spriteToggleLightState: nikaserv_l
+
+# NiKo
+- type: borgType
+  id: nikoborgservice
+  parent: service
+  # Description
+  dummyPrototype: NikoChassisService
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikoserv
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikoserv_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikoserv_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikoserv
+  spriteHasMindState: nikoserv_e
+  spriteNoMindState: nikoserv_e_r
+  spriteToggleLightState: nikoserv_l
+
+# Janitor
+# NiKa
+- type: borgType
+  id: nikaborgjanitor
+  parent: janitor
+  # Description
+  dummyPrototype: NikaChassisJanitor
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikajani
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikajani_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikajani_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikajani
+  spriteHasMindState: nikajani_e
+  spriteNoMindState: nikajani_e_r
+  spriteToggleLightState: nikajani_l
+
+# NiKo
+- type: borgType
+  id: nikoborgjanitor
+  parent: janitor
+  # Description
+  dummyPrototype: NikoChassisJanitor
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikojani
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikojani_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikojani_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikojani
+  spriteHasMindState: nikojani_e
+  spriteNoMindState: nikojani_e_r
+  spriteToggleLightState: nikojani_l
+
+# Research
+# NiKa
+- type: borgType
+  id: nikaborgresearch
+  parent: research
+  # Description
+  dummyPrototype: NikaChassisResearch
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikasci
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikasci_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikasci_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikasci
+  spriteHasMindState: nikasci_e
+  spriteNoMindState: nikasci_e_r
+  spriteToggleLightState: nikasci_l
+
+# NiKo
+- type: borgType
+  id: nikoborgresearch
+  parent: research
+  # Description
+  dummyPrototype: NikoChassisResearch
+  # Functional
+  # Visual
+  clientComponents:
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
+    sprite: _Euphoria/Mobs/Silicon/chassis.rsi
+    layers:
+    - state: nikosci
+      map: ["enum.BorgVisualLayers.Body", "movement"]
+    - state: nikosci_e_r
+      map: ["enum.BorgVisualLayers.Light"]
+      shader: unshaded
+      visible: false
+    - state: nikosci_l
+      shader: unshaded
+      map: ["light","enum.BorgVisualLayers.LightStatus"]
+      visible: false
+  inventoryTemplateId: borgTallBorg
+  spriteBodyState: nikosci
+  spriteHasMindState: nikosci_e
+  spriteNoMindState: nikosci_e_r
+  spriteToggleLightState: nikosci_l
