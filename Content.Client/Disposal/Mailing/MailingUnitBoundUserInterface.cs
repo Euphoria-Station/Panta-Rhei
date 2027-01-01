@@ -70,11 +70,25 @@ public sealed class MailingUnitBoundUserInterface : BoundUserInterface
         MailingUnitWindow.Title = Loc.GetString("ui-mailing-unit-window-title", ("tag", entity.Comp.Tag ?? " "));
         //UnitTag.Text = state.Tag;
         MailingUnitWindow.Target.Text = entity.Comp.Target;
-
         var entries = entity.Comp.TargetList.Select(target => new ItemList.Item(MailingUnitWindow.TargetListContainer) {
             Text = target,
             Selected = target == entity.Comp.Target
         }).ToList();
+        entries.Sort(AlphabeticalSort); // Euphoria: Sorted mailing unit list
         MailingUnitWindow.TargetListContainer.SetItems(entries);
     }
+
+
+    #region Euphoria: Sorted mailing unit list
+    private int AlphabeticalSort(ItemList.Item x, ItemList.Item y)
+    {
+        if (string.IsNullOrEmpty(x.Text))
+            return -1;
+
+        if (string.IsNullOrEmpty(y.Text))
+            return 1;
+
+        return x.Text.CompareTo(y.Text);
+    }
+    #endregion
 }
