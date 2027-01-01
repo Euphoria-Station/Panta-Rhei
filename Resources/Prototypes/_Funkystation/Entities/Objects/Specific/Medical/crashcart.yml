@@ -6,7 +6,10 @@
   id: CrashCart
   parent: [BaseStructureDynamic, StructureWheeled]
   name: crash cart
-  description: Meds on the move for when the patient decides to tombstone.
+  # Euphoria start: Add defib charger to crash cart
+  # description: Meds on the move for when the patient decides to tombstone.
+  description: Meds on the move for when the patient decides to tombstone. Has a small built-in microreactor for defibrillators.
+  # Euphoria end
   components:
   - type: Sprite
     noRot: true
@@ -97,11 +100,18 @@
         type: StorageBoundUserInterface
   - type: Storage
     maxItemSize: Huge
+  # Euphoria start: Increase crash cart storage size and blacklist guns and armour.
+    blacklist:
+      components:
+      - Armor
+      - Gun
+      - BallisticAmmoProvider
     grid:
-    - 0,0,5,1
-    - 0,3,5,4
-    - 0,6,5,7
-    - 0,9,5,10
+    - 0,0,9,1
+    - 0,3,9,4
+    - 0,6,9,7
+    - 0,9,9,10
+  # Euphoria end
   - type: Damageable
     damageContainer: Inorganic
     damageModifierSet: Metallic
@@ -112,12 +122,20 @@
         damage: 400
   - type: StaticPrice
     price: 500
+  # Euphoria start: Add defib carger to crash cart
+  - type: Charger
+    slotId: defib_slot1
+    chargeRate: 10.0
+    portable: true
+  # Euphoria end
 
 - type: entity
   parent: CrashCart
   id: CrashCartFilled
-  name: crash cart
-  description: Meds on the move for when the patient decides to tombstone.
+  # Euphoria start: Filled crash cart inherits name and description
+  # name: crash cart
+  # description: Meds on the move for when the patient decides to tombstone.
+  # Euphoria end
   suffix: Filled
   components:
   - type: EntityTableContainerFill
