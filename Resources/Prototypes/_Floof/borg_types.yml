@@ -1,23 +1,10 @@
 # Generic quadborg
 - type: borgType
   id: quadgeneric
+  parent: generic # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisGeneric
   # Functional
-  extraModuleCount: 5
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    # - BorgModuleScience
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleInflatable
-  - BorgModuleArtifact
-  - BorgModuleAnomaly
-  radioChannels:
-  - Science
-  addComponents:
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -41,38 +28,14 @@
   spriteHasMindState: quadgen_e
   spriteNoMindState: quadgen_e_r
   spriteToggleLightState: quadgen_l
-  # Pet
-  petSuccessString: petting-success-generic-cyborg
-  petFailureString: petting-failure-generic-cyborg
 
 # Engineering quadborg
 - type: borgType
   id: quadengineering
+  parent: engineering # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisEngineer
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleEngineering
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleConstruction
-  - BorgModuleRCD
-  - BorgModuleCable
-  radioChannels:
-  - Science
-  - Engineering
-  lawset: Engineer # DeltaV - Custom lawset
-  job: StationEngineer # DeltaV - borg job requirements
-  addComponents: # DeltaV - departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-orange
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Engineering"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -96,54 +59,14 @@
   spriteHasMindState: quadengi_e
   spriteNoMindState: quadengi_e_r
   spriteToggleLightState: quadengi_l
-  # Pet
-  petSuccessString: petting-success-engineer-cyborg
-  petFailureString: petting-failure-engineer-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#949137"
-  pdaAccentVerticalColor: "#A32D26"
-  # Euphoria end
 
 # Security quadborg
 - type: borgType
   id: quadsecurity
+  parent: security # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisSecurity
   # Functional
-  extraModuleCount: 2
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleSecurity
-  defaultModules:
-  - BorgModuleSecurityDeescalate
-  - BorgModuleSecurityPatrol
-  lawset: SiliconPolice
-  job: SecurityOfficer
-  addComponents:
-  - type: FlashImmunity
-  - type: ShowMindShieldIcons
-  - type: ShowCriminalRecordIcons
-  - type: MobThresholds
-    thresholds:
-      0: Alive
-      100: Critical
-      200: Dead
-    stateAlertDict:
-      Alive: BorgHealth
-      Critical: BorgCrit
-      Dead: BorgDead
-    showOverlays: false
-    allowRevives: true
-  - type: Fiber # red plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-red
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Security"]]
-  - type: Crawler
-  radioChannels:
-  - Science
-  - Security
   # Visual
   clientComponents:
   - type: Sprite
@@ -167,42 +90,14 @@
   spriteHasMindState: quadsec_e
   spriteNoMindState: quadsec_e_r
   spriteToggleLightState: quadsec_l
-  # Pet
-  petSuccessString: petting-success-security-cyborg
-  petFailureString: petting-failure-security-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#A32D26"
-  # Euphoria end
-
 
 # Salvage quadborg
 - type: borgType
   id: quadmining
+  parent: mining # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisMining
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleCargo
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMining
-  - BorgModuleTraversal
-  - BorgModuleAppraisal
-  lawset: Salvage #DeltaV - Custom Lawset
-  job: SalvageSpecialist # DeltaV - borg job requirements
-  addComponents: # DeltaV - fibers, departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-brown
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Salvage"]]
-  - type: Crawler
-  radioChannels:
-  - Supply
-  - Science
   # Visual
   clientComponents:
   - type: Sprite
@@ -226,57 +121,14 @@
   spriteHasMindState: quadsalv_e
   spriteNoMindState: quadsalv_e_r
   spriteToggleLightState: quadsalv_l
-  # Pet
-  petSuccessString: petting-success-salvage-cyborg
-  petFailureString: petting-failure-salvage-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#af9366"
-  pdaAccentVerticalColor: "#8900c9"
-  # Euphoria end
-
 
 # Medical quadborg
 - type: borgType
   id: quadmedical
+  parent: medical # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisMedical
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleMedical
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleChemical
-  - BorgModuleTopicals
-  - BorgModuleRescue
-  radioChannels:
-  - Science
-  - Medical
-  lawset: Medical # DeltaV: Custom lawset
-  job: MedicalDoctor # DeltaV - borg job requirements
-  addComponents:
-  - type: SolutionScanner
-  - type: ShowHealthBars
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical # DeltaV - Kitsune
-  - type: ShowHealthIcons
-    damageContainers:
-    - Biological
-    - BiologicalMetaphysical # DeltaV - Kitsune
-  - type: ShowTriageIcons # Euphoria - Add triage icons to standard crew-aligned medical HUDs
-  - type: FabricateCandy # DeltaV - The medical cyborg can generate candies filled with medicine.
-    actions:
-    - ActionFabricateLollipop
-    - ActionFabricateGumball
-  - type: Fiber # DeltaV - white plasteel fibers
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-white
-  - type: AccessReader # DeltaV - departmental access
-    access: [["Command"], ["Robotics"], ["Medical"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -300,41 +152,14 @@
   spriteHasMindState: quadmed_e
   spriteNoMindState: quadmed_e_r
   spriteToggleLightState: quadmed_l
-  # Pet
-  petSuccessString: petting-success-medical-cyborg
-  petFailureString: petting-failure-medical-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#447987"
-  # Euphoria end
-
 
 # Service quadborg
 - type: borgType
   id: quadservice
+  parent: service # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisService
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleService
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleMusique
-  - BorgModuleService
-  - BorgModuleClowning
-  - BorgModuleGardening
-  - BorgModuleHarvesting
-  radioChannels:
-  - Science
-  - Service
-  job: Bartender # DeltaV - borg job requirements
-  addComponents: # DeltaV - departmental access
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Service"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -358,41 +183,14 @@
   spriteHasMindState: quadserv_e
   spriteNoMindState: quadserv_e_r
   spriteToggleLightState: quadserv_l
-  # Pet
-  petSuccessString: petting-success-service-cyborg
-  petFailureString: petting-failure-service-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#717059"
-  pdaAccentVerticalColor: "#00cc35"
-  # Euphoria end
 
 # Janitor quadborg
 - type: borgType
   id: quadjanitor
+  parent: janitor # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisJanitor
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleJanitor
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleCleaning
-  - BorgModuleCustodial
-  radioChannels:
-  - Science
-  - Service
-  lawset: Janitor # DeltaV - Custom lawset
-  job: Janitor # DeltaV - borg job requirements
-  addComponents: # DeltaV - departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-purple
-  - type: AccessReader
-    access: [["Command"], ["Robotics"], ["Janitor"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -417,12 +215,6 @@
   spriteHasMindState: quadjani_e
   spriteNoMindState: quadjani_e_r
   spriteToggleLightState: quadjani_l
-  # Pet
-  petSuccessString: petting-success-janitor-cyborg
-  petFailureString: petting-failure-janitor-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#5D2D56"
-  # Euphoria end
 
 # Science borg
 - type: borgType
@@ -447,6 +239,7 @@
     fiberColor: fibers-grey
   - type: AccessReader
     access: [["Command"], ["Robotics"]]
+  - type: Crawler  # Euphoria - Quadborgs had it prior to parenting, so it's been added to sci borgs as base.
   radioChannels:
   - Science
   # Visual
@@ -482,29 +275,10 @@
 # Science quadborg
 - type: borgType
   id: quadresearch
+  parent: research # Euphoria - Parenting
   # Description
   dummyPrototype: QuadChassisResearch
   # Functional
-  extraModuleCount: 3
-  moduleWhitelist:
-    tags:
-    - BorgModuleGeneric
-    - BorgModuleScience
-  defaultModules:
-  - BorgModuleTool
-  - BorgModuleSpecializedArtifact
-  - BorgModuleSpecializedAnomaly
-  radioChannels:
-  - Science
-  lawset: Research
-  job: Scientist
-  addComponents: # DeltaV - departmental access
-  - type: Fiber
-    fiberMaterial: fibers-plasteel
-    fiberColor: fibers-grey
-  - type: AccessReader
-    access: [["Command"], ["Robotics"]]
-  - type: Crawler
   # Visual
   clientComponents:
   - type: Sprite
@@ -528,10 +302,3 @@
   spriteHasMindState: quadres_e
   spriteNoMindState: quadres_e_r
   spriteToggleLightState: quadres_l
-  # Pet
-  petSuccessString: petting-success-research-cyborg
-  petFailureString: petting-failure-research-cyborg
-  # Euphoria start: Borg PDA
-  pdaBorderColor: "#d7d7d0"
-  pdaAccentVerticalColor: "#8900c9"
-  # Euphoria end

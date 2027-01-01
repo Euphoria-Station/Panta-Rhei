@@ -7,6 +7,7 @@ using Content.Shared.Silicons.Laws; // DeltaV
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array; // Euphoria
 
 namespace Content.Shared.Silicons.Borgs;
 
@@ -15,12 +16,20 @@ namespace Content.Shared.Silicons.Borgs;
 /// </summary>
 /// <seealso cref="SharedBorgSwitchableTypeSystem"/>
 [Prototype(-5)] // DeltaV - force load after shaders
-public sealed partial class BorgTypePrototype : IPrototype
+public sealed partial class BorgTypePrototype : IPrototype, IInheritingPrototype // Euphoria - Add IInheritingPrototype
 {
     private static readonly ProtoId<SoundCollectionPrototype> DefaultFootsteps = new("FootstepBorg");
 
     [IdDataField]
     public required string ID { get; set; }
+
+    [ViewVariables]
+    [ParentDataField(typeof(AbstractPrototypeIdArraySerializer<BorgTypePrototype>))] // Euphoria - Make borgTypes parentable
+    public string[]? Parents { get; private set; }
+
+    [NeverPushInheritance]
+    [AbstractDataField]
+    public bool Abstract { get; private set; } // Euphoria - Make borgTypes parentable
 
     //
     // Description info (name/desc) is configured via localization strings directly.
