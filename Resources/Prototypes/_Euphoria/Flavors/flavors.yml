@@ -67,3 +67,8 @@
   id: gravy
   flavorType: Complex
   description: flavor-complex-gravy
+
+- type: flavor
+  id: marrow
+  flavorType: Complex
+  description: flavor-complex-bone-marrow

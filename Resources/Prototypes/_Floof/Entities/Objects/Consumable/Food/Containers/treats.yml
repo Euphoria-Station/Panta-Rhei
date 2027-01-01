@@ -92,6 +92,9 @@
         - id: FoodSnackSyndi
           rolls: 1
           prob: 0.33
+        - id: FoodSnackTreatBone
+          rolls: 1
+          prob: 0.33
   - type: ItemCounter
     count:
       tags: [FoodSnack]

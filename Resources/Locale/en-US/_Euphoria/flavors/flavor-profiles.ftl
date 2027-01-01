@@ -11,3 +11,4 @@ flavor-complex-gibtonite-froth = like simultaneous knockout punches to the liver
 flavor-complex-leafguard = like an insult to dwarfkind, and buzzkilling
 flavor-complex-breast-milk = like warm, thick milk
 flavor-complex-gravy = like gravy
+flavor-complex-bone-marrow = buttery and savory with subtle sweetness

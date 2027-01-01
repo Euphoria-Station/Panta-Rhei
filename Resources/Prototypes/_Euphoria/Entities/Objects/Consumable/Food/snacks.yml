@@ -57,3 +57,26 @@
     - type: Sprite
       sprite: _Euphoria/Objects/Consumable/Food/yogurt.rsi
       state: ariral-trash
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackTreatBone
+  name: bone treat
+  description: Talk about giving a dog a bone!
+  components:
+  - type: FlavorProfile
+    flavors:
+    - marrow
+  - type: Sprite
+    sprite: _Euphoria/Objects/Consumable/Food/dog_bone.rsi
+    scale: 0.7,0.7
+    state: icon
+  - type: Item
+    size: Small
+    sprite: _Euphoria/Objects/Consumable/Food/dog_bone.rsi
+  - type: Clothing
+    slots: [ mask ]
+  - type: Tag
+    tags:
+    - PetWearable
+    - FoodSnack
