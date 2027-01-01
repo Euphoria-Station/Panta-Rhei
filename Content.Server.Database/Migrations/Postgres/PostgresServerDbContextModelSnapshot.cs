@@ -836,6 +836,11 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("integer")
                         .HasColumnName("intensity");
 
+                    b.Property<string>("ReactionReagent")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("reaction_reagent");
+
                     b.HasKey("CDProfileId", "Allergen")
                         .HasName("PK_cd_character_allergies");
 
