@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 270.1.0
+  engineVersion: 275.2.8
   forkId: ""
   forkVersion: ""
-  time: 06/24/2026 19:51:13
-  entityCount: 21789
+  time: 12/06/2026 01:54:59
+  entityCount: 21790
 maps:
 - 1
 grids:
@@ -5742,7 +5742,7 @@ entities:
             1: 44714
           -7,-63:
             1: 61184
-            5: 12
+            4: 12
           -7,-62:
             1: 65535
           -7,-61:
@@ -5751,13 +5751,13 @@ entities:
             1: 48063
           -7,-64:
             3: 12
-            4: 3072
+            5: 3072
           -6,-64:
             3: 1
-            4: 256
+            5: 256
             1: 17476
           -6,-63:
-            5: 1
+            4: 1
             1: 5956
           -6,-62:
             1: 4369
@@ -5912,11 +5912,11 @@ entities:
         - volume: 2500
           temperature: 293.15
           moles:
-            Oxygen: 6666.982
+            Nitrogen: 6666.982
         - volume: 2500
           temperature: 293.15
           moles:
-            Nitrogen: 6666.982
+            Oxygen: 6666.982
         - volume: 2500
           temperature: 293.15
           moles:
@@ -7627,7 +7627,7 @@ entities:
       pos: 2.5,-274.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -70232.33
+      secondsUntilStateChange: -70393.016
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -7852,7 +7852,7 @@ entities:
       pos: 9.5,-248.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -70642.66
+      secondsUntilStateChange: -70803.34
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -8911,7 +8911,7 @@ entities:
       pos: 5.5,-289.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -26104.07
+      secondsUntilStateChange: -26264.762
       state: Opening
     - type: DeviceLinkSource
       linkedPorts:
@@ -9092,7 +9092,7 @@ entities:
       pos: -1.5,-297.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -48963.19
+      secondsUntilStateChange: -49123.883
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -9281,7 +9281,7 @@ entities:
       pos: 11.5,-311.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -75934.16
+      secondsUntilStateChange: -76094.84
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -45645,7 +45645,7 @@ entities:
       pos: -12.5,-57.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -17564.053
+      secondsUntilStateChange: -17724.744
       state: Closing
   - uid: 16778
     components:
@@ -45909,7 +45909,7 @@ entities:
       pos: -12.5,-54.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -17473.387
+      secondsUntilStateChange: -17634.078
       state: Closing
   - uid: 20477
     components:
@@ -45922,7 +45922,7 @@ entities:
       pos: -11.5,-51.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -23835.299
+      secondsUntilStateChange: -23995.99
       state: Closing
   - uid: 20479
     components:
@@ -58026,7 +58026,7 @@ entities:
       pos: 1.5,-311.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -75668.94
+      secondsUntilStateChange: -75829.625
       state: Closing
     - type: DeviceNetwork
       deviceLists:
@@ -95188,6 +95188,13 @@ entities:
     - type: Transform
       pos: 8.583711,-343.43597
       parent: 2
+- proto: KitchenAssembler
+  entities:
+  - uid: 17513
+    components:
+    - type: Transform
+      pos: 7.5,-384.5
+      parent: 2
 - proto: KitchenDeepFryer
   entities:
   - uid: 20750
@@ -95202,6 +95209,13 @@ entities:
     components:
     - type: Transform
       pos: 1.5,-88.5
+      parent: 2
+- proto: KitchenElectricRange
+  entities:
+  - uid: 21790
+    components:
+    - type: Transform
+      pos: 5.5,-386.5
       parent: 2
 - proto: KitchenKnife
   entities:
@@ -95397,7 +95411,7 @@ entities:
   - uid: 17387
     components:
     - type: Transform
-      pos: 7.5,-384.5
+      pos: 6.776181,-386.4789
       parent: 2
   - uid: 21455
     components:
@@ -111740,7 +111754,7 @@ entities:
     - type: Transform
       pos: -2.5,-144.5
       parent: 2
-- proto: SpawnMobSmileCore
+- proto: SpawnMobSmile
   entities:
   - uid: 13632
     components:
@@ -111784,6 +111798,16 @@ entities:
     components:
     - type: Transform
       pos: 3.5,-314.5
+      parent: 2
+  - uid: 21470
+    components:
+    - type: Transform
+      pos: 14.5,-178.5
+      parent: 2
+  - uid: 21471
+    components:
+    - type: Transform
+      pos: 14.5,-179.5
       parent: 2
 - proto: SpawnPointBotanist
   entities:
@@ -112036,18 +112060,6 @@ entities:
     components:
     - type: Transform
       pos: -5.5,-135.5
-      parent: 2
-- proto: SpawnPointMedicalBorg
-  entities:
-  - uid: 21470
-    components:
-    - type: Transform
-      pos: 14.5,-178.5
-      parent: 2
-  - uid: 21471
-    components:
-    - type: Transform
-      pos: 14.5,-179.5
       parent: 2
 - proto: SpawnPointMedicalDoctor
   entities:
@@ -115724,11 +115736,6 @@ entities:
     components:
     - type: Transform
       pos: 6.5,-386.5
-      parent: 2
-  - uid: 17513
-    components:
-    - type: Transform
-      pos: 5.5,-386.5
       parent: 2
   - uid: 17648
     components:
