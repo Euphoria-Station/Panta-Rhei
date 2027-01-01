@@ -72,6 +72,7 @@
   sprites:
   - sprite: _Impstation/Mobs/Customization/slime_parts.rsi
     state: glow
+  shader: unshaded # Euphoria - We can have unshaded markings now
 
 - type: marking
   id: SlimeEyesCyclopsGlowing
@@ -85,4 +86,5 @@
   sprites:
   - sprite: _Impstation/Mobs/Customization/slime_parts.rsi
     state: cyclopsglow
+  shader: unshaded # Euphoria - We can have unshaded markings now
 # Euph end

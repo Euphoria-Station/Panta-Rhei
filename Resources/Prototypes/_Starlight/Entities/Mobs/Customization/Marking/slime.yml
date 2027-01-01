@@ -64,6 +64,7 @@
     state: fadingstars2
   - sprite: _Starlight/Mobs/Customization/SlimePerson/head.rsi
     state: fadingstars3
+  shader: unshaded # Euphoria - We can have unshaded markings now
 
 - type: marking
   id: fizz
