@@ -18,6 +18,9 @@
   - WeaponProtoKineticShotgun
   # Floofstation additions end
   # These are roundstart but not replenishable for salvage
+  # Goobstation R&D Console rework start
+  position: 1,0
+  # Goobstation R&D Console rework end
 
 # Tier 2
 
@@ -61,6 +64,11 @@
   - MagazineBoxSpecialIncendiary
   - MagazineBoxSpecialHoly
   - MagazinePistolHighCapacityIncendiary
+  # Goobstation R&D Console rework start
+  position: 2,2
+  technologyPrerequisites:
+  - SalvageWeapons
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: EnergyGuns
@@ -75,6 +83,11 @@
   - WeaponEnergyGun
   - WeaponEnergyGunMini
   - BorgModuleSecurityChase
+  # Goobstation R&D Console rework start
+  position: 5,-1
+  technologyPrerequisites:
+  - ConcentratedLaserWeaponry
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: SalvageHardsuits
@@ -88,6 +101,9 @@
   recipeUnlocks:
   - ClothingOuterHardsuitSpatio
   - ClothingOuterHardsuitSalvage
+  # Goobstation R&D Console rework start
+  position: 5,-4
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: SecurityHardsuits
@@ -102,6 +118,13 @@
   - ClothingOuterHardsuitCombatOfficer
   - ClothingOuterHardsuitCombatK9
   - ClothingOuterHardsuitCombatRiotK9
+  # Goobstation R&D Console rework start
+  position: 6,-4
+  technologyPrerequisites:
+  - SalvageHardsuits
+  - ParamedicHardsuit
+  - EngineerHardsuit
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: ExperimentalSalvageWeaponry
@@ -118,6 +141,11 @@
   - WeaponCrusherGlaive
   - BorgModuleFauna
   - ShuttleGunKineticCircuitboard
+  # Goobstation R&D Console rework start
+  position: 2,-1
+  technologyPrerequisites:
+  - SalvageWeapons
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: EnergyGunsAdvanced
@@ -132,6 +160,11 @@
   - WeaponEnergyGunPistol
   - WeaponRifleLaser
   - MagazineLaser
+  # Goobstation R&D Console rework start
+  position: 5,-2
+  technologyPrerequisites:
+  - EnergyGuns
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: IncendiaryLaserWeapons
@@ -144,6 +177,11 @@
   cost: 7500
   recipeUnlocks:
   - WeaponImmolator
+  # Goobstation R&D Console rework start
+  position: 5,2
+  technologyPrerequisites:
+  - ThermalWeaponry
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: AdvancedRiotControl
@@ -159,3 +197,8 @@
   - TelescopicShield
   - BorgModuleSecurityEscalate
   - BorgModuleSecurityBastion
+  # Goobstation R&D Console rework start
+  position: 3,3
+  #technologyPrerequisites: Euphoria - nonlethals are round start
+  #- NonlethalAmmunition
+  # Goobstation R&D Console rework end

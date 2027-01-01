@@ -9,6 +9,11 @@
   cost: 5000
   recipeUnlocks:
   - ArtifactDisplayCaseMachineCircuitBoard
+  # Goobstation R&D Console rework start
+  position: -4,1
+  technologyPrerequisites:
+  - AbnormalArtifactManipulation
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: DirectedRadiation
@@ -21,3 +26,6 @@
   cost: 5000
   recipeUnlocks:
   - WeaponMicrowaveEmitter
+  # Goobstation R&D Console rework start
+  position: -3,-3
+  # Goobstation R&D Console rework end

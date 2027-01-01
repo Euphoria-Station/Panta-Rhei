@@ -10,6 +10,11 @@
   recipeUnlocks:
   - MedicalAssemblerMachineCircuitboard
   - BlankMediPen
+  # Goobstation R&D Console rework start
+  position: 4,6
+  technologyPrerequisites:
+  - MechanizedTreatment
+  # Goobstation R&D Console rework end
 
 - type: latheRecipePack
   id: MedicalAssemblerPack

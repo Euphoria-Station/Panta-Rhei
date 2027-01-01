@@ -12,3 +12,8 @@
   - ClothingEyesGlassesCorpsman
   - ClothingEyesGlassesTechnician
   - ClothingEyesGlassesEpistemics
+  # Goobstation R&D Console rework start
+  position: 6,-5
+  technologyPrerequisites:
+  - SecurityHardsuits
+  # Goobstation R&D Console rework end

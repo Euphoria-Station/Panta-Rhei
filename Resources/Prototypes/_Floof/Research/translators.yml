@@ -23,6 +23,9 @@
   - ValyrianStandardTranslator
   - AnimalTranslator
   - SiikMaasTranslator
+  # Goobstation R&D Console rework start
+  position: 3,4
+  # Goobstation R&D Console rework end
 
 
 - type: technology
@@ -52,3 +55,6 @@
   - ValyrianStandardTranslatorImplanter
   - SiikMaasTranslatorImplanter
 #  softCapContribution: 1.3 # Floofstation - reduced due to low utility # TODO
+  # Goobstation R&D Console rework start
+  position: 4,4
+  # Goobstation R&D Console rework end

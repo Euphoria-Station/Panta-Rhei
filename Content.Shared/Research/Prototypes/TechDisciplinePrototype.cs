@@ -1,4 +1,6 @@
-﻿using Robust.Shared.Prototypes;
+﻿// Goob additions SPDX-License-Identifier: GAG-1.0
+
+using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 
 namespace Content.Shared.Research.Prototypes;
@@ -45,4 +47,11 @@ public sealed partial class TechDisciplinePrototype : IPrototype
     /// </summary>
     [DataField("lockoutTier")]
     public int LockoutTier = 3;
+
+    /// <summary>
+    /// Goobstation R&D console rework field
+    /// Name that appears on this discipline's button in console
+    /// </summary>
+    [DataField(required: true)]
+    public string UiName = string.Empty;
 }

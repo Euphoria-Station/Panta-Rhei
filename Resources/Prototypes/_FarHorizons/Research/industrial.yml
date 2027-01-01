@@ -26,6 +26,9 @@
   - PlasteelGasTurbineBlade
   - BrassGasTurbineBlade
   - SilverGasTurbineStator
+  # Goobstation R&D Console rework start
+  position: -1,-2
+  # Goobstation R&D Console rework end
 
 - type: technology
   id: NuclearPowerRecycling
@@ -51,3 +54,6 @@
   - GoldGasTurbineStator
   technologyPrerequisites:
   - NuclearPowerGeneration
+  # Goobstation R&D Console rework start
+  position: -1,-3
+  # Goobstation R&D Console rework end

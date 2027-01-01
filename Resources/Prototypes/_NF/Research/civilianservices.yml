@@ -10,6 +10,11 @@
   recipeUnlocks:
   - KitchenAssemblerMachineCircuitboard
   - ElectricRangeMachineCircuitboard
+  # Goobstation R&D Console rework start
+  position: -3,6
+  technologyPrerequisites:
+  - MeatManipulation
+  # Goobstation R&D Console rework end
 
 - type: latheRecipePack
   id: ServiceAssemblerPack
