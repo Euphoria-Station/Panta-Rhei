@@ -6,7 +6,7 @@
   objective: roles-antag-nuclear-operative-objective
   requirements:
   - !type:OverallPlaytimeRequirement
-    time: 30h # DeltaV - was 5h
+    time: 100h # DeltaV - was 5h - Euphoria, set to 100 for loneops
   #Euphoria start: You really shouldnt need Engie and Salv hours to know how to hack doors
   #- !type:DepartmentTimeRequirement # DeltaV - engi dept time requirement
     #department: Engineering
@@ -17,7 +17,7 @@
   #Euphoria End
   - !type:DepartmentTimeRequirement # DeltaV - Security dept time requirement
     department: Security
-    time: 6h #Euphoria Reduced sec playtime because medic has no sec playtime and regular nukeop shouldnt take as much playtime as commander
+    time: 20h #Euphoria was 6, but set to 20 due to LRP behavior as loneop
   guides: [ NuclearOperatives ]
 
 - type: antag
