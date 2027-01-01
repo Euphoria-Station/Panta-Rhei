@@ -1190,6 +1190,11 @@
     neck: ClothingNeckCloakRedHood
 
 - type: loadout
+  id: NeckCloakGoliath
+  equipment:
+    neck: ClothingNeckCloakGoliathCloak
+
+- type: loadout
   id: NeckTieBlack
   equipment:
     neck: ClothingNeckTieBlack

@@ -161,6 +161,9 @@
     requiredSlot:
     - neck
     slot: head
+  - type: Construction #Euphoria change
+    graph: ClothingNeckGoliathCloak
+    node: cloak
 
 - type: entity
   parent: ClothingNeckBase

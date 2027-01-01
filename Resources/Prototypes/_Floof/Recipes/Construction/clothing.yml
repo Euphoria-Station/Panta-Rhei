@@ -101,3 +101,11 @@
   targetNode: condomhat
   category: construction-category-clothing
   objectType: Item
+
+- type: construction
+  id: ClothingNeckCloakGoliathCloak
+  graph: ClothingNeckGoliathCloak
+  startNode: start
+  targetNode: cloak
+  category: construction-category-clothing
+  objectType: Item

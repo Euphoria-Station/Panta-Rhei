@@ -1,0 +1,13 @@
+- type: constructionGraph
+  id: ClothingNeckGoliathCloak
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: cloak
+          steps:
+            - material: GoliathHide
+              amount: 3
+              doAfter: 5
+    - node: cloak
+      entity: ClothingNeckCloakGoliathCloak
