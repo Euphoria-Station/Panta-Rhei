@@ -388,7 +388,7 @@
 #carp
 
 - type: entity
-  parent: [BaseMobPet, MobCarpLegal]
+  parent: [BaseMobPet, BaseMobCarp]
   id: MobCarpPet
   name: pet carp
   description: a dometicated space carp. selectively bred to make it docile and small enough to fit in your pocket.
@@ -401,21 +401,25 @@
       20: Dead
   - type: Item
     size: Tiny
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFishLowQualityFillet
+      amount: 2
   - type: Sprite
     drawdepth: Mobs
     layers:
     - map: [ "enum.DamageStateVisualLayers.Base", "movement" ]
       state: alive
       sprite: Mobs/Aliens/Carps/carp.rsi
-      scale: 0.5,0.5
+      scale: 0.75,0.75
   - type: DamageStateVisuals
     states:
       Alive:
         Base: carp
       Critical:
-        Base: carp_dead
+        Base: dead
       Dead:
-        Base: carp_dead
+        Base: dead
   - type: MeleeWeapon
     altDisarm: false
     angle: 0
@@ -425,6 +429,9 @@
     damage:
       types:
         Piercing: 1 # very weak bite
+  - type: NpcFactionMember
+    factions:
+    - Critter
   - type: LanguageKnowledge
     speaks:
     - Nehina
