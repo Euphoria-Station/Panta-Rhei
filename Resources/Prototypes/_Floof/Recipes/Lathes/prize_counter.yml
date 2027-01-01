@@ -1279,6 +1279,30 @@
     PrizeTicket: 100
 
 - type: latheRecipe
+  id: SmilingHumanPlushie
+  result: SmilingHumanPlushie
+  applyMaterialDiscount: false
+  completetime: 0.1
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: EyepatchVulpPlushie
+  result: EyepatchVulpPlushie
+  applyMaterialDiscount: false
+  completetime: 0.1
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: WildlingArachnePlushie
+  result: WildlingArachnePlushie
+  applyMaterialDiscount: false
+  completetime: 0.1
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
   id: PlushieItalian
   result: PlushieItalian
   applyMaterialDiscount: false

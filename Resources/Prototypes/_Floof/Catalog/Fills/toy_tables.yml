@@ -178,6 +178,9 @@
     - id: PlushieFlick
     - id: PlushieSatori
     - id: RedlizardPlushie
+    - id: SmilingHumanPlushie
+    - id: EyepatchVulpPlushie
+    - id: WildlingArachnePlushie
     - id: PlushieNonjudgmentalDemon
     - id: PlushieItalian
     - id: PlushieStationMom
