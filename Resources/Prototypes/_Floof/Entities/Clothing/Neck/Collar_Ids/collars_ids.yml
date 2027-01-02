@@ -192,6 +192,18 @@
 
 - type: entity
   parent: ClothingNeckCollarEmotionalSupportMedicalBase
+  id: ClothingNeckCollarEmotionalSupportHypnotherapist # psych... 2!!!!
+  name: hypnotherapist emotional support collar
+  description: A sterile and cute hypnotherapist id collar.
+  components:
+  - type: Pda
+    id: EmotionalSupportHypnotherapist
+  - type: PdaBorderColor
+    borderColor: "#d7d7d0"
+    accentVColor: "#447987"
+
+- type: entity
+  parent: ClothingNeckCollarEmotionalSupportMedicalBase
   id: ClothingNeckCollarEmotionalSupportSurgeon # surgeon
   name: surgeon emotional support collar
   description: A sterile and cute surgeon id collar.

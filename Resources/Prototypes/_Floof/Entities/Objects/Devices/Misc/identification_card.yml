@@ -191,6 +191,15 @@
   - type: IdCard
     jobTitle: job-alt-title-vet
 
+# hypnotherapist (psychiatrist)
+- type: entity
+  parent: PsychologistIDCard
+  id: HypnotherapistIDCard
+  name: Hypnotherapist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-alt-title-hypnotherapist
+
 # alternative scientist
 - type: entity
   parent: ResearchIDCard
@@ -276,6 +285,14 @@
   components:
   - type: IdCard
     jobTitle: job-alt-title-medical-emotional-support-psychiatrist
+
+- type: entity
+  parent: PsychiatristIDCard
+  id: EmotionalSupportHypnotherapist
+  name: Emotional Support Hypnotherapist ID card
+  components:
+  - type: IdCard
+    jobTitle: job-alt-title-medical-emotional-support-hypnotherapist
 
 - type: entity
   parent: SurgeonIDCard

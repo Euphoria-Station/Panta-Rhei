@@ -567,6 +567,18 @@
     borderColor: "#d7d7d0"
     accentVColor: "#447987"
 
+- type: entity
+  parent: PsychologistPDA
+  id: HypnotherapistPDA
+  name: hypnotherapist PDA
+  description: Make sure they look directly into your PDA's light.
+  components:
+  - type: Pda
+    id: HypnotherapistIDCard
+  - type: PdaBorderColor
+    borderColor: "#d7d7d0"
+    accentVColor: "#447987"
+
 #epi pdas
 - type: entity
   parent: SciencePDA # we use delta-vs parent as a base
