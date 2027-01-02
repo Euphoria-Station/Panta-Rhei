@@ -3,3 +3,13 @@
   id: ClothingNeckCollarEmotionalSupportPsychologist
   equipment:
     neck: ClothingNeckCollarEmotionalSupportPsychologist
+
+- type: loadout
+  id: HypnotherapistPDA
+  equipment:
+    id: HypnotherapistPDA
+
+- type: loadout
+  id: ClothingNeckCollarEmotionalSupportHypnotherapist
+  equipment:
+    neck: ClothingNeckCollarEmotionalSupportHypnotherapist
